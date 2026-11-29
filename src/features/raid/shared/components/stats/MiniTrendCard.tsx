@@ -56,7 +56,7 @@ const MiniTrendCard = ({
     const lastIndex = values.length - 1;
     const current = values[lastIndex];
     const prev = lastIndex > 0 ? values[lastIndex - 1] : null;
-    const highestValue = values.reduce((max, value) => value === null ? max : Math.max(max, value), -Infinity);
+    const highestValue = values.reduce<number>((max, value) => value === null ? max : Math.max(max, value), -Infinity);
     const chartYRange = yRange?.max !== undefined && highestValue >= yRange.max * 0.9
         ? { ...yRange, max: yRange.max * 1.1 }
         : yRange;

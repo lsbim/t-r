@@ -7,9 +7,9 @@ import StatSection from "./StatSection";
 import { getDifficultyChanges } from "../../utils/raidStats";
 
 // 통계 기간 동안의 편성 횟수 순위 목록 (공동 순위는 사도를 모두 표시)
-const UsageRankList = ({ label, tooltip, period, ranks, totalTeams }: {
+const UsageRankList = ({ label, tooltip, ranks, totalTeams }: {
     label: string;
-    tooltip: string;
+    tooltip?: string;
     period: string;
     ranks: UsageRank[];
     totalTeams: number;
@@ -22,9 +22,10 @@ const UsageRankList = ({ label, tooltip, period, ranks, totalTeams }: {
                     {label}
                 </span>
 
-                <InfoIcon text={tooltip} size={3} />
+                {tooltip && (
+                    <InfoIcon text={tooltip} size={3} />
+                )}
             </div>
-            <span className="text-[12px] text-gray-700 dark:text-zinc-400">{period}</span>
 
             <div className="mt-2 flex flex-col gap-y-3 dark:text-zinc-200">
                 {ranks.map(({ rank, names, count }) => (
@@ -38,8 +39,8 @@ const UsageRankList = ({ label, tooltip, period, ranks, totalTeams }: {
                         </div>
 
                         <span className="ml-auto whitespace-nowrap text-[13px]">
-                            <span className="font-bold">{count}회</span>
-                            <span className="text-gray-700 dark:text-zinc-400"> / {totalTeams}</span>
+                            <span className="">{count}</span>
+                            <span className="text-gray-500 dark:text-zinc-400">/{totalTeams}</span>
                         </span>
                     </div>
                 ))}
@@ -50,7 +51,7 @@ const UsageRankList = ({ label, tooltip, period, ranks, totalTeams }: {
 
 // 엘다인 vs 일반 (엘다인 점유, 가장 안 쓰인 엘다인, 가장 많이 쓰인 일반 사도)
 const EldainCompare = ({ view }: { view: RaidStatsView }) => {
-    const { seasons, eldainShares, eldainPoolShare, leastUsedEldain, mostUsedNormal, totalTeams } = view;
+    const { seasons, eldainShares, leastUsedEldain, mostUsedNormal, totalTeams } = view;
     const seasonLabels = seasons.map(season => getSeasonName(season.season));
     const period = `${seasonLabels[0]} ~ ${seasonLabels[seasonLabels.length - 1]} 합산`;
 
@@ -59,7 +60,7 @@ const EldainCompare = ({ view }: { view: RaidStatsView }) => {
     return (
         <StatSection
             title="엘다인 vs 일반"
-            info="상위 팀 편성에서 엘다인 사도와 그 외(일반) 사도가 어떻게 쓰이는지를 나타냅니다.">
+        >
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
                 <MiniTrendCard
                     label="조합 내 엘다인 점유"
@@ -72,14 +73,12 @@ const EldainCompare = ({ view }: { view: RaidStatsView }) => {
 
                 <UsageRankList
                     label="가장 안 쓰인 엘다인"
-                    tooltip="통계 기간 첫 시즌 전에 출시된 엘다인 사도 중 팀 편성 횟수가 가장 적은 사도입니다. 같은 횟수는 공동 순위로 모두 표시합니다."
                     period={period}
                     ranks={leastUsedEldain}
                     totalTeams={totalTeams} />
 
                 <UsageRankList
                     label="가장 많이 쓰인 일반 사도"
-                    tooltip="통계 기간 첫 시즌 전에 출시된 엘다인이 아닌 사도 중 팀 편성 횟수가 가장 많은 사도입니다. 같은 횟수는 공동 순위로 모두 표시합니다."
                     period={period}
                     ranks={mostUsedNormal}
                     totalTeams={totalTeams} />
