@@ -62,16 +62,12 @@ const EldainCompare = ({ view }: { view: RaidStatsView }) => {
             info="상위 팀 편성에서 엘다인 사도와 그 외(일반) 사도가 어떻게 쓰이는지를 나타냅니다.">
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
                 <MiniTrendCard
-                    label="엘다인 점유"
-                    tooltip="편성된 사도 자리 중 엘다인 사도가 차지한 비율"
+                    label="조합 내 엘다인 점유"
                     values={eldainShares}
                     seasonLabels={seasonLabels}
                     format={value => `${Math.round(value)}%`}
                     yRange={{ min: 0, max: 100 }}
                     difficultyChanges={difficultyChanges}>
-                    <span className="text-[12px] text-gray-700 dark:text-zinc-400">
-                        일반 {Math.round(100 - eldainShares[eldainShares.length - 1])}% · 전체 사도 중 엘다인 {Math.round(eldainPoolShare)}%
-                    </span>
                 </MiniTrendCard>
 
                 <UsageRankList
