@@ -1,11 +1,13 @@
 import { CharInfoType } from "../../../../data/trickcalChar";
 import { BaseLine, lineList } from "../../../../types/trickcalTypes";
 import { parseResonanceBaseName } from "../../../../utils/resonanceFunction";
-import { ComboDiversity, CompositionKey, EssentialChar, MetaChange, NewCharRate, RaidStatRate, RaidStatSeason, RankCutRatios, RankCuts, RecordMetric, Top1CompDiff } from "../types/statTypes";
+import { ComboDiversity, CompositionKey, EssentialChar, MetaChange, NewCharRate, RaidStatRate, RaidStatSeason, RankCutRatios, RankCuts, RecordMetric, Top1CompDiff, UnusedChars, UsageRank } from "../types/statTypes";
 import { METRIC_META, RANK_CUT_RANKS, STAT_SEASON_WINDOW } from "./raidStatConfig";
 
 // 필수 사도로 보는 사용률 기준 %
 const ESSENTIAL_THRESHOLD = 90;
+// 사용 횟수 순위로 보여주는 최대 순위
+const USAGE_RANK_LIMIT = 3;
 
 // 사도별 전체 사용 팀 수 (모든 열 합)
 const getNameTotals = (rates: RaidStatRate[]): Map<string, number> => {
@@ -121,6 +123,81 @@ export const calcNewCharRates = (seasons: RaidStatSeason[], info: CharInfoType):
     return result.sort((a, b) =>
         a.birthdate < b.birthdate ? -1 : a.birthdate > b.birthdate ? 1 : a.name < b.name ? -1 : 1
     );
+};
+
+// 사용되지 않은 사도: 시즌 시작 전까지 출시된 사도 중 해당 시즌 팀 편성에 한 번도 나오지 않은 사도의 수와 비율
+export const calcUnusedChars = (season: RaidStatSeason, info: CharInfoType): UnusedChars => {
+    const usedNames = new Set<string>();
+    season.rates.forEach(({ name, count }) => {
+        if (count > 0) usedNames.add(name);
+    });
+
+    let total = 0;
+    let unused = 0;
+    Object.keys(info).forEach(name => {
+        if (parseResonanceBaseName(name)) return; // 공명 사도 파생 성격 제외
+        if (info[name].birthdate > season.startDate) return;
+
+        total++;
+        if (!usedNames.has(name)) unused++;
+    });
+
+    return { unused, total, rate: total === 0 ? 0 : (unused / total) * 100 };
+};
+
+// 엘다인 점유(%): 모든 팀의 사도 자리 중 엘다인 사도가 차지한 비율
+// 사도 정보가 없는 이름은 제외
+export const calcEldainShare = (season: RaidStatSeason, info: CharInfoType): number => {
+    let total = 0;
+    let eldain = 0;
+
+    for (const { name, count } of season.rates) {
+        if (!info[name]) continue;
+
+        total += count;
+        if (info[name].eldain) eldain += count;
+    }
+
+    return total === 0 ? 0 : (eldain / total) * 100;
+};
+
+// 전체 사도 중 엘다인 사도의 비율(%)
+export const calcEldainPoolShare = (info: CharInfoType): number => {
+    const names = Object.keys(info).filter(name => !parseResonanceBaseName(name));
+    if (names.length === 0) return 0;
+
+    return (names.filter(name => info[name].eldain).length / names.length) * 100;
+};
+
+// 통계 기간 동안 팀 편성 횟수 순위 (엘다인 여부별, asc: 적게 쓰인 순 / desc: 많이 쓰인 순)
+// 같은 횟수는 공동 순위로 이름을 모두 담고, 다음 순위는 공동 인원만큼 건너뜀
+// 통계 기간 첫 시즌 시작 전에 출시된 사도만 대상 (중간에 출시된 사도는 편성될 기회가 적어 제외)
+export const calcUsageRanks = (seasons: RaidStatSeason[], info: CharInfoType, eldain: boolean, order: "asc" | "desc"): UsageRank[] => {
+    const counts = new Map<string, number>();
+    seasons.forEach(season => {
+        season.rates.forEach(({ name, count }) => {
+            counts.set(name, (counts.get(name) ?? 0) + count);
+        });
+    });
+
+    const targets = Object.keys(info)
+        .filter(name => !parseResonanceBaseName(name))
+        .filter(name => info[name].birthdate <= seasons[0].startDate)
+        .filter(name => (info[name].eldain ?? false) === eldain)
+        .map(name => ({ name, count: counts.get(name) ?? 0 }))
+        .sort((a, b) => (order === "asc" ? a.count - b.count : b.count - a.count));
+
+    const ranks: UsageRank[] = [];
+    let index = 0;
+    while (index < targets.length && index < USAGE_RANK_LIMIT) {
+        const { count } = targets[index];
+        const names = targets.filter(target => target.count === count).map(target => target.name);
+
+        ranks.push({ rank: index + 1, names, count });
+        index += names.length;
+    }
+
+    return ranks;
 };
 
 // 사도 구성 비율(%): 모든 팀의 사도 중 속성(공격 타입/역할/종족)별 비율. 합계는 100

@@ -91,6 +91,20 @@ export interface NewCharRate {
     counts: (number | null)[]; // 시즌별 사용 팀 수
 }
 
+// 사용되지 않은 사도: 시즌 시작 전까지 출시된 사도 중 해당 시즌 팀 편성에 한 번도 나오지 않은 사도
+export interface UnusedChars {
+    unused: number; // 사용되지 않은 사도 수
+    total: number; // 비교 대상 사도 수 (시즌 시작 전까지 출시)
+    rate: number; // 사용되지 않은 사도 비율 (%)
+}
+
+// 통계 기간 동안 팀 편성 횟수 순위
+export interface UsageRank {
+    rank: number; // 공동 순위는 같은 값, 다음 순위는 공동 인원만큼 건너뜀
+    names: string[]; // 같은 순위의 사도
+    count: number; // 팀 편성 횟수
+}
+
 // 사도 구성 비율 속성 (공격 타입/역할/종족)
 export type CompositionKey = "attackType" | "role" | "race";
 
@@ -120,4 +134,10 @@ export interface RaidStatsView {
     diversities: ComboDiversity[];
     rankCutRatios: Partial<Record<RecordMetric, RankCutRatios[]>>;
     top1Diffs: (Top1CompDiff | null)[];
+    unusedChars: UnusedChars[];
+    eldainShares: number[]; // 시즌별 엘다인 점유 (%)
+    eldainPoolShare: number; // 전체 사도 중 엘다인 비율 (%), 점유와 비교하는 기준
+    leastUsedEldain: UsageRank[]; // 통계 기간 동안 가장 적게 쓰인 엘다인 사도
+    mostUsedNormal: UsageRank[]; // 통계 기간 동안 가장 많이 쓰인 일반 사도
+    totalTeams: number; // 통계 기간 전체 팀 수 (편성 횟수의 분모)
 }

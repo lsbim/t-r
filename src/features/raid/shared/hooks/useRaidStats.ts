@@ -3,7 +3,7 @@ import { useRaidData } from "@/hooks/useRaidData";
 import { useMemo } from "react";
 import { CompositionKey, RaidStatsFile, RaidStatsView, RankCutRatios, RecordMetric, StatsRaidType } from "../types/statTypes";
 import { STAT_CONFIG } from "../utils/raidStatConfig";
-import { calcComboDiversity, calcComposition, calcEssentialChars, calcMetaChange, calcNewCharRates, calcRankCutRatio, diffTop1Comp, selectSeasonWindow } from "../utils/raidStats";
+import { calcComboDiversity, calcComposition, calcEldainPoolShare, calcEldainShare, calcEssentialChars, calcMetaChange, calcNewCharRates, calcRankCutRatio, calcUnusedChars, calcUsageRanks, diffTop1Comp, selectSeasonWindow } from "../utils/raidStats";
 
 const COMPOSITION_KEYS: CompositionKey[] = ["attackType", "role", "race"];
 
@@ -35,6 +35,12 @@ export const useRaidStats = (type: StatsRaidType): RaidStatsView => {
             diversities: seasons.map(season => calcComboDiversity(season)),
             rankCutRatios,
             top1Diffs: selectSeasonWindow(all.map((season, i) => (i === 0 ? null : diffTop1Comp(all[i - 1], season)))),
+            unusedChars: seasons.map(season => calcUnusedChars(season, charInfo)),
+            eldainShares: seasons.map(season => calcEldainShare(season, charInfo)),
+            eldainPoolShare: calcEldainPoolShare(charInfo),
+            leastUsedEldain: calcUsageRanks(seasons, charInfo, true, "asc"),
+            mostUsedNormal: calcUsageRanks(seasons, charInfo, false, "desc"),
+            totalTeams: seasons.reduce((sum, season) => sum + season.userTotalCount, 0),
         };
     }, [data, type]);
 };
