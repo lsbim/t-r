@@ -12,13 +12,21 @@ const LineAchievement = ({ line, ranks }: { line: BaseLine; ranks: UsageRank[] }
             <span className="text-[13px] font-bold text-gray-700 dark:text-zinc-400">{line}</span>
 
             {first && (
-                <div className="mt-2 flex flex-col items-center gap-y-1 dark:text-zinc-200">
-                    <div className="flex flex-wrap justify-center gap-2">
+                <div className="mt-2 flex flex-col items-center gap-y-1 dark:text-zinc-200 h-[150px] w-full">
+                    <div className="flex flex-wrap justify-center gap-2 overflow-hidden">
                         {first.names.map(name => (
-                            <CharacterIcon key={name} name={name} />
+                            <div
+                                className={`flex items-center justify-center rounded-lg border border-zinc-300 dark:border-zinc-700`}
+                            >
+                                <img
+                                    src={`/images/character/${name}.webp`}
+                                    alt={name}
+                                    className="object-cover w-[100px]"
+                                />
+                            </div>
                         ))}
                     </div>
-                    <span className="text-lg font-bold">위업 {first.count}개</span>
+                    <span className="text-lg font-bold">{first.count}회</span>
                 </div>
             )}
 
@@ -34,7 +42,7 @@ const LineAchievement = ({ line, ranks }: { line: BaseLine; ranks: UsageRank[] }
                                 ))}
                             </div>
 
-                            <span className="min-w-0 break-keep">{names.join(", ")} · 위업 {count}개</span>
+                            <span className="min-w-0 break-keep">{names.join(", ")} {count}회</span>
                         </div>
                     ))}
                 </div>
@@ -50,7 +58,7 @@ const Achievements = ({ view }: { view: RaidStatsView }) => {
     return (
         <StatSection
             title="위업"
-            info="통계 기간 동안 열에서 팀 편성 1위(공동 1위 포함)를 한 시즌 수입니다. 위업 수가 같으면 공동 순위로 모두 표시하며, 대충돌 2.0은 셰이디의 차원 기준입니다.">
+        >
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
                 {lineList.map(line => (
                     <LineAchievement key={line} line={line} ranks={achievements[line]} />
