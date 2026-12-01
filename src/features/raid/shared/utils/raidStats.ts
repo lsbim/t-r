@@ -7,7 +7,7 @@ import { METRIC_META, RANK_CUT_RANKS, STAT_SEASON_WINDOW } from "./raidStatConfi
 // 필수 사도로 보는 사용률 기준 %
 const ESSENTIAL_THRESHOLD = 90;
 // 사용 횟수 순위로 보여주는 최대 순위
-const USAGE_RANK_LIMIT = 3;
+const RANK_LIMIT = 3;
 
 // 사도별 전체 사용 팀 수 (모든 열 합)
 const getNameTotals = (rates: RaidStatRate[]): Map<string, number> => {
@@ -169,6 +169,22 @@ export const calcEldainPoolShare = (info: CharInfoType): number => {
     return (names.filter(name => info[name].eldain).length / names.length) * 100;
 };
 
+// 횟수가 같으면 공동 순위로 이름을 모두 담고, 다음 순위는 공동 인원만큼 건너뛰며 RANK_LIMIT위까지 담음
+// sorted: 횟수 순으로 정렬된 목록
+const toRanks = (sorted: { name: string; count: number }[]): UsageRank[] => {
+    const ranks: UsageRank[] = [];
+    let index = 0;
+    while (index < sorted.length && index < RANK_LIMIT) {
+        const { count } = sorted[index];
+        const names = sorted.filter(item => item.count === count).map(item => item.name);
+
+        ranks.push({ rank: index + 1, names, count });
+        index += names.length;
+    }
+
+    return ranks;
+};
+
 // 통계 기간 동안 팀 편성 횟수 순위 (엘다인 여부별, asc: 적게 쓰인 순 / desc: 많이 쓰인 순)
 // 같은 횟수는 공동 순위로 이름을 모두 담고, 다음 순위는 공동 인원만큼 건너뜀
 // 통계 기간 첫 시즌 시작 전에 출시된 사도만 대상 (중간에 출시된 사도는 편성될 기회가 적어 제외)
@@ -187,15 +203,44 @@ export const calcUsageRanks = (seasons: RaidStatSeason[], info: CharInfoType, el
         .map(name => ({ name, count: counts.get(name) ?? 0 }))
         .sort((a, b) => (order === "asc" ? a.count - b.count : b.count - a.count));
 
-    const ranks: UsageRank[] = [];
-    let index = 0;
-    while (index < targets.length && index < USAGE_RANK_LIMIT) {
-        const { count } = targets[index];
-        const names = targets.filter(target => target.count === count).map(target => target.name);
+    return toRanks(targets);
+};
 
-        ranks.push({ rank: index + 1, names, count });
-        index += names.length;
-    }
+// 통계 기간 내 위업 횟수 순위
+// 위업이 같으면 공동 순위, 위업 0개 사도는 제외
+export const calcAchievementRanks = (seasons: RaidStatSeason[], info: CharInfoType): Record<BaseLine, UsageRank[]> => {
+    const achievements = { 전열: new Map<string, number>(), 중열: new Map<string, number>(), 후열: new Map<string, number>() };
+
+    seasons.forEach(season => {
+        const totals = getNameTotals(season.rates);
+
+        lineList.forEach(line => {
+            // 열 그룹의 편성 횟수: 고유 열 사도는 전체 편성 횟수, 모든열 사도는 그 열에 배치된 횟수
+            const group: { name: string; count: number }[] = [];
+            totals.forEach((total, name) => {
+                if (info[name]?.line === line) {
+                    group.push({ name, count: total });
+                } else if (info[name]?.line === "모든열") {
+                    const placed = season.rates
+                        .filter(rate => rate.name === name && rate.line === line)
+                        .reduce((sum, rate) => sum + rate.count, 0);
+                    if (placed > 0) group.push({ name, count: placed });
+                }
+            });
+            if (group.length === 0) return;
+
+            const top = Math.max(...group.map(item => item.count));
+            group.filter(item => item.count === top).forEach(({ name }) => {
+                achievements[line].set(name, (achievements[line].get(name) ?? 0) + 1);
+            });
+        });
+    });
+
+    const ranks = { 전열: [], 중열: [], 후열: [] } as Record<BaseLine, UsageRank[]>;
+    lineList.forEach(line => {
+        const sorted = Array.from(achievements[line], ([name, count]) => ({ name, count })).sort((a, b) => b.count - a.count);
+        ranks[line] = toRanks(sorted);
+    });
 
     return ranks;
 };

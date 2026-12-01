@@ -98,7 +98,7 @@ export interface UnusedChars {
     rate: number; // 사용되지 않은 사도 비율 (%)
 }
 
-// 통계 기간 동안 팀 편성 횟수 순위
+// 통계 기간 동안 팀 편성 횟수, 업적 순위
 export interface UsageRank {
     rank: number; // 공동 순위는 같은 값, 다음 순위는 공동 인원만큼 건너뜀
     names: string[]; // 같은 순위의 사도
@@ -140,4 +140,5 @@ export interface RaidStatsView {
     leastUsedEldain: UsageRank[]; // 통계 기간 동안 가장 적게 쓰인 엘다인 사도
     mostUsedNormal: UsageRank[]; // 통계 기간 동안 가장 많이 쓰인 일반 사도
     totalTeams: number; // 통계 기간 전체 팀 수 (편성 횟수의 분모)
+    achievements: Record<BaseLine, UsageRank[]>; // 통계 기간 내 열별 위업 순위
 }

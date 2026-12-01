@@ -3,7 +3,7 @@ import { useRaidData } from "@/hooks/useRaidData";
 import { useMemo } from "react";
 import { CompositionKey, RaidStatsFile, RaidStatsView, RankCutRatios, RecordMetric, StatsRaidType } from "../types/statTypes";
 import { STAT_CONFIG } from "../utils/raidStatConfig";
-import { calcComboDiversity, calcComposition, calcEldainPoolShare, calcEldainShare, calcEssentialChars, calcMetaChange, calcNewCharRates, calcRankCutRatio, calcUnusedChars, calcUsageRanks, diffTop1Comp, selectSeasonWindow } from "../utils/raidStats";
+import { calcAchievementRanks, calcComboDiversity, calcComposition, calcEldainPoolShare, calcEldainShare, calcEssentialChars, calcMetaChange, calcNewCharRates, calcRankCutRatio, calcUnusedChars, calcUsageRanks, diffTop1Comp, selectSeasonWindow } from "../utils/raidStats";
 
 const COMPOSITION_KEYS: CompositionKey[] = ["attackType", "role", "race"];
 
@@ -41,6 +41,7 @@ export const useRaidStats = (type: StatsRaidType): RaidStatsView => {
             leastUsedEldain: calcUsageRanks(seasons, charInfo, true, "asc"),
             mostUsedNormal: calcUsageRanks(seasons, charInfo, false, "desc"),
             totalTeams: seasons.reduce((sum, season) => sum + season.userTotalCount, 0),
+            achievements: calcAchievementRanks(seasons, charInfo),
         };
     }, [data, type]);
 };
