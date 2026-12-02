@@ -209,9 +209,14 @@ export const calcUsageRanks = (seasons: RaidStatSeason[], info: CharInfoType, el
 // 통계 기간 내 위업 횟수 순위
 // 위업이 같으면 공동 순위, 위업 0개 사도는 제외
 export const calcAchievementRanks = (seasons: RaidStatSeason[], info: CharInfoType): Record<BaseLine, UsageRank[]> => {
-    const achievements = { 전열: new Map<string, number>(), 중열: new Map<string, number>(), 후열: new Map<string, number>() };
+    // 사도별 위업 수와 마지막으로 위업을 한 시즌의 순서(통계 기간 안에서의 인덱스)
+    const achievements: Record<BaseLine, Map<string, { count: number; last: number }>> = {
+        전열: new Map(),
+        중열: new Map(),
+        후열: new Map(),
+    };
 
-    seasons.forEach(season => {
+    seasons.forEach((season, index) => {
         const totals = getNameTotals(season.rates);
 
         lineList.forEach(line => {
@@ -231,14 +236,15 @@ export const calcAchievementRanks = (seasons: RaidStatSeason[], info: CharInfoTy
 
             const top = Math.max(...group.map(item => item.count));
             group.filter(item => item.count === top).forEach(({ name }) => {
-                achievements[line].set(name, (achievements[line].get(name) ?? 0) + 1);
+                achievements[line].set(name, { count: (achievements[line].get(name)?.count ?? 0) + 1, last: index });
             });
         });
     });
 
     const ranks = { 전열: [], 중열: [], 후열: [] } as Record<BaseLine, UsageRank[]>;
     lineList.forEach(line => {
-        const sorted = Array.from(achievements[line], ([name, count]) => ({ name, count })).sort((a, b) => b.count - a.count);
+        const sorted = Array.from(achievements[line], ([name, { count, last }]) => ({ name, count, last }))
+            .sort((a, b) => b.count - a.count || b.last - a.last || a.name.localeCompare(b.name, "ko"));
         ranks[line] = toRanks(sorted);
     });
 
