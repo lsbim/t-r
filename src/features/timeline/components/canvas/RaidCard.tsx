@@ -5,7 +5,7 @@ import { HOVER_LIFT_Y, ROW_HEIGHT } from "./MainStage";
 import { RaidNode } from "@/features/timeline/types/timelineTypes";
 import { useTheme } from "@/hooks/useTheme";
 import { usePopoverActions } from "@/features/timeline/hooks/usePopper";
-import { dragState, isTouchDevice, timelineEvents, timelineLayers } from "@/features/timeline/utils/timelineFunction";
+import { dragState, hasHoverPointer, timelineEvents, timelineLayers } from "@/features/timeline/utils/timelineFunction";
 import { RAID_CARD_HEIGHT, RAID_CARD_WIDTH } from "@/features/timeline/utils/timelineFunction";
 import { getPersonalityColor, getPersonalityDarkColor } from "@/types/trickcalTypes";
 import { getCachedImage } from "@/features/timeline/utils/imageCache";
@@ -162,12 +162,12 @@ const RaidCard: React.FC<RaidCardProps> = ({
             x={calX - CARD?.w / 2}
             y={adjustedY}
             onMouseEnter={(e) => {
-                if (dragState.get() || isTouchDevice()) return;
+                if (dragState.get() || !hasHoverPointer()) return;
                 activate(e);
             }}
             onClick={(e) => {
                 e.cancelBubble = true;
-                if (dragState.get() || isTouchDevice()) return;
+                if (dragState.get() || !hasHoverPointer()) return;
                 if (!isGrayscale) {
                     window.open(detailPath, '_blank', 'noopener,noreferrer');
                 }

@@ -6,7 +6,7 @@ import { usePopoverActions } from "../../hooks/usePopper";
 import { useTheme } from "../../../../hooks/useTheme";
 import { CharacterNode } from "../../types/timelineTypes";
 import { getPersonalityColor, getPersonalityDarkColor } from "../../../../types/trickcalTypes";
-import { dragState, isTouchDevice, timelineEvents, timelineLayers } from "../../utils/timelineFunction";
+import { dragState, hasHoverPointer, timelineEvents, timelineLayers } from "../../utils/timelineFunction";
 import { HOVER_LIFT_Y, ROW_HEIGHT } from "./MainStage";
 
 // 카드 몸통
@@ -146,12 +146,12 @@ const CharacterCard: React.FC<CharacterCardProps> = ({
             x={calX - CARD?.w / 2}
             y={adjustedY}
             onMouseEnter={(e) => {
-                if (dragState.get() || isTouchDevice()) return;
+                if (dragState.get() || !hasHoverPointer()) return;
                 activate(e);
             }}
             onClick={(e) => {
                 e.cancelBubble = true;
-                if (dragState.get() || isTouchDevice()) return;
+                if (dragState.get() || !hasHoverPointer()) return;
                 window.open(detailPath, '_blank', 'noopener,noreferrer');
             }}
             onTap={(e) => {

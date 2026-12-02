@@ -26,9 +26,11 @@ export function getDateCardPositions(dates: string[]): number[] {
     });
 }
 
-// PC는 마우스오버 터치스크린은 토글
-export function isTouchDevice(): boolean {
-    return 'ontouchstart' in window || navigator.maxTouchPoints > 0;
+// 마우스 등 호버를 지원하는 입력 장치가 있는지 확인
+export function hasHoverPointer(): boolean {
+    return window.matchMedia(
+        "(any-hover: hover) and (any-pointer: fine)"
+    ).matches;
 }
 
 // Event Emitter
