@@ -27,9 +27,9 @@ ChartJS.register(
     Tooltip,
 );
 
-// 1위는 비교 기준이라 10위·100위·300위만 그림
+// 1위는 비교 기준이라 10위, 100위, 300위만 그림
 const RANKS = RANK_CUT_RANKS.filter(rank => rank !== 1);
-const COIN_RANGE_LABELS = ['1~10위 중앙값', '11~100위 중앙값', '101~300위 중앙값'] as const;
+const COIN_RANGE_LABELS = ['1~10위', '11~100위', '101~300위'] as const;
 
 // 순위별 선 색: 같은 연보라 계열의 명도로 구분 (10위가 가장 옅고 300위가 가장 진함, 다크모드는 300위가 가장 밝음)
 // 투명도로 옅게 하면 배경과의 대비가 3:1 아래로 떨어져서 불투명한 색으로 지정
@@ -40,12 +40,11 @@ const LINE_COLORS: Record<'light' | 'dark', Partial<Record<RankCutRank, string>>
 
 // 선 끝 라벨: 점 중심에서 라벨까지의 거리(px, 마우스를 올려 커진 점보다 커야 함), 오른쪽 여백(px), 라벨끼리 최소 세로 간격(px)
 const END_LABEL_OFFSET = 12;
-const END_LABEL_PADDING = 152;
+const END_LABEL_PADDING = 120;
 const END_LABEL_GAP = 14;
 const END_LABEL_HALF_HEIGHT = 10;
 
 // 선 끝 라벨끼리 세로로 겹치면 아래쪽 라벨을 아래로 밀어낼 거리(px)
-// 애니메이션 중에도 값이 흔들리지 않도록 점의 최종 y 위치를 사용
 const getEndLabelShift = (chart: Chart, datasetIndex: number, lastIndex: number) => {
     const points = chart.data.datasets
         .map((dataset, index) => ({ index, value: dataset.data[lastIndex], y: chart.getDatasetMeta(index).data[lastIndex]?.getProps(['y'], true).y as number | undefined }))
@@ -68,10 +67,16 @@ const getEndLabelAngle = (chart: Chart, datasetIndex: number, lastIndex: number)
 const formatRatio = (value: number, unit: '배' | '%', digits = 2) =>
     unit === '%' ? `${Math.round(value)}%` : `${value.toFixed(digits)}배`;
 
+// 소수 둘째 자리(100 단위)까지 반올림하고, 끝자리 0은 생략
+const formatCoinMan = (value: number) => {
+    if (value < 1000) return value.toLocaleString();
+    return `${Number((value / 10000).toFixed(2))}만`;
+};
+
 // 툴팁에 함께 보여줄 실제 기록
 const formatRecord = (value: number, metric: RecordMetric) => {
     if (metric === 'duration') return `${value}초`;
-    if (metric === 'coin') return `${value.toLocaleString()}개`;
+    if (metric === 'coin') return `${formatCoinMan(value)}개`;
     return value.toLocaleString();
 };
 
@@ -242,7 +247,7 @@ const RankCutChart = ({ view, metrics }: { view: RaidStatsView, metrics: RecordM
             ? '구간별 코인 중앙값'
             : `순위별 ${METRIC_META[metric].label}`
         ).join(' 및 ')}>
-            <div className={`grid gap-4 ${metrics.length > 1 ? 'lg:grid-cols-2' : ''}`}>
+            <div className={`grid gap-y-4 gap-x-[-4px] ${metrics.length > 1 ? 'lg:grid-cols-2' : ''}`}>
                 {metrics.map(metric => (
                     <RankCutLine
                         key={metric}
