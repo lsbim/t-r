@@ -1,7 +1,8 @@
-import { useMemo, useState } from "react";
 import CharacterIcon from "@/components/icons/CharacterIcon";
-import { findPersonalityByName, getSeasonName } from "@/utils/function";
+import { charInfo } from "@/data/trickcalChar";
 import { useTheme } from "@/hooks/useTheme";
+import { findPersonalityByName, getSeasonName } from "@/utils/function";
+import { useMemo, useState } from "react";
 import { NewCharRate, RaidStatSeason, RaidStatsView } from "../../types/statTypes";
 import MiniTrendCard from "./MiniTrendCard";
 import StatSection from "./StatSection";
@@ -51,12 +52,9 @@ const SelectedCharCard = ({ char, seasons, seasonLabels }: {
     const first = eligible[0];
     if (!first) return null;
 
-    const latest = eligible[eligible.length - 1];
-    const prev = eligible.length > 1 ? eligible[eligible.length - 2] : null;
     const peak = eligible.reduce((best, cur) => (cur.rate > best.rate ? cur : best), first);
 
     const average = eligible.reduce((sum, { rate }) => sum + rate, 0) / eligible.length;
-    const delta = prev ? latest.rate - prev.rate : null;
     const waitDays = daysBetween(char.birthdate, seasons[first.index].startDate);
 
     const stats = [
@@ -192,7 +190,6 @@ const NewCharPickGrid = ({ view }: { view: RaidStatsView }) => {
                             <div className="flex flex-col">
                                 {chars.map(({ name, birthdate, rates, counts }) => {
                                     const isSelected = name === selectedChar.name;
-                                    const firstIndex = rates.findIndex(rate => rate !== null);
 
                                     return (
                                         <button
@@ -200,15 +197,17 @@ const NewCharPickGrid = ({ view }: { view: RaidStatsView }) => {
                                             type="button"
                                             aria-pressed={isSelected}
                                             onClick={() => setSelectedName(name)}
-                                            className={`grid w-full items-stretch rounded-md px-1 text-left transition-colors hover:bg-zinc-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-violet-500 dark:hover:bg-zinc-800 ${isSelected ? "bg-zinc-100 dark:bg-zinc-800" : ""}`}
+                                            className={`grid w-full items-stretch rounded-md pr-1 text-left transition-colors hover:bg-zinc-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-violet-500 dark:hover:bg-zinc-800 ${isSelected ? "bg-zinc-100 dark:bg-zinc-800" : ""}`}
                                             style={rowStyle}>
-                                            <span className="flex min-w-0 items-center gap-x-1 py-1.5">
-                                                <CharacterIcon name={name} type="micro" />
-                                                <span className="flex min-w-0 flex-col leading-tight">
-                                                    <span className={`truncate text-[14px] dark:text-zinc-200 ${isSelected ? "font-bold" : ""}`}>{name}</span>
-                                                    <span className="text-[12px] text-gray-700 dark:text-zinc-400">{formatDate(birthdate)}</span>
-                                                </span>
-                                            </span>
+                                            <div className={`min-w-0 py-1.5`}>
+                                                <div className={`border-l-4 border-${charInfo[name]?.personality} flex items-center gap-x-1 pl-1 dark:border-${charInfo[name]?.personality}-dark`}>
+                                                    <CharacterIcon name={name} type="micro" />
+                                                    <span className="flex min-w-0 flex-col leading-tight">
+                                                        <span className={`truncate text-[14px] dark:text-zinc-200 ${isSelected ? 'font-bold' : ''}`}>{name}</span>
+                                                        <span className={`text-[12px] text-gray-700 dark:text-zinc-400 ${isSelected ? 'font-bold' : ''}`}>{formatDate(birthdate)}</span>
+                                                    </span>
+                                                </div>
+                                            </div>
 
                                             {rates.map((rate, index) => {
                                                 const season = seasons[index];
