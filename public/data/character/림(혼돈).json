@@ -309,6 +309,19 @@
     ],
     "clashV2": [
       {
+        "seasonNumber": 10010,
+        "name": "냥만 타워",
+        "personality": "냉정",
+        "startDate": "2026-11-26",
+        "endDate": "2026-12-03",
+        "pickCount": 0,
+        "pickRate": 0,
+        "overallRank": null,
+        "lineRanks": [],
+        "totalEntries": 0,
+        "sidePickRate": 5
+      },
+      {
         "seasonNumber": 10009,
         "name": "흑화 영춘",
         "personality": "광기",
@@ -469,32 +482,32 @@
     {
       "cosName": "유령 늪의 인기쟁이",
       "cosUsedCount": 13,
-      "charTotalCount": 30,
-      "rate": 43.3,
+      "charTotalCount": 36,
+      "rate": 36.1,
       "lvl": "normal",
       "launchDate": "2026-04-02"
     },
     {
       "cosName": "연회루 혼돈 마담",
-      "cosUsedCount": 9,
-      "charTotalCount": 30,
-      "rate": 30,
+      "cosUsedCount": 11,
+      "charTotalCount": 36,
+      "rate": 30.6,
       "lvl": "pretty",
       "launchDate": "2025-10-30"
     },
     {
       "cosName": "야시장의 습격자",
-      "cosUsedCount": 7,
-      "charTotalCount": 30,
-      "rate": 23.3,
+      "cosUsedCount": 10,
+      "charTotalCount": 36,
+      "rate": 27.8,
       "lvl": "normal",
       "launchDate": "2025-07-24"
     },
     {
       "cosName": "카오틱 에이프런",
-      "cosUsedCount": 1,
-      "charTotalCount": 30,
-      "rate": 3.3,
+      "cosUsedCount": 2,
+      "charTotalCount": 36,
+      "rate": 5.6,
       "lvl": "normal",
       "launchDate": "2025-01-16"
     }

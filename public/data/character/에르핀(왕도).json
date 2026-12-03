@@ -130,6 +130,18 @@
     ],
     "clashV2": [
       {
+        "seasonNumber": 10010,
+        "name": "냥만 타워",
+        "personality": "냉정",
+        "startDate": "2026-11-26",
+        "endDate": "2026-12-03",
+        "pickCount": 300,
+        "pickRate": 100,
+        "contentType": "main",
+        "isOverall": false,
+        "line": "중열"
+      },
+      {
         "seasonNumber": 10008,
         "name": "냥만 타워",
         "personality": "활발",
@@ -500,6 +512,24 @@
     ],
     "clashV2": [
       {
+        "seasonNumber": 10010,
+        "name": "냥만 타워",
+        "personality": "냉정",
+        "startDate": "2026-11-26",
+        "endDate": "2026-12-03",
+        "pickCount": 300,
+        "pickRate": 100,
+        "overallRank": 1,
+        "lineRanks": [
+          {
+            "line": "중열",
+            "rank": 1,
+            "count": 300
+          }
+        ],
+        "totalEntries": 300
+      },
+      {
         "seasonNumber": 10009,
         "name": "흑화 영춘",
         "personality": "광기",
@@ -677,17 +707,17 @@
   "recentSkins": [
     {
       "cosName": "왕관의 주인공",
-      "cosUsedCount": 1580,
-      "charTotalCount": 2977,
+      "cosUsedCount": 1634,
+      "charTotalCount": 3075,
       "rate": 53.1,
       "lvl": "pretty",
       "launchDate": "2026-03-28"
     },
     {
       "cosName": "일일 사제장 네르핀",
-      "cosUsedCount": 751,
-      "charTotalCount": 2977,
-      "rate": 25.2,
+      "cosUsedCount": 768,
+      "charTotalCount": 3075,
+      "rate": 25,
       "lvl": "normal",
       "launchDate": "2026-03-28"
     }

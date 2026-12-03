@@ -292,6 +292,25 @@
     ],
     "clashV2": [
       {
+        "seasonNumber": 10010,
+        "name": "냥만 타워",
+        "personality": "냉정",
+        "startDate": "2026-11-26",
+        "endDate": "2026-12-03",
+        "pickCount": 1,
+        "pickRate": 0.3,
+        "overallRank": 20,
+        "lineRanks": [
+          {
+            "line": "후열",
+            "rank": 11,
+            "count": 1
+          }
+        ],
+        "totalEntries": 300,
+        "sidePickRate": 2.7
+      },
+      {
         "seasonNumber": 10009,
         "name": "흑화 영춘",
         "personality": "광기",
@@ -457,16 +476,16 @@
   "recentSkins": [
     {
       "cosName": "차원이 다른 과학 유령",
-      "cosUsedCount": 19,
-      "charTotalCount": 35,
-      "rate": 54.3,
+      "cosUsedCount": 15,
+      "charTotalCount": 34,
+      "rate": 44.1,
       "lvl": "normal",
       "launchDate": "2026-06-25"
     },
     {
       "cosName": "콜사인 캐시페라투",
       "cosUsedCount": 1,
-      "charTotalCount": 35,
+      "charTotalCount": 34,
       "rate": 2.9,
       "lvl": "normal",
       "launchDate": "2025-07-03"

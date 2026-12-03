@@ -364,6 +364,25 @@
     ],
     "clashV2": [
       {
+        "seasonNumber": 10010,
+        "name": "냥만 타워",
+        "personality": "냉정",
+        "startDate": "2026-11-26",
+        "endDate": "2026-12-03",
+        "pickCount": 19,
+        "pickRate": 6.3,
+        "overallRank": 13,
+        "lineRanks": [
+          {
+            "line": "전열",
+            "rank": 5,
+            "count": 19
+          }
+        ],
+        "totalEntries": 300,
+        "sidePickRate": 4.3
+      },
+      {
         "seasonNumber": 10009,
         "name": "흑화 영춘",
         "personality": "광기",
@@ -541,25 +560,25 @@
   "recentSkins": [
     {
       "cosName": "교단의 성찬 파티",
-      "cosUsedCount": 219,
-      "charTotalCount": 446,
-      "rate": 49.1,
+      "cosUsedCount": 228,
+      "charTotalCount": 462,
+      "rate": 49.4,
       "lvl": "normal",
       "launchDate": "2026-01-08"
     },
     {
       "cosName": "한 때 한가닥",
-      "cosUsedCount": 99,
-      "charTotalCount": 446,
-      "rate": 22.2,
+      "cosUsedCount": 97,
+      "charTotalCount": 462,
+      "rate": 21,
       "lvl": "normal",
       "launchDate": "2024-06-06"
     },
     {
       "cosName": "개인 교습 나들이",
-      "cosUsedCount": 88,
-      "charTotalCount": 446,
-      "rate": 19.7,
+      "cosUsedCount": 95,
+      "charTotalCount": 462,
+      "rate": 20.6,
       "lvl": "normal",
       "launchDate": "2024-09-05"
     }

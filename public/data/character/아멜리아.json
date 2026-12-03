@@ -280,6 +280,19 @@
     ],
     "clashV2": [
       {
+        "seasonNumber": 10010,
+        "name": "냥만 타워",
+        "personality": "냉정",
+        "startDate": "2026-11-26",
+        "endDate": "2026-12-03",
+        "pickCount": 0,
+        "pickRate": 0,
+        "overallRank": null,
+        "lineRanks": [],
+        "totalEntries": 0,
+        "sidePickRate": 1.3
+      },
+      {
         "seasonNumber": 10009,
         "name": "흑화 영춘",
         "personality": "광기",
@@ -427,27 +440,27 @@
   "recentSkins": [
     {
       "cosName": "아이돌",
-      "cosUsedCount": 12,
-      "charTotalCount": 18,
-      "rate": 66.7,
+      "cosUsedCount": 10,
+      "charTotalCount": 17,
+      "rate": 58.8,
       "lvl": "normal",
       "launchDate": "-"
     },
     {
-      "cosName": "파티 애프터 모나티엄",
-      "cosUsedCount": 3,
-      "charTotalCount": 18,
-      "rate": 16.7,
-      "lvl": "normal",
-      "launchDate": "2025-06-05"
-    },
-    {
       "cosName": "당신의 토끼 집사장",
-      "cosUsedCount": 3,
-      "charTotalCount": 18,
-      "rate": 16.7,
+      "cosUsedCount": 5,
+      "charTotalCount": 17,
+      "rate": 29.4,
       "lvl": "normal",
       "launchDate": "2025-05-29"
+    },
+    {
+      "cosName": "파티 애프터 모나티엄",
+      "cosUsedCount": 2,
+      "charTotalCount": 17,
+      "rate": 11.8,
+      "lvl": "normal",
+      "launchDate": "2025-06-05"
     }
   ]
 }

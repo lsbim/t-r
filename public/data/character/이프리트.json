@@ -256,6 +256,24 @@
     ],
     "clashV2": [
       {
+        "seasonNumber": 10010,
+        "name": "냥만 타워",
+        "personality": "냉정",
+        "startDate": "2026-11-26",
+        "endDate": "2026-12-03",
+        "pickCount": 1,
+        "pickRate": 0.3,
+        "overallRank": 20,
+        "lineRanks": [
+          {
+            "line": "전열",
+            "rank": 7,
+            "count": 1
+          }
+        ],
+        "totalEntries": 300
+      },
+      {
         "seasonNumber": 10009,
         "name": "흑화 영춘",
         "personality": "광기",
@@ -391,5 +409,14 @@
       "totalEntries": 300
     }
   ],
-  "recentSkins": []
+  "recentSkins": [
+    {
+      "cosName": "딥 다크 판타지아",
+      "cosUsedCount": 1,
+      "charTotalCount": 1,
+      "rate": 100,
+      "lvl": "normal",
+      "launchDate": "2025-09-25"
+    }
+  ]
 }

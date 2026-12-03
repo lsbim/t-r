@@ -256,6 +256,25 @@
     ],
     "clashV2": [
       {
+        "seasonNumber": 10010,
+        "name": "냥만 타워",
+        "personality": "냉정",
+        "startDate": "2026-11-26",
+        "endDate": "2026-12-03",
+        "pickCount": 5,
+        "pickRate": 1.7,
+        "overallRank": 15,
+        "lineRanks": [
+          {
+            "line": "전열",
+            "rank": 6,
+            "count": 5
+          }
+        ],
+        "totalEntries": 300,
+        "sidePickRate": 2
+      },
+      {
         "seasonNumber": 10009,
         "name": "흑화 영춘",
         "personality": "광기",
@@ -421,25 +440,25 @@
   "recentSkins": [
     {
       "cosName": "히어로의 여름 바캉스",
-      "cosUsedCount": 86,
-      "charTotalCount": 142,
-      "rate": 60.6,
+      "cosUsedCount": 81,
+      "charTotalCount": 132,
+      "rate": 61.4,
       "lvl": "normal",
       "launchDate": "2026-07-23"
     },
     {
       "cosName": "사료반 반장",
-      "cosUsedCount": 37,
-      "charTotalCount": 142,
-      "rate": 26.1,
+      "cosUsedCount": 33,
+      "charTotalCount": 132,
+      "rate": 25,
       "lvl": "normal",
       "launchDate": "2025-05-01"
     },
     {
       "cosName": "포근포근 나들이",
-      "cosUsedCount": 19,
-      "charTotalCount": 142,
-      "rate": 13.4,
+      "cosUsedCount": 18,
+      "charTotalCount": 132,
+      "rate": 13.6,
       "lvl": "normal",
       "launchDate": "2025-04-17"
     }

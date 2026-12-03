@@ -388,6 +388,25 @@
     ],
     "clashV2": [
       {
+        "seasonNumber": 10010,
+        "name": "냥만 타워",
+        "personality": "냉정",
+        "startDate": "2026-11-26",
+        "endDate": "2026-12-03",
+        "pickCount": 2,
+        "pickRate": 0.7,
+        "overallRank": 18,
+        "lineRanks": [
+          {
+            "line": "후열",
+            "rank": 9,
+            "count": 2
+          }
+        ],
+        "totalEntries": 300,
+        "sidePickRate": 1
+      },
+      {
         "seasonNumber": 10009,
         "name": "흑화 영춘",
         "personality": "광기",
@@ -593,25 +612,33 @@
   "recentSkins": [
     {
       "cosName": "발랄한 현장학습",
-      "cosUsedCount": 7,
-      "charTotalCount": 17,
-      "rate": 41.2,
+      "cosUsedCount": 10,
+      "charTotalCount": 20,
+      "rate": 50,
       "lvl": "normal",
       "launchDate": "2025-02-06"
     },
     {
       "cosName": "풀오토 고딕",
-      "cosUsedCount": 2,
-      "charTotalCount": 17,
-      "rate": 11.8,
+      "cosUsedCount": 3,
+      "charTotalCount": 20,
+      "rate": 15,
       "lvl": "normal",
       "launchDate": "2026-02-05"
     },
     {
+      "cosName": "왕궁의 화젯거리",
+      "cosUsedCount": 1,
+      "charTotalCount": 20,
+      "rate": 5,
+      "lvl": "pretty",
+      "launchDate": "2025-02-06"
+    },
+    {
       "cosName": "깡총이 파자마",
       "cosUsedCount": 1,
-      "charTotalCount": 17,
-      "rate": 5.9,
+      "charTotalCount": 20,
+      "rate": 5,
       "lvl": "normal",
       "launchDate": "2025-09-18"
     }

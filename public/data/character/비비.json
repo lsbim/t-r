@@ -578,6 +578,25 @@
     ],
     "clashV2": [
       {
+        "seasonNumber": 10010,
+        "name": "냥만 타워",
+        "personality": "냉정",
+        "startDate": "2026-11-26",
+        "endDate": "2026-12-03",
+        "pickCount": 27,
+        "pickRate": 9,
+        "overallRank": 12,
+        "lineRanks": [
+          {
+            "line": "전열",
+            "rank": 4,
+            "count": 27
+          }
+        ],
+        "totalEntries": 300,
+        "sidePickRate": 20.3
+      },
+      {
         "seasonNumber": 10009,
         "name": "흑화 영춘",
         "personality": "광기",
@@ -773,40 +792,40 @@
   "recentSkins": [
     {
       "cosName": "칠흑의 다크 스완",
-      "cosUsedCount": 333,
-      "charTotalCount": 643,
-      "rate": 51.8,
+      "cosUsedCount": 329,
+      "charTotalCount": 640,
+      "rate": 51.4,
       "lvl": "pretty",
       "launchDate": "2026-01-22"
     },
     {
       "cosName": "풀하트 매직",
-      "cosUsedCount": 129,
-      "charTotalCount": 643,
-      "rate": 20.1,
+      "cosUsedCount": 123,
+      "charTotalCount": 640,
+      "rate": 19.2,
       "lvl": "pretty",
       "launchDate": "2025-04-03"
     },
     {
       "cosName": "스며드는 잿빛 장막",
-      "cosUsedCount": 101,
-      "charTotalCount": 643,
-      "rate": 15.7,
+      "cosUsedCount": 106,
+      "charTotalCount": 640,
+      "rate": 16.6,
       "lvl": "normal",
       "launchDate": "2025-11-13"
     },
     {
       "cosName": "유혹의 용족",
-      "cosUsedCount": 11,
-      "charTotalCount": 643,
-      "rate": 1.7,
+      "cosUsedCount": 13,
+      "charTotalCount": 640,
+      "rate": 2,
       "lvl": "normal",
       "launchDate": "2025-01-09"
     },
     {
       "cosName": "최후의 흑막",
       "cosUsedCount": 10,
-      "charTotalCount": 643,
+      "charTotalCount": 640,
       "rate": 1.6,
       "lvl": "normal",
       "launchDate": "2025-01-09"

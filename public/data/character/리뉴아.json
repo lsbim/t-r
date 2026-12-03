@@ -229,6 +229,18 @@
     ],
     "clashV2": [
       {
+        "seasonNumber": 10010,
+        "name": "냥만 타워",
+        "personality": "냉정",
+        "startDate": "2026-11-26",
+        "endDate": "2026-12-03",
+        "pickCount": 300,
+        "pickRate": 100,
+        "contentType": "main",
+        "isOverall": false,
+        "line": "중열"
+      },
+      {
         "seasonNumber": 10009,
         "name": "흑화 영춘",
         "personality": "광기",
@@ -671,6 +683,24 @@
     ],
     "clashV2": [
       {
+        "seasonNumber": 10010,
+        "name": "냥만 타워",
+        "personality": "냉정",
+        "startDate": "2026-11-26",
+        "endDate": "2026-12-03",
+        "pickCount": 300,
+        "pickRate": 100,
+        "overallRank": 1,
+        "lineRanks": [
+          {
+            "line": "중열",
+            "rank": 1,
+            "count": 300
+          }
+        ],
+        "totalEntries": 300
+      },
+      {
         "seasonNumber": 10009,
         "name": "흑화 영춘",
         "personality": "광기",
@@ -874,19 +904,27 @@
   "recentSkins": [
     {
       "cosName": "여신 강림",
-      "cosUsedCount": 1123,
+      "cosUsedCount": 1018,
       "charTotalCount": 2617,
-      "rate": 42.9,
+      "rate": 38.9,
       "lvl": "pretty",
       "launchDate": "2025-02-20"
     },
     {
       "cosName": "여유로운 시간",
-      "cosUsedCount": 950,
+      "cosUsedCount": 874,
       "charTotalCount": 2617,
-      "rate": 36.3,
+      "rate": 33.4,
       "lvl": "normal",
       "launchDate": "2025-02-20"
+    },
+    {
+      "cosName": "영겁을 머금은 수정 꽃",
+      "cosUsedCount": 225,
+      "charTotalCount": 2617,
+      "rate": 8.6,
+      "lvl": "pretty",
+      "launchDate": "2026-11-26"
     }
   ]
 }

@@ -19,6 +19,18 @@
     "frontier": [],
     "clashV2": [
       {
+        "seasonNumber": 10010,
+        "name": "냥만 타워",
+        "personality": "냉정",
+        "startDate": "2026-11-26",
+        "endDate": "2026-12-03",
+        "pickCount": 164,
+        "pickRate": 54.7,
+        "contentType": "side",
+        "isOverall": true,
+        "line": null
+      },
+      {
         "seasonNumber": 10009,
         "name": "흑화 영춘",
         "personality": "광기",
@@ -502,6 +514,19 @@
     ],
     "clashV2": [
       {
+        "seasonNumber": 10010,
+        "name": "냥만 타워",
+        "personality": "냉정",
+        "startDate": "2026-11-26",
+        "endDate": "2026-12-03",
+        "pickCount": 0,
+        "pickRate": 0,
+        "overallRank": null,
+        "lineRanks": [],
+        "totalEntries": 0,
+        "sidePickRate": 54.7
+      },
+      {
         "seasonNumber": 10009,
         "name": "흑화 영춘",
         "personality": "광기",
@@ -710,19 +735,27 @@
   "recentSkins": [
     {
       "cosName": "창공의 하얀 날개",
-      "cosUsedCount": 556,
-      "charTotalCount": 1042,
-      "rate": 53.4,
+      "cosUsedCount": 492,
+      "charTotalCount": 1031,
+      "rate": 47.7,
       "lvl": "pretty",
       "launchDate": "2025-09-27"
     },
     {
       "cosName": "수인마을 북부 대공",
-      "cosUsedCount": 198,
-      "charTotalCount": 1042,
-      "rate": 19,
+      "cosUsedCount": 185,
+      "charTotalCount": 1031,
+      "rate": 17.9,
       "lvl": "normal",
       "launchDate": "2025-09-27"
+    },
+    {
+      "cosName": "화화호검 티백",
+      "cosUsedCount": 93,
+      "charTotalCount": 1031,
+      "rate": 9,
+      "lvl": "normal",
+      "launchDate": "2026-11-12"
     }
   ]
 }

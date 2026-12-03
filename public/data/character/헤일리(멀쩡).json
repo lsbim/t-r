@@ -274,6 +274,19 @@
     ],
     "clashV2": [
       {
+        "seasonNumber": 10010,
+        "name": "냥만 타워",
+        "personality": "냉정",
+        "startDate": "2026-11-26",
+        "endDate": "2026-12-03",
+        "pickCount": 0,
+        "pickRate": 0,
+        "overallRank": null,
+        "lineRanks": [],
+        "totalEntries": 0,
+        "sidePickRate": 3.7
+      },
+      {
         "seasonNumber": 10009,
         "name": "흑화 영춘",
         "personality": "광기",
@@ -429,17 +442,17 @@
   "recentSkins": [
     {
       "cosName": "거친 파도 속으로",
-      "cosUsedCount": 42,
-      "charTotalCount": 66,
-      "rate": 63.6,
+      "cosUsedCount": 41,
+      "charTotalCount": 56,
+      "rate": 73.2,
       "lvl": "normal",
       "launchDate": "2026-07-23"
     },
     {
       "cosName": "하늘을 가르는 매버릭",
-      "cosUsedCount": 8,
-      "charTotalCount": 66,
-      "rate": 12.1,
+      "cosUsedCount": 5,
+      "charTotalCount": 56,
+      "rate": 8.9,
       "lvl": "normal",
       "launchDate": "2026-04-09"
     }

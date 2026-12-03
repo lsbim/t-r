@@ -268,6 +268,24 @@
     ],
     "clashV2": [
       {
+        "seasonNumber": 10010,
+        "name": "냥만 타워",
+        "personality": "냉정",
+        "startDate": "2026-11-26",
+        "endDate": "2026-12-03",
+        "pickCount": 278,
+        "pickRate": 92.7,
+        "overallRank": 7,
+        "lineRanks": [
+          {
+            "line": "후열",
+            "rank": 2,
+            "count": 278
+          }
+        ],
+        "totalEntries": 300
+      },
+      {
         "seasonNumber": 10009,
         "name": "흑화 영춘",
         "personality": "광기",
@@ -414,9 +432,9 @@
   "recentSkins": [
     {
       "cosName": "거침없는 앵아치",
-      "cosUsedCount": 85,
-      "charTotalCount": 358,
-      "rate": 23.7,
+      "cosUsedCount": 152,
+      "charTotalCount": 636,
+      "rate": 23.9,
       "lvl": "normal",
       "launchDate": "2026-08-13"
     }

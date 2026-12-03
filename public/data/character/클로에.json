@@ -304,6 +304,19 @@
     ],
     "clashV2": [
       {
+        "seasonNumber": 10010,
+        "name": "냥만 타워",
+        "personality": "냉정",
+        "startDate": "2026-11-26",
+        "endDate": "2026-12-03",
+        "pickCount": 0,
+        "pickRate": 0,
+        "overallRank": null,
+        "lineRanks": [],
+        "totalEntries": 0,
+        "sidePickRate": 17
+      },
+      {
         "seasonNumber": 10009,
         "name": "흑화 영춘",
         "personality": "광기",
@@ -463,32 +476,32 @@
   "recentSkins": [
     {
       "cosName": "살구꽃과 어흥이",
-      "cosUsedCount": 184,
-      "charTotalCount": 213,
-      "rate": 86.4,
+      "cosUsedCount": 171,
+      "charTotalCount": 199,
+      "rate": 85.9,
       "lvl": "pretty",
       "launchDate": "2026-04-16"
     },
     {
       "cosName": "테디 더 나이트메어",
-      "cosUsedCount": 15,
-      "charTotalCount": 213,
-      "rate": 7,
+      "cosUsedCount": 12,
+      "charTotalCount": 199,
+      "rate": 6,
       "lvl": "normal",
       "launchDate": "2025-11-13"
     },
     {
       "cosName": "트렌디 트로피컬",
       "cosUsedCount": 4,
-      "charTotalCount": 213,
-      "rate": 1.9,
+      "charTotalCount": 199,
+      "rate": 2,
       "lvl": "pretty",
       "launchDate": "2025-07-31"
     },
     {
       "cosName": "럭셔리 테일러",
       "cosUsedCount": 1,
-      "charTotalCount": 213,
+      "charTotalCount": 199,
       "rate": 0.5,
       "lvl": "normal",
       "launchDate": "2024-10-31"

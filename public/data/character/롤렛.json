@@ -316,6 +316,25 @@
     ],
     "clashV2": [
       {
+        "seasonNumber": 10010,
+        "name": "냥만 타워",
+        "personality": "냉정",
+        "startDate": "2026-11-26",
+        "endDate": "2026-12-03",
+        "pickCount": 14,
+        "pickRate": 4.7,
+        "overallRank": 14,
+        "lineRanks": [
+          {
+            "line": "후열",
+            "rank": 6,
+            "count": 14
+          }
+        ],
+        "totalEntries": 300,
+        "sidePickRate": 5
+      },
+      {
         "seasonNumber": 10009,
         "name": "흑화 영춘",
         "personality": "광기",
@@ -493,17 +512,17 @@
   "recentSkins": [
     {
       "cosName": "롱 레인지 서비스",
-      "cosUsedCount": 130,
-      "charTotalCount": 208,
-      "rate": 62.5,
+      "cosUsedCount": 139,
+      "charTotalCount": 218,
+      "rate": 63.8,
       "lvl": "normal",
       "launchDate": "2026-02-05"
     },
     {
       "cosName": "봉봉한 바캉스",
-      "cosUsedCount": 16,
-      "charTotalCount": 208,
-      "rate": 7.7,
+      "cosUsedCount": 17,
+      "charTotalCount": 218,
+      "rate": 7.8,
       "lvl": "normal",
       "launchDate": "2025-08-21"
     }

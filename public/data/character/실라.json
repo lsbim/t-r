@@ -343,6 +343,19 @@
     ],
     "clashV2": [
       {
+        "seasonNumber": 10010,
+        "name": "냥만 타워",
+        "personality": "냉정",
+        "startDate": "2026-11-26",
+        "endDate": "2026-12-03",
+        "pickCount": 0,
+        "pickRate": 0,
+        "overallRank": null,
+        "lineRanks": [],
+        "totalEntries": 0,
+        "sidePickRate": 3
+      },
+      {
         "seasonNumber": 10009,
         "name": "흑화 영춘",
         "personality": "광기",
@@ -508,25 +521,25 @@
   "recentSkins": [
     {
       "cosName": "불어오는 정복의 바람",
-      "cosUsedCount": 22,
-      "charTotalCount": 47,
-      "rate": 46.8,
+      "cosUsedCount": 15,
+      "charTotalCount": 38,
+      "rate": 39.5,
       "lvl": "normal",
       "launchDate": "2026-06-25"
     },
     {
       "cosName": "해변의 하늬바람",
-      "cosUsedCount": 14,
-      "charTotalCount": 47,
-      "rate": 29.8,
+      "cosUsedCount": 11,
+      "charTotalCount": 38,
+      "rate": 28.9,
       "lvl": "normal",
       "launchDate": "2025-07-24"
     },
     {
       "cosName": "엑스텐 스피릿",
-      "cosUsedCount": 5,
-      "charTotalCount": 47,
-      "rate": 10.6,
+      "cosUsedCount": 4,
+      "charTotalCount": 38,
+      "rate": 10.5,
       "lvl": "normal",
       "launchDate": "2024-11-14"
     }

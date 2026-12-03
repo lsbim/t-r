@@ -256,6 +256,25 @@
     ],
     "clashV2": [
       {
+        "seasonNumber": 10010,
+        "name": "냥만 타워",
+        "personality": "냉정",
+        "startDate": "2026-11-26",
+        "endDate": "2026-12-03",
+        "pickCount": 1,
+        "pickRate": 0.3,
+        "overallRank": 20,
+        "lineRanks": [
+          {
+            "line": "전열",
+            "rank": 7,
+            "count": 1
+          }
+        ],
+        "totalEntries": 300,
+        "sidePickRate": 8
+      },
+      {
         "seasonNumber": 10009,
         "name": "흑화 영춘",
         "personality": "광기",
@@ -402,9 +421,9 @@
   "recentSkins": [
     {
       "cosName": "포근포근 반짝이는 휴식",
-      "cosUsedCount": 39,
-      "charTotalCount": 111,
-      "rate": 35.1,
+      "cosUsedCount": 51,
+      "charTotalCount": 136,
+      "rate": 37.5,
       "lvl": "normal",
       "launchDate": "2026-08-27"
     }

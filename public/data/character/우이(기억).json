@@ -298,6 +298,25 @@
     ],
     "clashV2": [
       {
+        "seasonNumber": 10010,
+        "name": "냥만 타워",
+        "personality": "냉정",
+        "startDate": "2026-11-26",
+        "endDate": "2026-12-03",
+        "pickCount": 1,
+        "pickRate": 0.3,
+        "overallRank": 20,
+        "lineRanks": [
+          {
+            "line": "후열",
+            "rank": 11,
+            "count": 1
+          }
+        ],
+        "totalEntries": 300,
+        "sidePickRate": 17
+      },
+      {
         "seasonNumber": 10009,
         "name": "흑화 영춘",
         "personality": "광기",
@@ -449,17 +468,17 @@
   "recentSkins": [
     {
       "cosName": "이슬빛 방울 의사",
-      "cosUsedCount": 471,
-      "charTotalCount": 1096,
-      "rate": 43,
+      "cosUsedCount": 487,
+      "charTotalCount": 1148,
+      "rate": 42.4,
       "lvl": "pretty",
       "launchDate": "2026-09-24"
     },
     {
       "cosName": "계란빛 츄리닝 메이드",
-      "cosUsedCount": 412,
-      "charTotalCount": 1096,
-      "rate": 37.6,
+      "cosUsedCount": 438,
+      "charTotalCount": 1148,
+      "rate": 38.2,
       "lvl": "normal",
       "launchDate": "2026-09-24"
     }

@@ -7,6 +7,18 @@
     "frontier": [],
     "clashV2": [
       {
+        "seasonNumber": 10010,
+        "name": "냥만 타워",
+        "personality": "냉정",
+        "startDate": "2026-11-26",
+        "endDate": "2026-12-03",
+        "pickCount": 122,
+        "pickRate": 40.7,
+        "contentType": "side",
+        "isOverall": false,
+        "line": "후열"
+      },
+      {
         "seasonNumber": 10009,
         "name": "흑화 영춘",
         "personality": "광기",
@@ -317,6 +329,19 @@
     ],
     "clashV2": [
       {
+        "seasonNumber": 10010,
+        "name": "냥만 타워",
+        "personality": "냉정",
+        "startDate": "2026-11-26",
+        "endDate": "2026-12-03",
+        "pickCount": 0,
+        "pickRate": 0,
+        "overallRank": null,
+        "lineRanks": [],
+        "totalEntries": 0,
+        "sidePickRate": 40.7
+      },
+      {
         "seasonNumber": 10009,
         "name": "흑화 영춘",
         "personality": "광기",
@@ -482,25 +507,25 @@
   "recentSkins": [
     {
       "cosName": "스카이 로지스틱스",
-      "cosUsedCount": 140,
-      "charTotalCount": 354,
-      "rate": 39.5,
+      "cosUsedCount": 137,
+      "charTotalCount": 370,
+      "rate": 37,
       "lvl": "normal",
       "launchDate": "2026-04-30"
     },
     {
       "cosName": "슈파 드럼 비트",
-      "cosUsedCount": 78,
-      "charTotalCount": 354,
-      "rate": 22,
+      "cosUsedCount": 89,
+      "charTotalCount": 370,
+      "rate": 24.1,
       "lvl": "normal",
       "launchDate": "2025-06-26"
     },
     {
       "cosName": "폭주족 슈팡",
-      "cosUsedCount": 14,
-      "charTotalCount": 354,
-      "rate": 4,
+      "cosUsedCount": 16,
+      "charTotalCount": 370,
+      "rate": 4.3,
       "lvl": "normal",
       "launchDate": "2025-01-23"
     }

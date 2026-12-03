@@ -429,6 +429,19 @@
     ],
     "clashV2": [
       {
+        "seasonNumber": 10010,
+        "name": "냥만 타워",
+        "personality": "냉정",
+        "startDate": "2026-11-26",
+        "endDate": "2026-12-03",
+        "pickCount": 0,
+        "pickRate": 0,
+        "overallRank": null,
+        "lineRanks": [],
+        "totalEntries": 0,
+        "sidePickRate": 49.3
+      },
+      {
         "seasonNumber": 10009,
         "name": "흑화 영춘",
         "personality": "광기",
@@ -606,32 +619,32 @@
   "recentSkins": [
     {
       "cosName": "겨울의 마녀",
-      "cosUsedCount": 546,
-      "charTotalCount": 621,
-      "rate": 87.9,
+      "cosUsedCount": 541,
+      "charTotalCount": 622,
+      "rate": 87,
       "lvl": "pretty",
       "launchDate": "2026-06-11"
     },
     {
       "cosName": "첫 눈송이의 춤사위",
-      "cosUsedCount": 33,
-      "charTotalCount": 621,
-      "rate": 5.3,
+      "cosUsedCount": 36,
+      "charTotalCount": 622,
+      "rate": 5.8,
       "lvl": "normal",
       "launchDate": "2025-11-13"
     },
     {
       "cosName": "새벽의 블루문",
-      "cosUsedCount": 16,
-      "charTotalCount": 621,
-      "rate": 2.6,
+      "cosUsedCount": 18,
+      "charTotalCount": 622,
+      "rate": 2.9,
       "lvl": "pretty",
       "launchDate": "2025-04-24"
     },
     {
       "cosName": "빙상 레이스",
       "cosUsedCount": 1,
-      "charTotalCount": 621,
+      "charTotalCount": 622,
       "rate": 0.2,
       "lvl": "normal",
       "launchDate": "2024-11-28"
@@ -639,7 +652,7 @@
     {
       "cosName": "추억과 피안화",
       "cosUsedCount": 1,
-      "charTotalCount": 621,
+      "charTotalCount": 622,
       "rate": 0.2,
       "lvl": "normal",
       "launchDate": "2024-11-28"
