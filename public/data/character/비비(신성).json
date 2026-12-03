@@ -31,6 +31,18 @@
     ],
     "clashV2": [
       {
+        "seasonNumber": 10010,
+        "name": "냥만 타워",
+        "personality": "냉정",
+        "startDate": "2026-11-26",
+        "endDate": "2026-12-03",
+        "pickCount": 300,
+        "pickRate": 100,
+        "contentType": "main",
+        "isOverall": false,
+        "line": "중열"
+      },
+      {
         "seasonNumber": 10009,
         "name": "흑화 영춘",
         "personality": "광기",
@@ -346,6 +358,24 @@
     ],
     "clashV2": [
       {
+        "seasonNumber": 10010,
+        "name": "냥만 타워",
+        "personality": "냉정",
+        "startDate": "2026-11-26",
+        "endDate": "2026-12-03",
+        "pickCount": 300,
+        "pickRate": 100,
+        "overallRank": 1,
+        "lineRanks": [
+          {
+            "line": "중열",
+            "rank": 1,
+            "count": 300
+          }
+        ],
+        "totalEntries": 300
+      },
+      {
         "seasonNumber": 10009,
         "name": "흑화 영춘",
         "personality": "광기",
@@ -536,16 +566,16 @@
   "recentSkins": [
     {
       "cosName": "환상통 말기 환자",
-      "cosUsedCount": 1296,
-      "charTotalCount": 2966,
-      "rate": 43.7,
+      "cosUsedCount": 1425,
+      "charTotalCount": 3266,
+      "rate": 43.6,
       "lvl": "pretty",
       "launchDate": "2026-09-24"
     },
     {
       "cosName": "하늘빛 마음 한 스푼",
-      "cosUsedCount": 1061,
-      "charTotalCount": 2966,
+      "cosUsedCount": 1169,
+      "charTotalCount": 3266,
       "rate": 35.8,
       "lvl": "normal",
       "launchDate": "2026-09-24"

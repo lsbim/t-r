@@ -274,6 +274,19 @@
     ],
     "clashV2": [
       {
+        "seasonNumber": 10010,
+        "name": "냥만 타워",
+        "personality": "냉정",
+        "startDate": "2026-11-26",
+        "endDate": "2026-12-03",
+        "pickCount": 0,
+        "pickRate": 0,
+        "overallRank": null,
+        "lineRanks": [],
+        "totalEntries": 0,
+        "sidePickRate": 2.7
+      },
+      {
         "seasonNumber": 10009,
         "name": "흑화 영춘",
         "personality": "광기",
@@ -428,24 +441,24 @@
     {
       "cosName": "스타디움의 푸른 장미",
       "cosUsedCount": 8,
-      "charTotalCount": 18,
-      "rate": 44.4,
+      "charTotalCount": 21,
+      "rate": 38.1,
       "lvl": "normal",
       "launchDate": "2026-03-05"
     },
     {
       "cosName": "도전! 액트리스 바니",
       "cosUsedCount": 4,
-      "charTotalCount": 18,
-      "rate": 22.2,
+      "charTotalCount": 21,
+      "rate": 19,
       "lvl": "normal",
       "launchDate": "2025-05-29"
     },
     {
       "cosName": "시상식의 액트리스",
-      "cosUsedCount": 3,
-      "charTotalCount": 18,
-      "rate": 16.7,
+      "cosUsedCount": 4,
+      "charTotalCount": 21,
+      "rate": 19,
       "lvl": "normal",
       "launchDate": "2024-11-14"
     }

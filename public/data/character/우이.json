@@ -496,6 +496,19 @@
     ],
     "clashV2": [
       {
+        "seasonNumber": 10010,
+        "name": "냥만 타워",
+        "personality": "냉정",
+        "startDate": "2026-11-26",
+        "endDate": "2026-12-03",
+        "pickCount": 0,
+        "pickRate": 0,
+        "overallRank": null,
+        "lineRanks": [],
+        "totalEntries": 0,
+        "sidePickRate": 34
+      },
+      {
         "seasonNumber": 10009,
         "name": "흑화 영춘",
         "personality": "광기",
@@ -685,40 +698,40 @@
   "recentSkins": [
     {
       "cosName": "빛바랜 기억",
-      "cosUsedCount": 756,
-      "charTotalCount": 1219,
-      "rate": 62,
+      "cosUsedCount": 740,
+      "charTotalCount": 1210,
+      "rate": 61.2,
       "lvl": "pretty",
       "launchDate": "2026-07-09"
     },
     {
       "cosName": "맑은 기도의 빗방울",
       "cosUsedCount": 172,
-      "charTotalCount": 1219,
-      "rate": 14.1,
+      "charTotalCount": 1210,
+      "rate": 14.2,
       "lvl": "normal",
       "launchDate": "2025-11-13"
     },
     {
       "cosName": "행복한 어린 왕녀",
-      "cosUsedCount": 140,
-      "charTotalCount": 1219,
+      "cosUsedCount": 139,
+      "charTotalCount": 1210,
       "rate": 11.5,
       "lvl": "pretty",
       "launchDate": "2025-08-28"
     },
     {
       "cosName": "동심의 햇살",
-      "cosUsedCount": 57,
-      "charTotalCount": 1219,
-      "rate": 4.7,
+      "cosUsedCount": 58,
+      "charTotalCount": 1210,
+      "rate": 4.8,
       "lvl": "normal",
       "launchDate": "2024-08-22"
     },
     {
       "cosName": "개운한 행복",
       "cosUsedCount": 5,
-      "charTotalCount": 1219,
+      "charTotalCount": 1210,
       "rate": 0.4,
       "lvl": "normal",
       "launchDate": "2024-08-22"

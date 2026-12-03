@@ -313,6 +313,25 @@
     ],
     "clashV2": [
       {
+        "seasonNumber": 10010,
+        "name": "냥만 타워",
+        "personality": "냉정",
+        "startDate": "2026-11-26",
+        "endDate": "2026-12-03",
+        "pickCount": 1,
+        "pickRate": 0.3,
+        "overallRank": 20,
+        "lineRanks": [
+          {
+            "line": "후열",
+            "rank": 11,
+            "count": 1
+          }
+        ],
+        "totalEntries": 300,
+        "sidePickRate": 2
+      },
+      {
         "seasonNumber": 10009,
         "name": "흑화 영춘",
         "personality": "광기",
@@ -472,25 +491,25 @@
   "recentSkins": [
     {
       "cosName": "빛나는 짙은 밤",
-      "cosUsedCount": 5,
-      "charTotalCount": 14,
-      "rate": 35.7,
+      "cosUsedCount": 6,
+      "charTotalCount": 16,
+      "rate": 37.5,
       "lvl": "pretty",
       "launchDate": "2025-11-27"
     },
     {
       "cosName": "학생회장의 품격",
       "cosUsedCount": 4,
-      "charTotalCount": 14,
-      "rate": 28.6,
+      "charTotalCount": 16,
+      "rate": 25,
       "lvl": "normal",
       "launchDate": "2024-11-14"
     },
     {
       "cosName": "초강력 안전요원",
-      "cosUsedCount": 3,
-      "charTotalCount": 14,
-      "rate": 21.4,
+      "cosUsedCount": 4,
+      "charTotalCount": 16,
+      "rate": 25,
       "lvl": "normal",
       "launchDate": "2025-07-24"
     }

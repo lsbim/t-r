@@ -256,6 +256,24 @@
     ],
     "clashV2": [
       {
+        "seasonNumber": 10010,
+        "name": "냥만 타워",
+        "personality": "냉정",
+        "startDate": "2026-11-26",
+        "endDate": "2026-12-03",
+        "pickCount": 62,
+        "pickRate": 20.7,
+        "overallRank": 10,
+        "lineRanks": [
+          {
+            "line": "후열",
+            "rank": 4,
+            "count": 62
+          }
+        ],
+        "totalEntries": 300
+      },
+      {
         "seasonNumber": 10009,
         "name": "흑화 영춘",
         "personality": "광기",
@@ -391,5 +409,14 @@
       "totalEntries": 300
     }
   ],
-  "recentSkins": []
+  "recentSkins": [
+    {
+      "cosName": "일상 속 드러나는 마법",
+      "cosUsedCount": 19,
+      "charTotalCount": 62,
+      "rate": 30.6,
+      "lvl": "normal",
+      "launchDate": "2026-11-19"
+    }
+  ]
 }

@@ -274,6 +274,19 @@
     ],
     "clashV2": [
       {
+        "seasonNumber": 10010,
+        "name": "냥만 타워",
+        "personality": "냉정",
+        "startDate": "2026-11-26",
+        "endDate": "2026-12-03",
+        "pickCount": 0,
+        "pickRate": 0,
+        "overallRank": null,
+        "lineRanks": [],
+        "totalEntries": 0,
+        "sidePickRate": 3.7
+      },
+      {
         "seasonNumber": 10009,
         "name": "흑화 영춘",
         "personality": "광기",
@@ -427,17 +440,17 @@
   "recentSkins": [
     {
       "cosName": "미스 모나티엄 진",
-      "cosUsedCount": 32,
-      "charTotalCount": 41,
-      "rate": 78,
+      "cosUsedCount": 31,
+      "charTotalCount": 39,
+      "rate": 79.5,
       "lvl": "pretty",
       "launchDate": "2025-09-04"
     },
     {
       "cosName": "아이돌 쇼다운! 시장님",
       "cosUsedCount": 3,
-      "charTotalCount": 41,
-      "rate": 7.3,
+      "charTotalCount": 39,
+      "rate": 7.7,
       "lvl": "normal",
       "launchDate": "2025-07-31"
     }

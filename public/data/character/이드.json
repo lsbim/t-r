@@ -382,6 +382,19 @@
     ],
     "clashV2": [
       {
+        "seasonNumber": 10010,
+        "name": "냥만 타워",
+        "personality": "냉정",
+        "startDate": "2026-11-26",
+        "endDate": "2026-12-03",
+        "pickCount": 0,
+        "pickRate": 0,
+        "overallRank": null,
+        "lineRanks": [],
+        "totalEntries": 0,
+        "sidePickRate": 45.7
+      },
+      {
         "seasonNumber": 10009,
         "name": "흑화 영춘",
         "personality": "광기",
@@ -553,33 +566,33 @@
   "recentSkins": [
     {
       "cosName": "꿈속에서 다시 만난",
-      "cosUsedCount": 469,
-      "charTotalCount": 559,
-      "rate": 83.9,
+      "cosUsedCount": 476,
+      "charTotalCount": 577,
+      "rate": 82.5,
       "lvl": "pretty",
       "launchDate": "2026-02-19"
     },
     {
       "cosName": "잠든 별의 예지몽",
-      "cosUsedCount": 42,
-      "charTotalCount": 559,
-      "rate": 7.5,
+      "cosUsedCount": 44,
+      "charTotalCount": 577,
+      "rate": 7.6,
       "lvl": "normal",
       "launchDate": "2025-11-13"
     },
     {
       "cosName": "꿈 같은 순간",
-      "cosUsedCount": 30,
-      "charTotalCount": 559,
-      "rate": 5.4,
+      "cosUsedCount": 37,
+      "charTotalCount": 577,
+      "rate": 6.4,
       "lvl": "pretty",
       "launchDate": "2025-01-30"
     },
     {
       "cosName": "영원의 기다림",
-      "cosUsedCount": 3,
-      "charTotalCount": 559,
-      "rate": 0.5,
+      "cosUsedCount": 4,
+      "charTotalCount": 577,
+      "rate": 0.7,
       "lvl": "normal",
       "launchDate": "2025-01-30"
     }

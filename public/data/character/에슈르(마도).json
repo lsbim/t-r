@@ -274,6 +274,19 @@
     ],
     "clashV2": [
       {
+        "seasonNumber": 10010,
+        "name": "냥만 타워",
+        "personality": "냉정",
+        "startDate": "2026-11-26",
+        "endDate": "2026-12-03",
+        "pickCount": 0,
+        "pickRate": 0,
+        "overallRank": null,
+        "lineRanks": [],
+        "totalEntries": 0,
+        "sidePickRate": 4
+      },
+      {
         "seasonNumber": 10009,
         "name": "흑화 영춘",
         "personality": "광기",
@@ -414,9 +427,9 @@
   "recentSkins": [
     {
       "cosName": "힐링을 위한 해변 산책",
-      "cosUsedCount": 26,
-      "charTotalCount": 35,
-      "rate": 74.3,
+      "cosUsedCount": 31,
+      "charTotalCount": 47,
+      "rate": 66,
       "lvl": "normal",
       "launchDate": "2026-07-30"
     }

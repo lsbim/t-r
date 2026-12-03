@@ -322,6 +322,19 @@
     ],
     "clashV2": [
       {
+        "seasonNumber": 10010,
+        "name": "냥만 타워",
+        "personality": "냉정",
+        "startDate": "2026-11-26",
+        "endDate": "2026-12-03",
+        "pickCount": 0,
+        "pickRate": 0,
+        "overallRank": null,
+        "lineRanks": [],
+        "totalEntries": 0,
+        "sidePickRate": 30
+      },
+      {
         "seasonNumber": 10009,
         "name": "흑화 영춘",
         "personality": "광기",
@@ -487,32 +500,32 @@
   "recentSkins": [
     {
       "cosName": "오케스토리의 지휘자",
-      "cosUsedCount": 272,
-      "charTotalCount": 315,
-      "rate": 86.3,
+      "cosUsedCount": 256,
+      "charTotalCount": 296,
+      "rate": 86.5,
       "lvl": "pretty",
       "launchDate": "2026-03-19"
     },
     {
       "cosName": "화살촉에 실려 온 이야기",
       "cosUsedCount": 22,
-      "charTotalCount": 315,
-      "rate": 7,
+      "charTotalCount": 296,
+      "rate": 7.4,
       "lvl": "normal",
       "launchDate": "2025-11-13"
     },
     {
       "cosName": "오직 당신만을 위한",
-      "cosUsedCount": 7,
-      "charTotalCount": 315,
-      "rate": 2.2,
+      "cosUsedCount": 6,
+      "charTotalCount": 296,
+      "rate": 2,
       "lvl": "pretty",
       "launchDate": "2024-10-03"
     },
     {
       "cosName": "열심 열심 응원단장",
       "cosUsedCount": 1,
-      "charTotalCount": 315,
+      "charTotalCount": 296,
       "rate": 0.3,
       "lvl": "normal",
       "launchDate": "2024-10-03"

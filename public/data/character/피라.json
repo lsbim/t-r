@@ -256,6 +256,19 @@
     ],
     "clashV2": [
       {
+        "seasonNumber": 10010,
+        "name": "냥만 타워",
+        "personality": "냉정",
+        "startDate": "2026-11-26",
+        "endDate": "2026-12-03",
+        "pickCount": 0,
+        "pickRate": 0,
+        "overallRank": null,
+        "lineRanks": [],
+        "totalEntries": 0,
+        "sidePickRate": 2.3
+      },
+      {
         "seasonNumber": 10009,
         "name": "흑화 영춘",
         "personality": "광기",
@@ -401,9 +414,9 @@
   "recentSkins": [
     {
       "cosName": "껌 좀 씹어본 용족",
-      "cosUsedCount": 52,
-      "charTotalCount": 53,
-      "rate": 98.1,
+      "cosUsedCount": 34,
+      "charTotalCount": 35,
+      "rate": 97.1,
       "lvl": "normal",
       "launchDate": "2025-10-02"
     }

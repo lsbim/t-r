@@ -286,6 +286,19 @@
     ],
     "clashV2": [
       {
+        "seasonNumber": 10010,
+        "name": "냥만 타워",
+        "personality": "냉정",
+        "startDate": "2026-11-26",
+        "endDate": "2026-12-03",
+        "pickCount": 0,
+        "pickRate": 0,
+        "overallRank": null,
+        "lineRanks": [],
+        "totalEntries": 0,
+        "sidePickRate": 15.7
+      },
+      {
         "seasonNumber": 10009,
         "name": "흑화 영춘",
         "personality": "광기",
@@ -451,17 +464,17 @@
   "recentSkins": [
     {
       "cosName": "악어는 아거! 아거!",
-      "cosUsedCount": 64,
-      "charTotalCount": 195,
-      "rate": 32.8,
+      "cosUsedCount": 53,
+      "charTotalCount": 200,
+      "rate": 26.5,
       "lvl": "normal",
       "launchDate": "2025-08-28"
     },
     {
       "cosName": "끝내주는 악당!",
-      "cosUsedCount": 31,
-      "charTotalCount": 195,
-      "rate": 15.9,
+      "cosUsedCount": 52,
+      "charTotalCount": 200,
+      "rate": 26,
       "lvl": "normal",
       "launchDate": "2026-10-15"
     }

@@ -535,6 +535,25 @@
     ],
     "clashV2": [
       {
+        "seasonNumber": 10010,
+        "name": "냥만 타워",
+        "personality": "냉정",
+        "startDate": "2026-11-26",
+        "endDate": "2026-12-03",
+        "pickCount": 1,
+        "pickRate": 0.3,
+        "overallRank": 20,
+        "lineRanks": [
+          {
+            "line": "전열",
+            "rank": 7,
+            "count": 1
+          }
+        ],
+        "totalEntries": 300,
+        "sidePickRate": 6.7
+      },
+      {
         "seasonNumber": 10009,
         "name": "흑화 영춘",
         "personality": "광기",
@@ -740,27 +759,35 @@
   "recentSkins": [
     {
       "cosName": "하늘을 호령하는 포효",
-      "cosUsedCount": 596,
-      "charTotalCount": 1407,
-      "rate": 42.4,
+      "cosUsedCount": 604,
+      "charTotalCount": 1132,
+      "rate": 53.4,
       "lvl": "pretty",
       "launchDate": "2026-09-03"
     },
     {
       "cosName": "교단 군기반장",
-      "cosUsedCount": 514,
-      "charTotalCount": 1407,
-      "rate": 36.5,
+      "cosUsedCount": 323,
+      "charTotalCount": 1132,
+      "rate": 28.5,
       "lvl": "pretty",
       "launchDate": "2025-06-05"
     },
     {
       "cosName": "거친 해변의 서퍼",
-      "cosUsedCount": 68,
-      "charTotalCount": 1407,
-      "rate": 4.8,
+      "cosUsedCount": 41,
+      "charTotalCount": 1132,
+      "rate": 3.6,
       "lvl": "normal",
       "launchDate": "2025-06-05"
+    },
+    {
+      "cosName": "질풍망아 디왕란",
+      "cosUsedCount": 7,
+      "charTotalCount": 1132,
+      "rate": 0.6,
+      "lvl": "normal",
+      "launchDate": "2026-11-12"
     }
   ]
 }

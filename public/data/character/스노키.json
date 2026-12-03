@@ -7,6 +7,18 @@
     "frontier": [],
     "clashV2": [
       {
+        "seasonNumber": 10010,
+        "name": "냥만 타워",
+        "personality": "냉정",
+        "startDate": "2026-11-26",
+        "endDate": "2026-12-03",
+        "pickCount": 144,
+        "pickRate": 48,
+        "contentType": "side",
+        "isOverall": false,
+        "line": "전열"
+      },
+      {
         "seasonNumber": 10009,
         "name": "흑화 영춘",
         "personality": "광기",
@@ -341,6 +353,19 @@
     ],
     "clashV2": [
       {
+        "seasonNumber": 10010,
+        "name": "냥만 타워",
+        "personality": "냉정",
+        "startDate": "2026-11-26",
+        "endDate": "2026-12-03",
+        "pickCount": 0,
+        "pickRate": 0,
+        "overallRank": null,
+        "lineRanks": [],
+        "totalEntries": 0,
+        "sidePickRate": 48
+      },
+      {
         "seasonNumber": 10009,
         "name": "흑화 영춘",
         "personality": "광기",
@@ -512,17 +537,17 @@
   "recentSkins": [
     {
       "cosName": "와일드 파티 비기너",
-      "cosUsedCount": 347,
-      "charTotalCount": 638,
-      "rate": 54.4,
+      "cosUsedCount": 331,
+      "charTotalCount": 622,
+      "rate": 53.2,
       "lvl": "normal",
       "launchDate": "2026-01-08"
     },
     {
       "cosName": "쇼핑 파탈 갱스터",
-      "cosUsedCount": 35,
-      "charTotalCount": 638,
-      "rate": 5.5,
+      "cosUsedCount": 37,
+      "charTotalCount": 622,
+      "rate": 5.9,
       "lvl": "normal",
       "launchDate": "2025-08-07"
     }

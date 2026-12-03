@@ -316,6 +316,25 @@
     ],
     "clashV2": [
       {
+        "seasonNumber": 10010,
+        "name": "냥만 타워",
+        "personality": "냉정",
+        "startDate": "2026-11-26",
+        "endDate": "2026-12-03",
+        "pickCount": 5,
+        "pickRate": 1.7,
+        "overallRank": 15,
+        "lineRanks": [
+          {
+            "line": "후열",
+            "rank": 7,
+            "count": 5
+          }
+        ],
+        "totalEntries": 300,
+        "sidePickRate": 13
+      },
+      {
         "seasonNumber": 10009,
         "name": "흑화 영춘",
         "personality": "광기",
@@ -489,19 +508,27 @@
   "recentSkins": [
     {
       "cosName": "왕관의 수여자",
-      "cosUsedCount": 696,
-      "charTotalCount": 1445,
-      "rate": 48.2,
+      "cosUsedCount": 567,
+      "charTotalCount": 1201,
+      "rate": 47.2,
       "lvl": "pretty",
       "launchDate": "2026-03-26"
     },
     {
       "cosName": "일일 요정 여왕",
-      "cosUsedCount": 499,
-      "charTotalCount": 1445,
-      "rate": 34.5,
+      "cosUsedCount": 401,
+      "charTotalCount": 1201,
+      "rate": 33.4,
       "lvl": "normal",
       "launchDate": "2026-03-26"
+    },
+    {
+      "cosName": "일도즉빡 네빡쳐",
+      "cosUsedCount": 20,
+      "charTotalCount": 1201,
+      "rate": 1.7,
+      "lvl": "normal",
+      "launchDate": "2026-11-12"
     }
   ]
 }

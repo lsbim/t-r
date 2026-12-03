@@ -292,6 +292,25 @@
     ],
     "clashV2": [
       {
+        "seasonNumber": 10010,
+        "name": "냥만 타워",
+        "personality": "냉정",
+        "startDate": "2026-11-26",
+        "endDate": "2026-12-03",
+        "pickCount": 1,
+        "pickRate": 0.3,
+        "overallRank": 20,
+        "lineRanks": [
+          {
+            "line": "후열",
+            "rank": 11,
+            "count": 1
+          }
+        ],
+        "totalEntries": 300,
+        "sidePickRate": 22.3
+      },
+      {
         "seasonNumber": 10009,
         "name": "흑화 영춘",
         "personality": "광기",
@@ -457,9 +476,9 @@
   "recentSkins": [
     {
       "cosName": "이국의 전통 체험",
-      "cosUsedCount": 134,
-      "charTotalCount": 681,
-      "rate": 19.7,
+      "cosUsedCount": 136,
+      "charTotalCount": 703,
+      "rate": 19.3,
       "lvl": "normal",
       "launchDate": "2026-07-02"
     }

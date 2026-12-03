@@ -364,6 +364,19 @@
     ],
     "clashV2": [
       {
+        "seasonNumber": 10010,
+        "name": "냥만 타워",
+        "personality": "냉정",
+        "startDate": "2026-11-26",
+        "endDate": "2026-12-03",
+        "pickCount": 0,
+        "pickRate": 0,
+        "overallRank": null,
+        "lineRanks": [],
+        "totalEntries": 0,
+        "sidePickRate": 20.3
+      },
+      {
         "seasonNumber": 10009,
         "name": "흑화 영춘",
         "personality": "광기",
@@ -559,16 +572,16 @@
     {
       "cosName": "기내식 준비 완료",
       "cosUsedCount": 155,
-      "charTotalCount": 318,
-      "rate": 48.7,
+      "charTotalCount": 325,
+      "rate": 47.7,
       "lvl": "normal",
       "launchDate": "2026-04-30"
     },
     {
       "cosName": "사교계의 악역 영애",
-      "cosUsedCount": 46,
-      "charTotalCount": 318,
-      "rate": 14.5,
+      "cosUsedCount": 52,
+      "charTotalCount": 325,
+      "rate": 16,
       "lvl": "normal",
       "launchDate": "2025-04-24"
     }

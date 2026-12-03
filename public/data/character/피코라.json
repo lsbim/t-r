@@ -280,6 +280,19 @@
     ],
     "clashV2": [
       {
+        "seasonNumber": 10010,
+        "name": "냥만 타워",
+        "personality": "냉정",
+        "startDate": "2026-11-26",
+        "endDate": "2026-12-03",
+        "pickCount": 0,
+        "pickRate": 0,
+        "overallRank": null,
+        "lineRanks": [],
+        "totalEntries": 0,
+        "sidePickRate": 4
+      },
+      {
         "seasonNumber": 10009,
         "name": "흑화 영춘",
         "personality": "광기",
@@ -439,25 +452,25 @@
   "recentSkins": [
     {
       "cosName": "트윙클 스윗 리본",
-      "cosUsedCount": 43,
-      "charTotalCount": 55,
-      "rate": 78.2,
+      "cosUsedCount": 42,
+      "charTotalCount": 48,
+      "rate": 87.5,
       "lvl": "normal",
       "launchDate": "2026-01-08"
     },
     {
       "cosName": "반짝 별빛 마녀",
-      "cosUsedCount": 8,
-      "charTotalCount": 55,
-      "rate": 14.5,
+      "cosUsedCount": 5,
+      "charTotalCount": 48,
+      "rate": 10.4,
       "lvl": "normal",
       "launchDate": "2025-02-06"
     },
     {
       "cosName": "천재 영재 마녀",
-      "cosUsedCount": 4,
-      "charTotalCount": 55,
-      "rate": 7.3,
+      "cosUsedCount": 1,
+      "charTotalCount": 48,
+      "rate": 2.1,
       "lvl": "normal",
       "launchDate": "2025-05-01"
     }

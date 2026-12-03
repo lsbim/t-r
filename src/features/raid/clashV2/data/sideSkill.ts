@@ -94,6 +94,16 @@ export const sideSkillList: sideSkill[] = [
         krName: '되XX 수 X어',
         description: '일반 공격이 2회 적중할 때마다,\nn%의 피해를 입히는\n투사체를 발사한다.\n공격 속도 n% 증가\n받는 피해량 n% 증가',
     },
+    {
+        name: 'clashV2Side18',
+        krName: 'X망 찾X 삼X리',
+        description: '고학년 스킬 사용 시 10초 동안\n저학년 스킬 피해량이 n%\n증가한다.\n상태 이상 피해량이 n%\n증가한다.\n회복량이 n% 감소한다.',
+    },
+    {
+        name: 'clashV2Side19',
+        krName: 'X늘을 X을듯한 X세',
+        description: '아군 사도의 일반 공격이 5번\n적중할 때마다 n%의 피해를\n입히는 폭발이 발생한다.\n공격 속도가 n% 증가한다.\n받는 피해량이 n% 증가한다.',
+    },
 ]
 
 export const SIDE_SKILL_COLORS = [

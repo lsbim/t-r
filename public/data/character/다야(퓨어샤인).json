@@ -268,6 +268,19 @@
     ],
     "clashV2": [
       {
+        "seasonNumber": 10010,
+        "name": "냥만 타워",
+        "personality": "냉정",
+        "startDate": "2026-11-26",
+        "endDate": "2026-12-03",
+        "pickCount": 0,
+        "pickRate": 0,
+        "overallRank": null,
+        "lineRanks": [],
+        "totalEntries": 0,
+        "sidePickRate": 2
+      },
+      {
         "seasonNumber": 10009,
         "name": "흑화 영춘",
         "personality": "광기",
@@ -418,19 +431,27 @@
   "recentSkins": [
     {
       "cosName": "샤이닝 비즈니스",
-      "cosUsedCount": 12,
-      "charTotalCount": 32,
-      "rate": 37.5,
+      "cosUsedCount": 14,
+      "charTotalCount": 31,
+      "rate": 45.2,
       "lvl": "normal",
       "launchDate": "2026-08-20"
     },
     {
       "cosName": "샤이닝 바니",
-      "cosUsedCount": 10,
-      "charTotalCount": 32,
-      "rate": 31.3,
+      "cosUsedCount": 9,
+      "charTotalCount": 31,
+      "rate": 29,
       "lvl": "normal",
       "launchDate": "2026-01-29"
+    },
+    {
+      "cosName": "샤이닝 오리지널",
+      "cosUsedCount": 1,
+      "charTotalCount": 31,
+      "rate": 3.2,
+      "lvl": "normal",
+      "launchDate": "2026-09-24"
     }
   ]
 }

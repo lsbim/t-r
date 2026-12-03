@@ -438,6 +438,25 @@
     ],
     "clashV2": [
       {
+        "seasonNumber": 10010,
+        "name": "냥만 타워",
+        "personality": "냉정",
+        "startDate": "2026-11-26",
+        "endDate": "2026-12-03",
+        "pickCount": 243,
+        "pickRate": 81,
+        "overallRank": 8,
+        "lineRanks": [
+          {
+            "line": "전열",
+            "rank": 3,
+            "count": 243
+          }
+        ],
+        "totalEntries": 300,
+        "sidePickRate": 1
+      },
+      {
         "seasonNumber": 10009,
         "name": "흑화 영춘",
         "personality": "광기",
@@ -700,49 +719,49 @@
   "recentSkins": [
     {
       "cosName": "피어나는 꽃처럼",
-      "cosUsedCount": 764,
-      "charTotalCount": 1358,
-      "rate": 56.3,
+      "cosUsedCount": 847,
+      "charTotalCount": 1529,
+      "rate": 55.4,
       "lvl": "pretty",
       "launchDate": "2026-10-01"
     },
     {
-      "cosName": "전통의 사도",
-      "cosUsedCount": 154,
-      "charTotalCount": 1358,
-      "rate": 11.3,
-      "lvl": "pretty",
-      "launchDate": "2024-09-26"
-    },
-    {
       "cosName": "야식군사 죠갈연",
-      "cosUsedCount": 132,
-      "charTotalCount": 1358,
-      "rate": 9.7,
+      "cosUsedCount": 245,
+      "charTotalCount": 1529,
+      "rate": 16,
       "lvl": "normal",
       "launchDate": "2026-11-12"
     },
     {
+      "cosName": "전통의 사도",
+      "cosUsedCount": 133,
+      "charTotalCount": 1529,
+      "rate": 8.7,
+      "lvl": "pretty",
+      "launchDate": "2024-09-26"
+    },
+    {
       "cosName": "댄스 크루 달링",
-      "cosUsedCount": 79,
-      "charTotalCount": 1358,
-      "rate": 5.8,
+      "cosUsedCount": 76,
+      "charTotalCount": 1529,
+      "rate": 5,
       "lvl": "normal",
       "launchDate": "2025-07-17"
     },
     {
       "cosName": "개인적 피크닉",
-      "cosUsedCount": 75,
-      "charTotalCount": 1358,
-      "rate": 5.5,
+      "cosUsedCount": 70,
+      "charTotalCount": 1529,
+      "rate": 4.6,
       "lvl": "normal",
       "launchDate": "2024-09-26"
     },
     {
       "cosName": "폭신 폭신 슬리퍼",
       "cosUsedCount": 48,
-      "charTotalCount": 1358,
-      "rate": 3.5,
+      "charTotalCount": 1529,
+      "rate": 3.1,
       "lvl": "normal",
       "launchDate": "2024-09-26"
     }

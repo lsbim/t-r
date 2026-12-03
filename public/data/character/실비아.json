@@ -97,6 +97,18 @@
     ],
     "clashV2": [
       {
+        "seasonNumber": 10010,
+        "name": "냥만 타워",
+        "personality": "냉정",
+        "startDate": "2026-11-26",
+        "endDate": "2026-12-03",
+        "pickCount": 300,
+        "pickRate": 100,
+        "contentType": "main",
+        "isOverall": false,
+        "line": "전열"
+      },
+      {
         "seasonNumber": 10009,
         "name": "흑화 영춘",
         "personality": "광기",
@@ -455,6 +467,24 @@
     ],
     "clashV2": [
       {
+        "seasonNumber": 10010,
+        "name": "냥만 타워",
+        "personality": "냉정",
+        "startDate": "2026-11-26",
+        "endDate": "2026-12-03",
+        "pickCount": 300,
+        "pickRate": 100,
+        "overallRank": 1,
+        "lineRanks": [
+          {
+            "line": "전열",
+            "rank": 1,
+            "count": 300
+          }
+        ],
+        "totalEntries": 300
+      },
+      {
         "seasonNumber": 10009,
         "name": "흑화 영춘",
         "personality": "광기",
@@ -617,25 +647,25 @@
   "recentSkins": [
     {
       "cosName": "소녀의 단아한 발걸음",
-      "cosUsedCount": 1311,
+      "cosUsedCount": 1216,
       "charTotalCount": 3295,
-      "rate": 39.8,
+      "rate": 36.9,
       "lvl": "pretty",
       "launchDate": "2026-06-18"
     },
     {
       "cosName": "태동하는 은빛",
-      "cosUsedCount": 985,
+      "cosUsedCount": 1170,
       "charTotalCount": 3295,
-      "rate": 29.9,
+      "rate": 35.5,
       "lvl": "normal",
       "launchDate": "2026-09-24"
     },
     {
       "cosName": "내가 체육관의 유망주",
-      "cosUsedCount": 464,
+      "cosUsedCount": 427,
       "charTotalCount": 3295,
-      "rate": 14.1,
+      "rate": 13,
       "lvl": "normal",
       "launchDate": "2026-06-18"
     }

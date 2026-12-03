@@ -280,6 +280,19 @@
     ],
     "clashV2": [
       {
+        "seasonNumber": 10010,
+        "name": "냥만 타워",
+        "personality": "냉정",
+        "startDate": "2026-11-26",
+        "endDate": "2026-12-03",
+        "pickCount": 0,
+        "pickRate": 0,
+        "overallRank": null,
+        "lineRanks": [],
+        "totalEntries": 0,
+        "sidePickRate": 0.7
+      },
+      {
         "seasonNumber": 10009,
         "name": "흑화 영춘",
         "personality": "광기",
@@ -445,19 +458,11 @@
   "recentSkins": [
     {
       "cosName": "크리미널 하우스키핑",
-      "cosUsedCount": 5,
+      "cosUsedCount": 6,
       "charTotalCount": 6,
-      "rate": 83.3,
+      "rate": 100,
       "lvl": "normal",
       "launchDate": "2026-02-05"
-    },
-    {
-      "cosName": "오늘의 날씨는 맑음",
-      "cosUsedCount": 1,
-      "charTotalCount": 6,
-      "rate": 16.7,
-      "lvl": "normal",
-      "launchDate": "2025-09-25"
     }
   ]
 }

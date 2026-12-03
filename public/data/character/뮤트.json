@@ -382,6 +382,25 @@
     ],
     "clashV2": [
       {
+        "seasonNumber": 10010,
+        "name": "냥만 타워",
+        "personality": "냉정",
+        "startDate": "2026-11-26",
+        "endDate": "2026-12-03",
+        "pickCount": 169,
+        "pickRate": 56.3,
+        "overallRank": 9,
+        "lineRanks": [
+          {
+            "line": "후열",
+            "rank": 3,
+            "count": 169
+          }
+        ],
+        "totalEntries": 300,
+        "sidePickRate": 0.3
+      },
+      {
         "seasonNumber": 10009,
         "name": "흑화 영춘",
         "personality": "광기",
@@ -587,25 +606,25 @@
   "recentSkins": [
     {
       "cosName": "수온 측정의 여운",
-      "cosUsedCount": 638,
-      "charTotalCount": 1460,
-      "rate": 43.7,
+      "cosUsedCount": 611,
+      "charTotalCount": 1489,
+      "rate": 41,
       "lvl": "normal",
       "launchDate": "2025-10-16"
     },
     {
       "cosName": "가장 은밀한 고양이",
-      "cosUsedCount": 291,
-      "charTotalCount": 1460,
-      "rate": 19.9,
+      "cosUsedCount": 354,
+      "charTotalCount": 1489,
+      "rate": 23.8,
       "lvl": "normal",
       "launchDate": "2026-10-15"
     },
     {
       "cosName": "위험한 옆집 스파이",
-      "cosUsedCount": 95,
-      "charTotalCount": 1460,
-      "rate": 6.5,
+      "cosUsedCount": 92,
+      "charTotalCount": 1489,
+      "rate": 6.2,
       "lvl": "normal",
       "launchDate": "2025-09-11"
     }

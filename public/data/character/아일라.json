@@ -347,6 +347,19 @@
     ],
     "clashV2": [
       {
+        "seasonNumber": 10010,
+        "name": "냥만 타워",
+        "personality": "냉정",
+        "startDate": "2026-11-26",
+        "endDate": "2026-12-03",
+        "pickCount": 0,
+        "pickRate": 0,
+        "overallRank": null,
+        "lineRanks": [],
+        "totalEntries": 0,
+        "sidePickRate": 12
+      },
+      {
         "seasonNumber": 10009,
         "name": "흑화 영춘",
         "personality": "광기",
@@ -541,17 +554,17 @@
   "recentSkins": [
     {
       "cosName": "버닝 다운 빌런",
-      "cosUsedCount": 392,
-      "charTotalCount": 889,
-      "rate": 44.1,
+      "cosUsedCount": 334,
+      "charTotalCount": 744,
+      "rate": 44.9,
       "lvl": "normal",
       "launchDate": "2026-05-28"
     },
     {
       "cosName": "카우치 볼케이노",
-      "cosUsedCount": 140,
-      "charTotalCount": 889,
-      "rate": 15.7,
+      "cosUsedCount": 116,
+      "charTotalCount": 744,
+      "rate": 15.6,
       "lvl": "normal",
       "launchDate": "2025-12-18"
     }

@@ -603,6 +603,24 @@
     ],
     "clashV2": [
       {
+        "seasonNumber": 10010,
+        "name": "냥만 타워",
+        "personality": "냉정",
+        "startDate": "2026-11-26",
+        "endDate": "2026-12-03",
+        "pickCount": 299,
+        "pickRate": 99.7,
+        "overallRank": 6,
+        "lineRanks": [
+          {
+            "line": "전열",
+            "rank": 2,
+            "count": 299
+          }
+        ],
+        "totalEntries": 300
+      },
+      {
         "seasonNumber": 10009,
         "name": "흑화 영춘",
         "personality": "광기",
@@ -808,35 +826,35 @@
   "recentSkins": [
     {
       "cosName": "존재감 넘치는 구미호",
-      "cosUsedCount": 2299,
-      "charTotalCount": 3237,
-      "rate": 71,
+      "cosUsedCount": 2415,
+      "charTotalCount": 3259,
+      "rate": 74.1,
       "lvl": "pretty",
       "launchDate": "2026-08-06"
     },
     {
+      "cosName": "겁령독희 벨소화",
+      "cosUsedCount": 270,
+      "charTotalCount": 3259,
+      "rate": 8.3,
+      "lvl": "normal",
+      "launchDate": "2026-11-12"
+    },
+    {
       "cosName": "존재감 넘치는 바니",
-      "cosUsedCount": 251,
-      "charTotalCount": 3237,
-      "rate": 7.8,
+      "cosUsedCount": 173,
+      "charTotalCount": 3259,
+      "rate": 5.3,
       "lvl": "normal",
       "launchDate": "2025-03-27"
     },
     {
       "cosName": "존재감 넘치는 인어",
-      "cosUsedCount": 179,
-      "charTotalCount": 3237,
-      "rate": 5.5,
+      "cosUsedCount": 86,
+      "charTotalCount": 3259,
+      "rate": 2.6,
       "lvl": "pretty",
       "launchDate": "2025-03-27"
-    },
-    {
-      "cosName": "겁령독희 벨소화",
-      "cosUsedCount": 135,
-      "charTotalCount": 3237,
-      "rate": 4.2,
-      "lvl": "normal",
-      "launchDate": "2026-11-12"
     }
   ]
 }

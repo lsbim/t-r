@@ -268,6 +268,19 @@
     ],
     "clashV2": [
       {
+        "seasonNumber": 10010,
+        "name": "냥만 타워",
+        "personality": "냉정",
+        "startDate": "2026-11-26",
+        "endDate": "2026-12-03",
+        "pickCount": 0,
+        "pickRate": 0,
+        "overallRank": null,
+        "lineRanks": [],
+        "totalEntries": 0,
+        "sidePickRate": 7.3
+      },
+      {
         "seasonNumber": 10009,
         "name": "흑화 영춘",
         "personality": "광기",
@@ -428,20 +441,20 @@
   ],
   "recentSkins": [
     {
-      "cosName": "푸른 바다의 전학생",
-      "cosUsedCount": 191,
-      "charTotalCount": 670,
-      "rate": 28.5,
-      "lvl": "normal",
-      "launchDate": "2026-04-23"
-    },
-    {
       "cosName": "심해 속 바다토끼",
-      "cosUsedCount": 157,
-      "charTotalCount": 670,
-      "rate": 23.4,
+      "cosUsedCount": 170,
+      "charTotalCount": 449,
+      "rate": 37.9,
       "lvl": "normal",
       "launchDate": "2026-09-17"
+    },
+    {
+      "cosName": "푸른 바다의 전학생",
+      "cosUsedCount": 100,
+      "charTotalCount": 449,
+      "rate": 22.3,
+      "lvl": "normal",
+      "launchDate": "2026-04-23"
     }
   ]
 }

@@ -376,6 +376,19 @@
     ],
     "clashV2": [
       {
+        "seasonNumber": 10010,
+        "name": "냥만 타워",
+        "personality": "냉정",
+        "startDate": "2026-11-26",
+        "endDate": "2026-12-03",
+        "pickCount": 0,
+        "pickRate": 0,
+        "overallRank": null,
+        "lineRanks": [],
+        "totalEntries": 0,
+        "sidePickRate": 4
+      },
+      {
         "seasonNumber": 10009,
         "name": "흑화 영춘",
         "personality": "광기",
@@ -528,34 +541,34 @@
   ],
   "recentSkins": [
     {
-      "cosName": "에이프런 매그넘",
-      "cosUsedCount": 12,
-      "charTotalCount": 28,
-      "rate": 42.9,
-      "lvl": "normal",
-      "launchDate": "2026-02-05"
-    },
-    {
-      "cosName": "세이프티 가드",
-      "cosUsedCount": 7,
-      "charTotalCount": 28,
-      "rate": 25,
-      "lvl": "normal",
-      "launchDate": "2024-06-06"
-    },
-    {
       "cosName": "별밤 산책 대장",
-      "cosUsedCount": 2,
-      "charTotalCount": 28,
-      "rate": 7.1,
+      "cosUsedCount": 11,
+      "charTotalCount": 30,
+      "rate": 36.7,
       "lvl": "pretty",
       "launchDate": "2026-10-29"
     },
     {
+      "cosName": "세이프티 가드",
+      "cosUsedCount": 6,
+      "charTotalCount": 30,
+      "rate": 20,
+      "lvl": "normal",
+      "launchDate": "2024-06-06"
+    },
+    {
+      "cosName": "에이프런 매그넘",
+      "cosUsedCount": 6,
+      "charTotalCount": 30,
+      "rate": 20,
+      "lvl": "normal",
+      "launchDate": "2026-02-05"
+    },
+    {
       "cosName": "동시 대회 다크 호스",
       "cosUsedCount": 2,
-      "charTotalCount": 28,
-      "rate": 7.1,
+      "charTotalCount": 30,
+      "rate": 6.7,
       "lvl": "normal",
       "launchDate": "2025-05-01"
     }

@@ -322,6 +322,19 @@
     ],
     "clashV2": [
       {
+        "seasonNumber": 10010,
+        "name": "냥만 타워",
+        "personality": "냉정",
+        "startDate": "2026-11-26",
+        "endDate": "2026-12-03",
+        "pickCount": 0,
+        "pickRate": 0,
+        "overallRank": null,
+        "lineRanks": [],
+        "totalEntries": 0,
+        "sidePickRate": 34.3
+      },
+      {
         "seasonNumber": 10009,
         "name": "흑화 영춘",
         "personality": "광기",
@@ -511,25 +524,25 @@
   "recentSkins": [
     {
       "cosName": "태양 빛 아래의 뱀",
-      "cosUsedCount": 271,
-      "charTotalCount": 517,
-      "rate": 52.4,
+      "cosUsedCount": 281,
+      "charTotalCount": 500,
+      "rate": 56.2,
       "lvl": "normal",
       "launchDate": "2026-07-23"
     },
     {
       "cosName": "병약 미소뱀",
-      "cosUsedCount": 166,
-      "charTotalCount": 517,
-      "rate": 32.1,
+      "cosUsedCount": 144,
+      "charTotalCount": 500,
+      "rate": 28.8,
       "lvl": "pretty",
       "launchDate": "2025-04-17"
     },
     {
       "cosName": "하늘하늘 슬리퍼",
-      "cosUsedCount": 29,
-      "charTotalCount": 517,
-      "rate": 5.6,
+      "cosUsedCount": 25,
+      "charTotalCount": 500,
+      "rate": 5,
       "lvl": "normal",
       "launchDate": "2025-02-27"
     }

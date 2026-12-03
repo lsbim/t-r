@@ -268,6 +268,19 @@
     ],
     "clashV2": [
       {
+        "seasonNumber": 10010,
+        "name": "냥만 타워",
+        "personality": "냉정",
+        "startDate": "2026-11-26",
+        "endDate": "2026-12-03",
+        "pickCount": 0,
+        "pickRate": 0,
+        "overallRank": null,
+        "lineRanks": [],
+        "totalEntries": 0,
+        "sidePickRate": 4.3
+      },
+      {
         "seasonNumber": 10009,
         "name": "흑화 영춘",
         "personality": "광기",
@@ -418,17 +431,17 @@
   "recentSkins": [
     {
       "cosName": "푸른 숲속 엘프",
-      "cosUsedCount": 26,
-      "charTotalCount": 58,
-      "rate": 44.8,
+      "cosUsedCount": 20,
+      "charTotalCount": 59,
+      "rate": 33.9,
       "lvl": "normal",
       "launchDate": "2026-02-26"
     },
     {
       "cosName": "정체 분명 엘프",
-      "cosUsedCount": 14,
-      "charTotalCount": 58,
-      "rate": 24.1,
+      "cosUsedCount": 17,
+      "charTotalCount": 59,
+      "rate": 28.8,
       "lvl": "normal",
       "launchDate": "2026-10-15"
     }

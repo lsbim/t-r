@@ -268,6 +268,19 @@
     ],
     "clashV2": [
       {
+        "seasonNumber": 10010,
+        "name": "냥만 타워",
+        "personality": "냉정",
+        "startDate": "2026-11-26",
+        "endDate": "2026-12-03",
+        "pickCount": 0,
+        "pickRate": 0,
+        "overallRank": null,
+        "lineRanks": [],
+        "totalEntries": 0,
+        "sidePickRate": 7
+      },
+      {
         "seasonNumber": 10009,
         "name": "흑화 영춘",
         "personality": "광기",
@@ -421,33 +434,33 @@
   "recentSkins": [
     {
       "cosName": "묘약의 랩실 연구원",
-      "cosUsedCount": 85,
-      "charTotalCount": 227,
-      "rate": 37.4,
+      "cosUsedCount": 89,
+      "charTotalCount": 234,
+      "rate": 38,
       "lvl": "normal",
       "launchDate": "2026-01-01"
     },
     {
       "cosName": "공포의 간호사",
-      "cosUsedCount": 67,
-      "charTotalCount": 227,
-      "rate": 29.5,
+      "cosUsedCount": 63,
+      "charTotalCount": 234,
+      "rate": 26.9,
       "lvl": "normal",
       "launchDate": "2026-05-28"
     },
     {
       "cosName": "포션 가게의 휴일",
-      "cosUsedCount": 31,
-      "charTotalCount": 227,
-      "rate": 13.7,
+      "cosUsedCount": 34,
+      "charTotalCount": 234,
+      "rate": 14.5,
       "lvl": "normal",
       "launchDate": "2024-10-17"
     },
     {
       "cosName": "방과 후 밴드 활동",
       "cosUsedCount": 26,
-      "charTotalCount": 227,
-      "rate": 11.5,
+      "charTotalCount": 234,
+      "rate": 11.1,
       "lvl": "normal",
       "launchDate": "2025-06-26"
     }

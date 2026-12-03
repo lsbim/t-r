@@ -352,6 +352,25 @@
     ],
     "clashV2": [
       {
+        "seasonNumber": 10010,
+        "name": "냥만 타워",
+        "personality": "냉정",
+        "startDate": "2026-11-26",
+        "endDate": "2026-12-03",
+        "pickCount": 2,
+        "pickRate": 0.7,
+        "overallRank": 18,
+        "lineRanks": [
+          {
+            "line": "후열",
+            "rank": 9,
+            "count": 2
+          }
+        ],
+        "totalEntries": 300,
+        "sidePickRate": 22.3
+      },
+      {
         "seasonNumber": 10009,
         "name": "흑화 영춘",
         "personality": "광기",
@@ -511,41 +530,41 @@
   "recentSkins": [
     {
       "cosName": "어비스 워커 오버로드",
-      "cosUsedCount": 139,
-      "charTotalCount": 215,
-      "rate": 64.7,
+      "cosUsedCount": 131,
+      "charTotalCount": 214,
+      "rate": 61.2,
       "lvl": "pretty",
       "launchDate": "2025-12-25"
     },
     {
       "cosName": "다크스타 ★ 버스트",
       "cosUsedCount": 38,
-      "charTotalCount": 215,
-      "rate": 17.7,
+      "charTotalCount": 214,
+      "rate": 17.8,
       "lvl": "normal",
       "launchDate": "2025-11-13"
     },
     {
       "cosName": "어둠의 알바생",
-      "cosUsedCount": 14,
-      "charTotalCount": 215,
-      "rate": 6.5,
+      "cosUsedCount": 19,
+      "charTotalCount": 214,
+      "rate": 8.9,
       "lvl": "normal",
       "launchDate": "2024-07-25"
     },
     {
       "cosName": "다크 넷 거너",
-      "cosUsedCount": 11,
-      "charTotalCount": 215,
-      "rate": 5.1,
+      "cosUsedCount": 12,
+      "charTotalCount": 214,
+      "rate": 5.6,
       "lvl": "pretty",
       "launchDate": "2025-05-29"
     },
     {
       "cosName": "다크 버니",
-      "cosUsedCount": 5,
-      "charTotalCount": 215,
-      "rate": 2.3,
+      "cosUsedCount": 2,
+      "charTotalCount": 214,
+      "rate": 0.9,
       "lvl": "normal",
       "launchDate": "2024-07-25"
     }

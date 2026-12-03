@@ -268,6 +268,25 @@
     ],
     "clashV2": [
       {
+        "seasonNumber": 10010,
+        "name": "냥만 타워",
+        "personality": "냉정",
+        "startDate": "2026-11-26",
+        "endDate": "2026-12-03",
+        "pickCount": 1,
+        "pickRate": 0.3,
+        "overallRank": 20,
+        "lineRanks": [
+          {
+            "line": "전열",
+            "rank": 7,
+            "count": 1
+          }
+        ],
+        "totalEntries": 300,
+        "sidePickRate": 4.3
+      },
+      {
         "seasonNumber": 10009,
         "name": "흑화 영춘",
         "personality": "광기",
@@ -410,17 +429,17 @@
   "recentSkins": [
     {
       "cosName": "하이스쿨 모닝",
-      "cosUsedCount": 27,
-      "charTotalCount": 63,
-      "rate": 42.9,
+      "cosUsedCount": 28,
+      "charTotalCount": 71,
+      "rate": 39.4,
       "lvl": "normal",
       "launchDate": "2026-05-21"
     },
     {
       "cosName": "성장하는 알바생",
-      "cosUsedCount": 16,
-      "charTotalCount": 63,
-      "rate": 25.4,
+      "cosUsedCount": 21,
+      "charTotalCount": 71,
+      "rate": 29.6,
       "lvl": "normal",
       "launchDate": "2026-09-24"
     }
