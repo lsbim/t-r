@@ -314,6 +314,7 @@ export const costumes: Costume[] = [
     { charName: "죠안", cosName: "피어나는 꽃처럼", lvl: "pretty", launchDate: "2026-10-01" },
     { charName: "아멜리아(R41)", cosName: "정체 분명 엘프", lvl: "normal", launchDate: "2026-10-15" },
     { charName: "죠안", cosName: "야식군사 죠갈연", lvl: "normal", launchDate: "2026-11-12" },
+    { charName: "머피", cosName: "안전제일 트레이닝", lvl: "normal", launchDate: "2026-12-03" },
 
     // 공명
     { charName: "우로스", cosName: "호숫가 피싱 마스터", lvl: "normal", launchDate: "2025-09-25" },
