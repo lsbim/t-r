@@ -84,8 +84,10 @@ const MetaTrendChart = ({ view }: { view: RaidStatsView }) => {
 
             <StatSection
                 title="메타 변화량"
-                info="지난 시즌과 비교해 사도 자리 중 몇 %가 다른 사도로 바뀌었는지를 나타냅니다.
-                0%는 똑같음, 100%는 전부 바뀜입니다.">
+            >
+                <span className="text-[12px] text-gray-700 dark:text-zinc-400 mt-[-10px] mb-3">
+                    지난 시즌과 비교해 사도 자리 중 몇 %가 다른 사도로 바뀌었는지
+                </span>
                 <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
                     <MiniTrendCard
                         label="전체"
