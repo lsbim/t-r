@@ -6,8 +6,9 @@ import { METRIC_META, RANK_CUT_RANKS, STAT_SEASON_WINDOW } from "./raidStatConfi
 
 // 필수 사도로 보는 사용률 기준 %
 const ESSENTIAL_THRESHOLD = 90;
-// 사용 횟수 순위로 보여주는 최대 순위
-const RANK_LIMIT = 3;
+// 순위로 보여주는 최대 순위 (사용 횟수, 위업)
+const USAGE_RANK_LIMIT = 5;
+const ACHIEVEMENT_RANK_LIMIT = 3;
 
 // 사도별 전체 사용 팀 수 (모든 열 합)
 const getNameTotals = (rates: RaidStatRate[]): Map<string, number> => {
@@ -171,10 +172,10 @@ export const calcEldainPoolShare = (info: CharInfoType): number => {
 
 // 횟수가 같으면 공동 순위로 이름을 모두 담고, 다음 순위는 공동 인원만큼 건너뛰며 RANK_LIMIT위까지 담음
 // sorted: 횟수 순으로 정렬된 목록
-const toRanks = (sorted: { name: string; count: number }[]): UsageRank[] => {
+const toRanks = (sorted: { name: string; count: number }[], limit: number): UsageRank[] => {
     const ranks: UsageRank[] = [];
     let index = 0;
-    while (index < sorted.length && index < RANK_LIMIT) {
+    while (index < sorted.length && index < limit) {
         const { count } = sorted[index];
         const names = sorted.filter(item => item.count === count).map(item => item.name);
 
@@ -203,7 +204,7 @@ export const calcUsageRanks = (seasons: RaidStatSeason[], info: CharInfoType, el
         .map(name => ({ name, count: counts.get(name) ?? 0 }))
         .sort((a, b) => (order === "asc" ? a.count - b.count : b.count - a.count));
 
-    return toRanks(targets);
+    return toRanks(targets, USAGE_RANK_LIMIT);
 };
 
 // 통계 기간 내 위업 횟수 순위
@@ -245,7 +246,7 @@ export const calcAchievementRanks = (seasons: RaidStatSeason[], info: CharInfoTy
     lineList.forEach(line => {
         const sorted = Array.from(achievements[line], ([name, { count, last }]) => ({ name, count, last }))
             .sort((a, b) => b.count - a.count || b.last - a.last || a.name.localeCompare(b.name, "ko"));
-        ranks[line] = toRanks(sorted);
+        ranks[line] = toRanks(sorted, ACHIEVEMENT_RANK_LIMIT);
     });
 
     return ranks;
