@@ -49,14 +49,6 @@ const MetaTrendChart = ({ view }: { view: RaidStatsView }) => {
                             difficultyChanges={difficultyChanges}
                         />
                         <MiniTrendCard
-                            label="필수 사도"
-                            tooltip="픽률 90% 넘는 사도"
-                            values={essentials.map(list => list.length)}
-                            seasonLabels={seasonLabels}
-                            format={value => `${value}명`}
-                            difficultyChanges={difficultyChanges}>
-                        </MiniTrendCard>
-                        <MiniTrendCard
                             label="사용되지 않은 사도"
                             tooltip="시즌 시작 전까지 출시된 사도 중 그 시즌 팀 편성에 한 번도 나오지 않은 사도 비율"
                             values={unusedChars.map(unused => unused.rate)}
@@ -68,11 +60,19 @@ const MetaTrendChart = ({ view }: { view: RaidStatsView }) => {
                                 {latestUnused.unused}명 / {latestUnused.total}명
                             </span>
                         </MiniTrendCard>
+                        <MiniTrendCard
+                            label="필수 사도"
+                            tooltip="픽률 90% 넘는 사도"
+                            values={essentials.map(list => list.length)}
+                            seasonLabels={seasonLabels}
+                            format={value => `${value}명`}
+                            difficultyChanges={difficultyChanges}>
+                        </MiniTrendCard>
                     </div>
 
                     {/* 필수 사드 사도 목록 */}
                     <div className="w-full flex flex-col justify-center gap-y-2 rounded-xl">
-                        <span className="shrink-0 text-[13px] font-bold">필수 사도</span>
+                        <span className="shrink-0 text-[14px] font-bold">픽률 90% 이상 필수 사도</span>
                         <div className="flex flex-wrap gap-3">
                             {essentialNames.map(name => (
                                 <CharacterIcon key={name} name={name} type="mini" />
