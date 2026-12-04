@@ -280,17 +280,13 @@ export const calcComposition = (
     return result;
 };
 
-// 조합 다양성: 조합별 사용 팀 수(comboCounts)로 고유 조합 수, 유효 조합 수, 1위 조합 점유율 계산
+// 조합 다양성: 조합별 사용 팀 수(comboCounts)로 고유 조합 수, 1위 조합 점유율 계산
 export const calcComboDiversity = (season: RaidStatSeason): ComboDiversity => {
     const total = season.comboCounts.reduce((sum, count) => sum + count, 0);
-    if (total === 0) return { uniqueCount: 0, effectiveCount: 0, top1Share: 0 };
-
-    // 점유율 제곱합의 역수 (역심슨 지수)
-    const squareSum = season.comboCounts.reduce((sum, count) => sum + (count / total) ** 2, 0);
+    if (total === 0) return { uniqueCount: 0, top1Share: 0 };
 
     return {
         uniqueCount: season.comboCounts.length,
-        effectiveCount: 1 / squareSum,
         top1Share: (Math.max(...season.comboCounts) / total) * 100,
     };
 };

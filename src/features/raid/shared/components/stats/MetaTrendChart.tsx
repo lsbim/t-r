@@ -6,7 +6,7 @@ import StatSection from "./StatSection";
 import CharacterIcon from "@/components/icons/CharacterIcon";
 import { getDifficultyChanges } from "../../utils/raidStats";
 
-// 메타 다양성(유효/고유 조합 수, 1위 조합 점유, 필수 사도)과 메타 변화량(전체/열별)
+// 메타 다양성(고유 조합 수, 1위 조합 점유, 필수 사도)과 메타 변화량(전체/열별)
 const MetaTrendChart = ({ view }: { view: RaidStatsView }) => {
     const { seasons, diversities, essentials, metaChanges, unusedChars } = view;
     const seasonLabels = seasons.map(season => getSeasonName(season.season));
@@ -22,15 +22,7 @@ const MetaTrendChart = ({ view }: { view: RaidStatsView }) => {
             <StatSection
                 title="메타 다양성">
                 <div className="flex flex-col gap-y-3">
-                    <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
-                        <MiniTrendCard
-                            label="유효 조합 수"
-                            tooltip="사실상 몇 가지 조합만 쓰였는지"
-                            values={diversities.map(d => d.effectiveCount)}
-                            seasonLabels={seasonLabels}
-                            format={value => `${value.toFixed(1)}개`}
-                            difficultyChanges={difficultyChanges}
-                        />
+                    <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
                         <MiniTrendCard
                             label="고유 조합 수"
                             tooltip="서로 다른 조합이 전부 몇 가지인지"

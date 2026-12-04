@@ -111,7 +111,6 @@ export type CompositionKey = "attackType" | "role" | "race";
 // 조합 다양성
 export interface ComboDiversity {
     uniqueCount: number; // 고유 조합 수
-    effectiveCount: number; // 유효 조합 수 (사실상 몇 가지 조합이 쓰였는지)
     top1Share: number; // 가장 많이 쓰인 조합의 점유율 (%)
 }
 
