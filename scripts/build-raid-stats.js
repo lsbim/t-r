@@ -86,13 +86,13 @@ function buildCoinMedians(records) {
     });
 }
 
-// 조합별 사용 팀 수 (내림차순)
+// 조합별 사용 인원 수 (내림차순)
 // 9인 편성만 집계하고, 슬롯 위치와 무관하게 사도 구성이 같으면 같은 조합으로 봄
 function buildComboCounts(records) {
     const map = new Map();
     for (const { arr } of records) {
         if (arr.length !== 9 || arr.some(name => !name)) continue;
-        const key = arr.map(normalizeCharName).sort().join('|');
+        const key = [...arr].sort().join('|');
         map.set(key, (map.get(key) ?? 0) + 1);
     }
     return Array.from(map.values()).sort((a, b) => b - a);
