@@ -47,10 +47,8 @@ const MetaTrendChart = ({ view }: { view: RaidStatsView }) => {
                             seasonLabels={seasonLabels}
                             format={value => `${Math.round(value)}%`}
                             yRange={{ min: 0, max: 100 }}
-                            difficultyChanges={difficultyChanges}>
-                            <span className="text-[12px] text-gray-700 dark:text-zinc-400">
-                                {latestUnused.unused}명 / {latestUnused.total}명
-                            </span>
+                            difficultyChanges={difficultyChanges}
+                            tooltipLabel={(value, index) => `${unusedChars[index].unused}/${unusedChars[index].total} (${Math.round(value)}%)`}                        >
                         </MiniTrendCard>
                         <MiniTrendCard
                             label="필수 사도"

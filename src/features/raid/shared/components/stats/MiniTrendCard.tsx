@@ -36,6 +36,7 @@ interface MiniTrendCardProps {
     tooltip?: string;
     difficultyChanges?: DifficultyChange[];
     children?: ReactNode;
+    tooltipLabel?: (value: number, index: number) => string;
 }
 
 // 최신 시즌 값 + 직전 시즌 값 + 시즌별 추이 선
@@ -48,6 +49,7 @@ const MiniTrendCard = ({
     tooltip,
     difficultyChanges,
     children,
+    tooltipLabel,
 }: MiniTrendCardProps) => {
 
     const { theme } = useTheme();
@@ -124,7 +126,9 @@ const MiniTrendCard = ({
                 filter: item => item.parsed.y !== null,
                 callbacks: {
                     title: items => seasonLabels[items[0].dataIndex],
-                    label: item => ` ${format(item.parsed.y as number)}`,
+                    label: tooltipLabel
+                        ? item => tooltipLabel(item.parsed.y as number, item.dataIndex)
+                        : item => ` ${format(item.parsed.y as number)}`,
                 },
                 backgroundColor: 'rgba(30, 30, 33, 0.8)',
                 titleColor: 'white',
