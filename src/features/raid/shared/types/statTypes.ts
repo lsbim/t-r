@@ -126,6 +126,12 @@ export interface Top1CompDiff {
     kept: string[]; // 유지
 }
 
+// 꾸준히 선택받는 비주류 사도
+export interface NicheChars {
+    ranks: UsageRank[];
+    teams: Record<string, number>;
+}
+
 export interface RaidStatsView {
     seasons: RaidStatSeason[];
     metaChanges: (MetaChange | null)[];
@@ -143,4 +149,5 @@ export interface RaidStatsView {
     totalTeams: number; // 통계 기간 전체 팀 수 (편성 횟수의 분모)
     achievements: Record<BaseLine, UsageRank[]>; // 통계 기간 내 열별 위업 순위
     eldainFloors: number[]; // 시즌별 팀의 95%가 편성한 최소 엘다인 인원
+    nicheChars: NicheChars;
 }

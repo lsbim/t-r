@@ -8,6 +8,7 @@ import { STAT_CONFIG } from "../../utils/raidStatConfig";
 import EldainCompare from "./EldainCompare";
 import Achievements from "./Achievements";
 import EldainTeamCount from "./EldainTeamCount";
+import NicheCharRanks from "./NicheCharRanks";
 
 const RaidStatsComponent = ({ type }: { type: StatsRaidType }) => {
     const view = useRaidStats(type);
@@ -38,6 +39,7 @@ const RaidStatsComponent = ({ type }: { type: StatsRaidType }) => {
                 <EldainTeamCount view={view} />
                 <Achievements view={view} />
                 <RankCutChart view={view} metrics={STAT_CONFIG[type].metrics} />
+                <NicheCharRanks view={view} />
                 <NewCharPickGrid view={view} />
             </div>
         </div>

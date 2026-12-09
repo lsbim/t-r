@@ -1,7 +1,7 @@
 import { CharInfoType } from "../../../../data/trickcalChar";
 import { BaseLine, lineList } from "../../../../types/trickcalTypes";
 import { parseResonanceBaseName } from "../../../../utils/resonanceFunction";
-import { ComboDiversity, CompositionKey, EssentialChar, MetaChange, NewCharRate, RaidStatRate, RaidStatSeason, RankCutRatios, RankCuts, RecordMetric, Top1CompDiff, UnusedChars, UsageRank } from "../types/statTypes";
+import { ComboDiversity, CompositionKey, EssentialChar, MetaChange, NewCharRate, NicheChars, RaidStatRate, RaidStatSeason, RankCutRatios, RankCuts, RecordMetric, Top1CompDiff, UnusedChars, UsageRank } from "../types/statTypes";
 import { METRIC_META, RANK_CUT_RANKS, STAT_SEASON_WINDOW } from "./raidStatConfig";
 
 // 필수 사도로 보는 사용률 기준 %
@@ -11,6 +11,8 @@ const USAGE_RANK_LIMIT = 5;
 const ACHIEVEMENT_RANK_LIMIT = 3;
 // 엘다인 인원 하한으로 보는 랭커 비율 %
 const ELDAIN_FLOOR_SHARE = 95;
+// 비주류 사도로 보는 통계 기간 합산 편성률 % 미만
+const NICHE_TEAM_RATE = 5;
 
 // 사도별 전체 사용 팀 수 (모든 열 합)
 const getNameTotals = (rates: RaidStatRate[]): Map<string, number> => {
@@ -336,6 +338,38 @@ export const calcEldainFloor = (season: RaidStatSeason): number => {
     });
 
     return floor;
+};
+
+// 꾸준히 선택받는 비주류 사도
+// 통계 기간 첫 시즌 시작 전에 출시된 사도만 대상이고, 한 시즌에 한 팀만 써도 편성된 시즌으로 셈
+export const calcNicheChars = (seasons: RaidStatSeason[], info: CharInfoType): NicheChars => {
+    const totalTeams = seasons.reduce((sum, season) => sum + season.userTotalCount, 0);
+
+    const teams = new Map<string, number>(); // 통계 기간 합산 편성 팀 수
+    const appeared = new Map<string, number>(); // 편성된 시즌 수
+    seasons.forEach(season => {
+        getNameTotals(season.rates).forEach((count, name) => {
+            teams.set(name, (teams.get(name) ?? 0) + count);
+            if (count > 0) appeared.set(name, (appeared.get(name) ?? 0) + 1);
+        });
+    });
+
+    const targets = Object.keys(info)
+        .filter(name => !parseResonanceBaseName(name))
+        .filter(name => info[name].birthdate <= seasons[0].startDate)
+        .filter(name => {
+            const used = teams.get(name) ?? 0;
+            return used > 0 && (used / totalTeams) * 100 < NICHE_TEAM_RATE;
+        })
+        .map(name => ({ name, count: appeared.get(name) ?? 0 }))
+        .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name, "ko"));
+
+    const teamsByName: Record<string, number> = {};
+    targets.forEach(({ name }) => {
+        teamsByName[name] = teams.get(name) ?? 0;
+    });
+
+    return { ranks: toRanks(targets, USAGE_RANK_LIMIT), teams: teamsByName };
 };
 
 // 최근 N시즌만 남김
