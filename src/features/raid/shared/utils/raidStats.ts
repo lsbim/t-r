@@ -9,6 +9,8 @@ const ESSENTIAL_THRESHOLD = 90;
 // 순위로 보여주는 최대 순위 (사용 횟수, 위업)
 const USAGE_RANK_LIMIT = 5;
 const ACHIEVEMENT_RANK_LIMIT = 3;
+// 엘다인 인원 하한으로 보는 랭커 비율 %
+const ELDAIN_FLOOR_SHARE = 95;
 
 // 사도별 전체 사용 팀 수 (모든 열 합)
 const getNameTotals = (rates: RaidStatRate[]): Map<string, number> => {
@@ -319,6 +321,21 @@ export const diffTop1Comp = (prev: RaidStatSeason, curr: RaidStatSeason): Top1Co
         removed: prev.top1Arr.filter(name => !currSet.has(name)),
         kept: curr.top1Arr.filter(name => prevSet.has(name)),
     };
+};
+
+// 팀당 엘다인 인원 하한: in300의 95%가 이 인원 이상 편성함
+export const calcEldainFloor = (season: RaidStatSeason): number => {
+    const total = season.eldainDist.reduce((sum, teams) => sum + teams, 0);
+    if (total === 0) return 0;
+
+    let floor = 0;
+    let below = 0; // 해당 인원 미만인 팀 수
+    season.eldainDist.forEach((teams, count) => {
+        if (below <= total * (1 - ELDAIN_FLOOR_SHARE / 100)) floor = count;
+        below += teams;
+    });
+
+    return floor;
 };
 
 // 최근 N시즌만 남김

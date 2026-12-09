@@ -7,6 +7,7 @@ import NewCharPickGrid from "./NewCharPickGrid";
 import { STAT_CONFIG } from "../../utils/raidStatConfig";
 import EldainCompare from "./EldainCompare";
 import Achievements from "./Achievements";
+import EldainTeamCount from "./EldainTeamCount";
 
 const RaidStatsComponent = ({ type }: { type: StatsRaidType }) => {
     const view = useRaidStats(type);
@@ -34,6 +35,7 @@ const RaidStatsComponent = ({ type }: { type: StatsRaidType }) => {
             <div className="flex flex-col gap-y-4">
                 <MetaTrendChart view={view} />
                 <EldainCompare view={view} />
+                <EldainTeamCount view={view} />
                 <Achievements view={view} />
                 <RankCutChart view={view} metrics={STAT_CONFIG[type].metrics} />
                 <NewCharPickGrid view={view} />

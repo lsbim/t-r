@@ -47,6 +47,8 @@ export interface RaidStatSeason {
     /** 코인 중앙값: 1~10위, 11~100위, 101~300위 순서 */
     coinMedians?: [number | null, number | null, number | null];
     comboCounts: number[];
+    /** 엘다인 인원 분포: 인덱스 = 엘다인 인원, 값 = 팀 수 */
+    eldainDist: number[];
     top1Arr: string[]; // 1위의 조합
 }
 
@@ -140,4 +142,5 @@ export interface RaidStatsView {
     mostUsedNormal: UsageRank[]; // 통계 기간 동안 가장 많이 쓰인 일반 사도
     totalTeams: number; // 통계 기간 전체 팀 수 (편성 횟수의 분모)
     achievements: Record<BaseLine, UsageRank[]>; // 통계 기간 내 열별 위업 순위
+    eldainFloors: number[]; // 시즌별 팀의 95%가 편성한 최소 엘다인 인원
 }

@@ -13,6 +13,7 @@ const SEASON_WINDOW = 10; // 최근 N시즌
 const RANK_CUT_RANKS = [1, 10, 100, 300];
 
 const LINE_ORDER = ['전열', '중열', '후열'];
+const CHAR_INFO_PATH = path.resolve(__dirname, '../src/data/trickcalChar.ts');
 
 // 콘텐츠별 설정
 const RAIDS = [
@@ -27,6 +28,19 @@ const normalizeCharName = name =>
     RESONANCE_BASE_NAMES.find(base => name !== base && name.startsWith(base)) ?? name;
 
 const isBeta = seasonNumber => seasonNumber > 10000;
+
+// src/data/trickcalChar.ts에서 eldain: true인 사도 이름
+async function loadEldainNames() {
+    const content = await fs.readFile(CHAR_INFO_PATH, 'utf-8');
+    const names = new Set();
+
+    for (const m of content.matchAll(/"([^"]+)":\s*\{([^}]+)\}/g)) {
+        if (/birthdate:/.test(m[2]) && /eldain:\s*true/.test(m[2])) {
+            names.add(normalizeCharName(m[1]));
+        }
+    }
+    return names;
+}
 
 async function listSeasonNumbers(dir) {
     return (await fs.readdir(dir))
@@ -98,8 +112,17 @@ function buildComboCounts(records) {
     return Array.from(map.values()).sort((a, b) => b - a);
 }
 
+// 엘다인 인원 분포: 인덱스 = 엘다인 인원, 값 = 그 인원인 팀 수
+function buildEldainDist(records, eldainNames) {
+    const dist = Array(10).fill(0);
+    for (const { arr } of records) {
+        dist[arr.filter(name => eldainNames.has(normalizeCharName(name))).length]++;
+    }
+    return dist;
+}
+
 // 시즌 하나의 통계 만들기
-function buildSeasonStats(season, raw, summary, raid) {
+function buildSeasonStats(season, raw, summary, raid, eldainNames) {
     const records = raw.data;
 
     return {
@@ -114,11 +137,12 @@ function buildSeasonStats(season, raw, summary, raid) {
         cuts: buildCuts(records, raid.metrics),
         ...(raid.metrics.includes('coin') && { coinMedians: buildCoinMedians(records) }),
         comboCounts: buildComboCounts(records),
+        eldainDist: buildEldainDist(records, eldainNames),
     };
 }
 
 // 콘텐츠 하나 처리
-async function buildRaidStats(raid) {
+async function buildRaidStats(raid, eldainNames) {
     const summaries = JSON.parse(await fs.readFile(path.join(raid.dir, 'summaries.json'), 'utf-8'));
     const seasonNumbers = (await listSeasonNumbers(raid.dir)).slice(-(SEASON_WINDOW + 1));
 
@@ -135,7 +159,7 @@ async function buildRaidStats(raid) {
             throw new Error(`${raid.name} ${season}: summaries.json에 시즌 요약이 없습니다. build-season-summaries.js를 먼저 실행하세요.`);
         }
 
-        seasons.push(buildSeasonStats(season, raw, summary, raid));
+        seasons.push(buildSeasonStats(season, raw, summary, raid, eldainNames));
     }
 
     const jsonText = JSON.stringify({ seasons });
@@ -147,8 +171,10 @@ async function buildRaidStats(raid) {
 
 // 실행
 async function main() {
+    const eldainNames = await loadEldainNames();
+
     for (const raid of RAIDS) {
-        await buildRaidStats(raid);
+        await buildRaidStats(raid, eldainNames);
     }
 }
 
