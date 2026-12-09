@@ -11,7 +11,6 @@ const MetaTrendChart = ({ view }: { view: RaidStatsView }) => {
     const { seasons, diversities, essentials, metaChanges, unusedChars } = view;
     const seasonLabels = seasons.map(season => getSeasonName(season.season));
     const essentialNames = essentials[essentials.length - 1].map(char => char.name);
-    const latestUnused = unusedChars[unusedChars.length - 1];
 
     const difficultyChanges = getDifficultyChanges(seasons);
 
@@ -74,10 +73,8 @@ const MetaTrendChart = ({ view }: { view: RaidStatsView }) => {
 
             <StatSection
                 title="메타 변화량"
+                subtitle=" 지난 시즌과 비교해 사도 자리 중 몇 %가 다른 사도로 바뀌었는지"
             >
-                <span className="text-[12px] text-gray-700 dark:text-zinc-400 mt-[-10px] mb-3">
-                    지난 시즌과 비교해 사도 자리 중 몇 %가 다른 사도로 바뀌었는지
-                </span>
                 <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
                     <MiniTrendCard
                         label="전체"
