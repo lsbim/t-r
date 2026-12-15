@@ -1,15 +1,14 @@
 import { getSeasonName, translateRaid } from "@/utils/function";
 import { useRaidStats } from "../../hooks/useRaidStats";
 import { StatsRaidType } from "../../types/statTypes";
-import MetaTrendChart from "./MetaTrendChart";
-import RankCutChart from "./RankCutChart";
-import NewCharPickGrid from "./NewCharPickGrid";
 import { STAT_CONFIG } from "../../utils/raidStatConfig";
-import EldainCompare from "./EldainCompare";
 import Achievements from "./Achievements";
-import EldainTeamCount from "./EldainTeamCount";
-import NicheCharRanks from "./NicheCharRanks";
 import CostumeWearChart from "./CostumeWearChart";
+import EldainCompare from "./EldainCompare";
+import EldainTeamCount from "./EldainTeamCount";
+import MetaTrendChart from "./MetaTrendChart";
+import NicheCharRanks from "./NicheCharRanks";
+import RankCutChart from "./RankCutChart";
 
 const RaidStatsComponent = ({ type }: { type: StatsRaidType }) => {
     const view = useRaidStats(type);
@@ -42,7 +41,6 @@ const RaidStatsComponent = ({ type }: { type: StatsRaidType }) => {
                 <RankCutChart view={view} metrics={STAT_CONFIG[type].metrics} />
                 <NicheCharRanks view={view} />
                 <CostumeWearChart view={view} />
-                <NewCharPickGrid view={view} />
             </div>
         </div>
     );

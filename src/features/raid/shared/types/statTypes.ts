@@ -86,14 +86,6 @@ export interface EssentialChar {
     rate: number; // 사용률 %
 }
 
-// 신규 사도 출전율: rates, counts는 입력 시즌 순서와 같고, null은 출시 전 시즌
-export interface NewCharRate {
-    name: string;
-    birthdate: string;
-    rates: (number | null)[];
-    counts: (number | null)[]; // 시즌별 사용 팀 수
-}
-
 // 사용되지 않은 사도: 시즌 시작 전까지 출시된 사도 중 해당 시즌 팀 편성에 한 번도 나오지 않은 사도
 export interface UnusedChars {
     unused: number; // 사용되지 않은 사도 수
@@ -145,7 +137,6 @@ export interface RaidStatsView {
     seasons: RaidStatSeason[];
     metaChanges: (MetaChange | null)[];
     essentials: EssentialChar[][];
-    newChars: NewCharRate[];
     compositions: Record<CompositionKey, Record<string, number>[]>;
     diversities: ComboDiversity[];
     rankCutRatios: Partial<Record<RecordMetric, RankCutRatios[]>>;

@@ -2,7 +2,7 @@ import { costumes } from "@/data/costumes";
 import { CharInfoType } from "../../../../data/trickcalChar";
 import { BaseLine, lineList } from "../../../../types/trickcalTypes";
 import { parseResonanceBaseName } from "../../../../utils/resonanceFunction";
-import { ComboDiversity, CompositionKey, CostumeWear, EssentialChar, MetaChange, NewCharRate, NicheChars, RaidStatRate, RaidStatSeason, RankCutRatios, RankCuts, RecordMetric, Top1CompDiff, UnusedChars, UsageRank } from "../types/statTypes";
+import { ComboDiversity, CompositionKey, CostumeWear, EssentialChar, MetaChange, NicheChars, RaidStatRate, RaidStatSeason, RankCutRatios, RankCuts, RecordMetric, Top1CompDiff, UnusedChars, UsageRank } from "../types/statTypes";
 import { METRIC_META, RANK_CUT_RANKS, STAT_SEASON_WINDOW } from "./raidStatConfig";
 
 // 필수 사도로 보는 사용률 기준 %
@@ -78,58 +78,6 @@ export const calcEssentialChars = (season: RaidStatSeason, threshold: number = E
     });
 
     return result.sort((a, b) => b.rate - a.rate || (a.name < b.name ? -1 : 1));
-};
-
-const MS_PER_DAY = 86400000;
-const DEFAULT_SEASON_GAP_DAYS = 42;
-
-// 시즌 시작일 간격(일)의 중앙값. 시즌이 1개뿐이면 기본값
-const getTypicalSeasonGap = (seasons: RaidStatSeason[]) => {
-    const gaps = seasons.slice(1)
-        .map((season, i) => Math.round((Date.parse(season.startDate) - Date.parse(seasons[i].startDate)) / MS_PER_DAY))
-        .sort((a, b) => a - b);
-
-    return gaps.length === 0 ? DEFAULT_SEASON_GAP_DAYS : gaps[Math.floor(gaps.length / 2)];
-};
-
-// YYYY-MM-DD에서 days일 전 날짜 (문자열 비교용)
-const subtractDays = (date: string, days: number) =>
-    new Date(Date.parse(date) - days * MS_PER_DAY).toISOString().slice(0, 10);
-
-
-// 신캐 출전율: 구간 첫 시즌 시작일보다 한 시즌 주기 앞까지 출시된 사도의 시즌별 사용률(%)
-export const calcNewCharRates = (seasons: RaidStatSeason[], info: CharInfoType): NewCharRate[] => {
-    if (seasons.length === 0) return [];
-
-    const newSince = subtractDays(seasons[0].startDate, getTypicalSeasonGap(seasons));
-    // 이하 nameTotals, result, forEach, sort는 기존 그대로
-    const nameTotals = seasons.map(season => getNameTotals(season.rates));
-    const result: NewCharRate[] = [];
-
-    Object.keys(info).forEach(name => {
-        if (parseResonanceBaseName(name)) return; // 공명 사도의 성격 변형은 본체와 별개 행으로 만들지 않음
-
-        const { birthdate } = info[name];
-        if (birthdate <= newSince) return;
-
-        // 시즌별 사용 팀 수 (시즌 시작 뒤에 출시됐으면 null)
-        const counts = seasons.map((season, i) =>
-            birthdate > season.startDate ? null : (nameTotals[i].get(name) ?? 0)
-        );
-        const rates = counts.map((count, i) => {
-            if (count === null) return null;
-
-            return seasons[i].userTotalCount === 0 ? 0 : (count / seasons[i].userTotalCount) * 100;
-        });
-
-        if (rates.some(rate => rate !== null)) {
-            result.push({ name, birthdate, rates, counts });
-        }
-    });
-
-    return result.sort((a, b) =>
-        a.birthdate < b.birthdate ? -1 : a.birthdate > b.birthdate ? 1 : a.name < b.name ? -1 : 1
-    );
 };
 
 // 사용되지 않은 사도: 시즌 시작 전까지 출시된 사도 중 해당 시즌 팀 편성에 한 번도 나오지 않은 사도의 수와 비율
