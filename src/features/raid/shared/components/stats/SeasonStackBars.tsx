@@ -41,7 +41,7 @@ const SeasonStackBars = ({ columns, legends }: { columns: StackColumn[]; legends
                             </div>
 
                             <span className="mt-1 text-[12px] text-gray-700 dark:text-zinc-400">
-                                {season > 10000 ? season - 10000 : season}
+                                {Number(season) >= 10000 ? `베타 시즌${Number(season) - 10000}` : `시즌${season}`}
                             </span>
                         </div>
                     ))}
