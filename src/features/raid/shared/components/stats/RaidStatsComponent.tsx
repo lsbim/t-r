@@ -9,6 +9,7 @@ import EldainCompare from "./EldainCompare";
 import Achievements from "./Achievements";
 import EldainTeamCount from "./EldainTeamCount";
 import NicheCharRanks from "./NicheCharRanks";
+import CostumeWearChart from "./CostumeWearChart";
 
 const RaidStatsComponent = ({ type }: { type: StatsRaidType }) => {
     const view = useRaidStats(type);
@@ -40,6 +41,7 @@ const RaidStatsComponent = ({ type }: { type: StatsRaidType }) => {
                 <Achievements view={view} />
                 <RankCutChart view={view} metrics={STAT_CONFIG[type].metrics} />
                 <NicheCharRanks view={view} />
+                <CostumeWearChart view={view} />
                 <NewCharPickGrid view={view} />
             </div>
         </div>

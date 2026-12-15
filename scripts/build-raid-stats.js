@@ -112,6 +112,19 @@ function buildComboCounts(records) {
     return Array.from(map.values()).sort((a, b) => b - a);
 }
 
+// 사복별 착용 횟수 (skinArr가 없는 시즌은 undefined)
+function buildSkinCounts(records) {
+    if (!records.some(record => Array.isArray(record.skinArr))) return undefined;
+
+    const counts = {};
+    for (const { skinArr } of records) {
+        for (const skin of skinArr ?? []) {
+            if (skin) counts[skin] = (counts[skin] ?? 0) + 1;
+        }
+    }
+    return counts;
+}
+
 // 엘다인 인원 분포: 인덱스 = 엘다인 인원, 값 = 그 인원인 팀 수
 function buildEldainDist(records, eldainNames) {
     const dist = Array(10).fill(0);
@@ -137,6 +150,7 @@ function buildSeasonStats(season, raw, summary, raid, eldainNames) {
         cuts: buildCuts(records, raid.metrics),
         ...(raid.metrics.includes('coin') && { coinMedians: buildCoinMedians(records) }),
         comboCounts: buildComboCounts(records),
+        skinCounts: buildSkinCounts(records),
         eldainDist: buildEldainDist(records, eldainNames),
     };
 }

@@ -50,6 +50,7 @@ export interface RaidStatSeason {
     /** 엘다인 인원 분포: 인덱스 = 엘다인 인원, 값 = 팀 수 */
     eldainDist: number[];
     top1Arr: string[]; // 1위의 조합
+    skinCounts?: Record<string, number>;
 }
 
 // stats.json
@@ -128,8 +129,16 @@ export interface Top1CompDiff {
 
 // 꾸준히 선택받는 비주류 사도
 export interface NicheChars {
-    ranks: UsageRank[];
+    ranks: Record<BaseLine, UsageRank[]>;
     teams: Record<string, number>;
+}
+
+// 사복 착용 현황(%)
+export interface CostumeWear {
+    pretty: number;
+    normal: number;
+    none: number;
+    prettyOwnerRate: number | null;
 }
 
 export interface RaidStatsView {
@@ -150,4 +159,5 @@ export interface RaidStatsView {
     achievements: Record<BaseLine, UsageRank[]>; // 통계 기간 내 열별 위업 순위
     eldainFloors: number[]; // 시즌별 팀의 95%가 편성한 최소 엘다인 인원
     nicheChars: NicheChars;
+    costumeWears: (CostumeWear | null)[]; // 시즌별 사복 착용 현황
 }

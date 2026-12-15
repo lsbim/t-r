@@ -1,3 +1,4 @@
+import { lineList } from "@/types/trickcalTypes";
 import { RaidStatsView } from "../../types/statTypes";
 import RankBarList from "./RankBarList";
 import StatSection from "./StatSection";
@@ -13,11 +14,14 @@ const NicheCharRanks = ({ view }: { view: RaidStatsView }) => {
             subtitle="픽률 5% 이하 비주류 사도가 사용된 시즌 수"
         >
             <div className="grid grid-cols-1 lg:grid-cols-3 gap-3">
-                <RankBarList
-                    label="등장 시즌"
-                    ranks={ranks}
-                    total={seasons.length}
-                    subText={name => `총 ${teams[name]}명`} />
+                {lineList.map(line => (
+                    <RankBarList
+                        key={line}
+                        label={line}
+                        ranks={ranks[line]}
+                        total={seasons.length}
+                        subText={name => `총 ${teams[name]}명`} />
+                ))}
             </div>
         </StatSection>
     );

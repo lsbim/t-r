@@ -1,7 +1,8 @@
+import { costumes } from "@/data/costumes";
 import { CharInfoType } from "../../../../data/trickcalChar";
 import { BaseLine, lineList } from "../../../../types/trickcalTypes";
 import { parseResonanceBaseName } from "../../../../utils/resonanceFunction";
-import { ComboDiversity, CompositionKey, EssentialChar, MetaChange, NewCharRate, NicheChars, RaidStatRate, RaidStatSeason, RankCutRatios, RankCuts, RecordMetric, Top1CompDiff, UnusedChars, UsageRank } from "../types/statTypes";
+import { ComboDiversity, CompositionKey, CostumeWear, EssentialChar, MetaChange, NewCharRate, NicheChars, RaidStatRate, RaidStatSeason, RankCutRatios, RankCuts, RecordMetric, Top1CompDiff, UnusedChars, UsageRank } from "../types/statTypes";
 import { METRIC_META, RANK_CUT_RANKS, STAT_SEASON_WINDOW } from "./raidStatConfig";
 
 // 필수 사도로 보는 사용률 기준 %
@@ -9,6 +10,7 @@ const ESSENTIAL_THRESHOLD = 90;
 // 순위로 보여주는 최대 순위 (사용 횟수, 위업)
 const USAGE_RANK_LIMIT = 5;
 const ACHIEVEMENT_RANK_LIMIT = 3;
+const NICHE_RANK_LIMIT = 3;
 // 엘다인 인원 하한으로 보는 랭커 비율 %
 const ELDAIN_FLOOR_SHARE = 95;
 // 비주류 사도로 보는 통계 기간 합산 편성률 % 미만
@@ -340,36 +342,94 @@ export const calcEldainFloor = (season: RaidStatSeason): number => {
     return floor;
 };
 
-// 꾸준히 선택받는 비주류 사도
+// 사복 착용 현황
+export const calcCostumeWear = (season: RaidStatSeason): CostumeWear | null => {
+    if (!season.skinCounts) return null;
+
+    const slots = season.rates.reduce((sum, { count }) => sum + count, 0);
+    if (slots === 0) return null;
+
+    const costumeMap = new Map(costumes.map(costume => [costume.cosName, costume]));
+
+    let prettyWorn = 0;
+    let normalWorn = 0;
+    Object.keys(season.skinCounts).forEach(skin => {
+        const count = season.skinCounts?.[skin] ?? 0;
+        const cosName = skin === "아이돌" ? "[아이돌: N.Y.A.N.Y.A]" : skin;
+
+        if (costumeMap.get(cosName)?.lvl === "pretty") prettyWorn += count;
+        else normalWorn += count;
+    });
+
+    // 시즌 시작 전까지 꼬까옷이 출시된 사도가 편성된 자리
+    const prettyOwners = new Set(costumes
+        .filter(costume => costume.lvl === "pretty" && costume.launchDate <= season.startDate)
+        .map(costume => costume.charName));
+    const ownerSlots = season.rates
+        .filter(({ name }) => prettyOwners.has(name))
+        .reduce((sum, { count }) => sum + count, 0);
+
+    return {
+        pretty: (prettyWorn / slots) * 100,
+        normal: (normalWorn / slots) * 100,
+        none: ((slots - prettyWorn - normalWorn) / slots) * 100,
+        prettyOwnerRate: ownerSlots === 0 ? null : (prettyWorn / ownerSlots) * 100,
+    };
+};
+
+// 꾸준히 선택받는 열별 비주류 사도
 // 통계 기간 첫 시즌 시작 전에 출시된 사도만 대상이고, 한 시즌에 한 팀만 써도 편성된 시즌으로 셈
 export const calcNicheChars = (seasons: RaidStatSeason[], info: CharInfoType): NicheChars => {
     const totalTeams = seasons.reduce((sum, season) => sum + season.userTotalCount, 0);
 
     const teams = new Map<string, number>(); // 통계 기간 합산 편성 팀 수
-    const appeared = new Map<string, number>(); // 편성된 시즌 수
+    const appeared: Record<BaseLine, Map<string, number>> = { // 열별로 편성된 시즌 수
+        전열: new Map(),
+        중열: new Map(),
+        후열: new Map(),
+    };
     seasons.forEach(season => {
         getNameTotals(season.rates).forEach((count, name) => {
             teams.set(name, (teams.get(name) ?? 0) + count);
-            if (count > 0) appeared.set(name, (appeared.get(name) ?? 0) + 1);
+        });
+
+        lineList.forEach(line => {
+            const names = new Set(season.rates
+                .filter(rate => rate.line === line && rate.count > 0)
+                .map(rate => rate.name));
+            names.forEach(name => appeared[line].set(name, (appeared[line].get(name) ?? 0) + 1));
         });
     });
 
-    const targets = Object.keys(info)
+    const niches = new Set(Object.keys(info)
         .filter(name => !parseResonanceBaseName(name))
         .filter(name => info[name].birthdate <= seasons[0].startDate)
         .filter(name => {
             const used = teams.get(name) ?? 0;
             return used > 0 && (used / totalTeams) * 100 < NICHE_TEAM_RATE;
-        })
-        .map(name => ({ name, count: appeared.get(name) ?? 0 }))
-        .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name, "ko"));
+        }));
+
+    const ranks = {} as Record<BaseLine, UsageRank[]>;
+    lineList.forEach(line => {
+        const targets = Array.from(appeared[line], ([name, count]) => ({ name, count }))
+            .filter(({ name }) => niches.has(name))
+            .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name, "ko"));
+
+        // 공동 순위 포함 3위까지
+        const counts = Array.from(new Set(targets.map(({ count }) => count))).slice(0, NICHE_RANK_LIMIT);
+        ranks[line] = counts.map((count, index) => ({
+            rank: index + 1,
+            names: targets.filter(target => target.count === count).map(target => target.name),
+            count,
+        }));
+    });
 
     const teamsByName: Record<string, number> = {};
-    targets.forEach(({ name }) => {
+    niches.forEach(name => {
         teamsByName[name] = teams.get(name) ?? 0;
     });
 
-    return { ranks: toRanks(targets, USAGE_RANK_LIMIT), teams: teamsByName };
+    return { ranks, teams: teamsByName };
 };
 
 // 최근 N시즌만 남김

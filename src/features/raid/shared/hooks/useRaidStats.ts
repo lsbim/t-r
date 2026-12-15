@@ -3,7 +3,7 @@ import { useRaidData } from "@/hooks/useRaidData";
 import { useMemo } from "react";
 import { CompositionKey, RaidStatsFile, RaidStatsView, RankCutRatios, RecordMetric, StatsRaidType } from "../types/statTypes";
 import { STAT_CONFIG } from "../utils/raidStatConfig";
-import { calcAchievementRanks, calcComboDiversity, calcComposition, calcEldainFloor, calcEldainPoolShare, calcEldainShare, calcEssentialChars, calcMetaChange, calcNewCharRates, calcNicheChars, calcRankCutRatio, calcUnusedChars, calcUsageRanks, diffTop1Comp, selectSeasonWindow } from "../utils/raidStats";
+import { calcAchievementRanks, calcComboDiversity, calcComposition, calcCostumeWear, calcEldainFloor, calcEldainPoolShare, calcEldainShare, calcEssentialChars, calcMetaChange, calcNewCharRates, calcNicheChars, calcRankCutRatio, calcUnusedChars, calcUsageRanks, diffTop1Comp, selectSeasonWindow } from "../utils/raidStats";
 
 const COMPOSITION_KEYS: CompositionKey[] = ["attackType", "role", "race"];
 
@@ -44,6 +44,7 @@ export const useRaidStats = (type: StatsRaidType): RaidStatsView => {
             achievements: calcAchievementRanks(seasons, charInfo),
             eldainFloors: seasons.map(season => calcEldainFloor(season)),
             nicheChars: calcNicheChars(seasons, charInfo),
+            costumeWears: seasons.map(season => calcCostumeWear(season)),
         };
     }, [data, type]);
 };
