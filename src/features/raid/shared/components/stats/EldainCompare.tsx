@@ -28,7 +28,7 @@ const EldainCompare = ({ view }: { view: RaidStatsView }) => {
 
                 <RankBarList label="가장 안 쓰인 엘다인" ranks={leastUsedEldain} total={totalTeams} />
 
-                <RankBarList label="가장 많이 쓰인 일반 사도" ranks={mostUsedNormal} total={totalTeams} />
+                <RankBarList label="가장 많이 쓰인 일반 사도" ranks={mostUsedNormal} total={totalTeams} crown />
             </div>
         </StatSection>
     );

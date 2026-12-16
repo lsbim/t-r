@@ -20,6 +20,7 @@ const NicheCharRanks = ({ view }: { view: RaidStatsView }) => {
                         label={line}
                         ranks={ranks[line]}
                         total={seasons.length}
+                        crown
                         subText={name => `총 ${teams[name]}명`} />
                 ))}
             </div>

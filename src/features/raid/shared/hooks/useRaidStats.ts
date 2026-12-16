@@ -4,6 +4,7 @@ import { useMemo } from "react";
 import { CompositionKey, RaidStatsFile, RaidStatsView, RankCutRatios, RecordMetric, StatsRaidType } from "../types/statTypes";
 import { STAT_CONFIG } from "../utils/raidStatConfig";
 import { calcAchievementRanks, calcComboDiversity, calcComposition, calcCostumeWear, calcEldainFloor, calcEldainPoolShare, calcEldainShare, calcEssentialChars, calcMetaChange, calcNicheChars, calcRankCutRatio, calcUnusedChars, calcUsageRanks, diffTop1Comp, selectSeasonWindow } from "../utils/raidStats";
+import { calcPopularCostumes } from "../utils/popularCostumes";
 
 const COMPOSITION_KEYS: CompositionKey[] = ["attackType", "role", "race"];
 
@@ -13,7 +14,7 @@ export const useRaidStats = (type: StatsRaidType): RaidStatsView => {
     return useMemo(() => {
         const all = data.seasons;
         const seasons = selectSeasonWindow(all);
-        
+
         const compositions = {} as Record<CompositionKey, Record<string, number>[]>;
         COMPOSITION_KEYS.forEach(key => {
             compositions[key] = seasons.map(season => calcComposition(season, charInfo, key));
@@ -42,6 +43,7 @@ export const useRaidStats = (type: StatsRaidType): RaidStatsView => {
             eldainFloors: seasons.map(season => calcEldainFloor(season)),
             nicheChars: calcNicheChars(seasons, charInfo),
             costumeWears: seasons.map(season => calcCostumeWear(season)),
+            popularCostumes: calcPopularCostumes(seasons, charInfo),
         };
     }, [data, type]);
 };

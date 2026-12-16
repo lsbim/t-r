@@ -13,7 +13,7 @@ const Achievements = ({ view }: { view: RaidStatsView }) => {
             subtitle="열별 픽률 1위 기록">
             <div className="grid grid-cols-1 lg:grid-cols-3 gap-3">
                 {lineList.map(line => (
-                    <RankBarList key={line} label={line} ranks={achievements[line]} total={seasons.length} />
+                    <RankBarList key={line} label={line} ranks={achievements[line]} total={seasons.length} crown />
                 ))}
             </div>
         </StatSection>

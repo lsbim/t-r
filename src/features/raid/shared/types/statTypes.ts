@@ -133,6 +133,23 @@ export interface CostumeWear {
     prettyOwnerRate: number | null;
 }
 
+// 인기 사복 한 줄
+export interface PopularCostume {
+    rank: number; // 공동 순위는 같은 값, 다음 순위는 공동 인원만큼 건너뜀
+    cosName: string;
+    charName: string; // 사복 주인 사도 (공명 사도는 본체명)
+    count: number; // 통계 기간 사복 사용 횟수
+    total: number; // 사복 출시 이후 시즌의 해당 사도 출전 횟수 합 (사용률의 분모)
+}
+
+// 통계 기간 인기 사복 (사복 집계가 있는 시즌만 대상)
+export interface PopularCostumes {
+    pretty: PopularCostume[]; // 꼬까옷
+    normal: PopularCostume[]; // 일반
+    firstSeason: number; // 사복 집계가 있는 첫 시즌
+    lastSeason: number; // 사복 집계가 있는 마지막 시즌
+}
+
 export interface RaidStatsView {
     seasons: RaidStatSeason[];
     metaChanges: (MetaChange | null)[];
@@ -151,4 +168,5 @@ export interface RaidStatsView {
     eldainFloors: number[]; // 시즌별 팀의 95%가 편성한 최소 엘다인 인원
     nicheChars: NicheChars;
     costumeWears: (CostumeWear | null)[]; // 시즌별 사복 착용 현황
+    popularCostumes: PopularCostumes | null; // 통계 기간 인기 사복
 }

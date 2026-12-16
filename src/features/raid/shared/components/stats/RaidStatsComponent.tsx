@@ -9,6 +9,7 @@ import EldainTeamCount from "./EldainTeamCount";
 import MetaTrendChart from "./MetaTrendChart";
 import NicheCharRanks from "./NicheCharRanks";
 import RankCutChart from "./RankCutChart";
+import PopularCostumes from "./PopularCostumes";
 
 const RaidStatsComponent = ({ type }: { type: StatsRaidType }) => {
     const view = useRaidStats(type);
@@ -41,6 +42,7 @@ const RaidStatsComponent = ({ type }: { type: StatsRaidType }) => {
                 <RankCutChart view={view} metrics={STAT_CONFIG[type].metrics} />
                 <NicheCharRanks view={view} />
                 <CostumeWearChart view={view} />
+                <PopularCostumes view={view} />
             </div>
         </div>
     );
