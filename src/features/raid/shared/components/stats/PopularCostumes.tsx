@@ -8,6 +8,7 @@ const CostumeList = ({ label, costumes }: { label: string; costumes: PopularCost
     // 횟수 칸 너비: 사복마다 분모(사도 출전 횟수)가 달라서 가장 큰 분모 기준
     const maxTotal = costumes.reduce((max, { total }) => Math.max(max, total), 0);
     const countWidth = `${String(maxTotal).length * 2 + 1}ch`;
+    const topCount = costumes.reduce((max, { count }) => Math.max(max, count), 0);
 
     return (
         <div className="flex flex-col min-w-0 p-2 gap-y-2">
@@ -28,7 +29,8 @@ const CostumeList = ({ label, costumes }: { label: string; costumes: PopularCost
                         total={total}
                         countWidth={countWidth}
                         wideName
-                        crown />
+                        crown
+                        topCount={topCount} />
                 ))}
             </div>
         </div>
@@ -45,6 +47,7 @@ const PopularCostumes = ({ view }: { view: RaidStatsView }) => {
     return (
         <StatSection
             title="인기 사복"
+            subtitle="사복 집계 기간 내 사용 횟수/사도 출전 수"
         >
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-3">
                 <CostumeList label="꼬까옷" costumes={pretty} />

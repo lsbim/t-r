@@ -10,10 +10,15 @@ interface RankBarRowProps {
     countWidth: string; // 오른쪽 횟수 칸 너비 (목록 안에서 같아야 막대 시작점이 맞음)
     wideName?: boolean; // 긴 이름(사복 이름 등)을 위해 이름 칸을 넓힘
     crown?: boolean; // 1~3위 순위 숫자를 왕관 이미지로 대체
+    topCount?: number; // 있으면 막대를 둘로 그림: 진한 막대는 count/topCount(1위 기준), 연한 막대는 count/total
 }
 
+// 막대 길이(%)
+const toPercent = (value: number, base: number) => (base === 0 ? 0 : Math.min(100, (value / base) * 100));
+const round1 = (value: number) => Math.round(value * 10) / 10;
+
 // 순위 막대 목록의 한 줄
-const RankBarRow = ({ rank, iconName, label, subText, count, total, countWidth, wideName, crown }: RankBarRowProps) => (
+const RankBarRow = ({ rank, iconName, label, subText, count, total, countWidth, wideName, crown, topCount }: RankBarRowProps) => (
     <div className="flex items-center gap-x-2">
         <span className={`flex shrink-0 items-center justify-center text-[13px] font-bold ${crown ? "w-6" : "w-4"}`}>
             {crown && rank <= 3
@@ -28,11 +33,31 @@ const RankBarRow = ({ rank, iconName, label, subText, count, total, countWidth, 
             {subText && <span className="truncate text-[12px] text-gray-500 dark:text-zinc-400">{subText}</span>}
         </span>
 
-        <div className="h-2 min-w-[24px] flex-1 overflow-hidden rounded-full bg-gray-200 dark:bg-zinc-700">
+        {topCount === undefined ? (
+            <div className="h-2 min-w-[24px] flex-1 overflow-hidden rounded-full bg-gray-200 dark:bg-zinc-700">
+                <div
+                    className="h-full rounded-full bg-[#8884d8]"
+                    style={{ width: `${toPercent(count, total)}%` }} />
+            </div>
+        ) : (
             <div
-                className="h-full rounded-full bg-[#8884d8]"
-                style={{ width: `${total === 0 ? 0 : Math.min(100, (count / total) * 100)}%` }} />
-        </div>
+                className="flex min-w-[24px] flex-1 flex-col gap-y-[2px]"
+                data-tooltip-id="my-tooltip"
+                data-tooltip-content={`사용 횟수 ${count}/${total}\n사용률 ${round1(toPercent(count, total))}%`}
+            >
+                <div className="h-[5px] overflow-hidden rounded-full bg-gray-200 dark:bg-zinc-700">
+                    <div
+                        className="h-full rounded-full bg-[#4338ca] dark:bg-[#cfccfa]"
+                        style={{ width: `${toPercent(count, topCount)}%` }} />
+                </div>
+                {/* 사용률: 연한 막대 */}
+                <div className="h-[5px] overflow-hidden rounded-full bg-gray-200 dark:bg-zinc-700">
+                    <div
+                        className="h-full rounded-full bg-[#8884d8]"
+                        style={{ width: `${toPercent(count, total)}%` }} />
+                </div>
+            </div>
+        )}
 
         <span className="shrink-0 text-right text-[12px]" style={{ width: countWidth }}>
             <span>{count}</span>
