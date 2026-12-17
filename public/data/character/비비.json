@@ -226,6 +226,24 @@
   "recentStats": {
     "clash": [
       {
+        "seasonNumber": 50,
+        "name": "크르브르스",
+        "personality": "활발",
+        "startDate": "2026-12-10",
+        "endDate": "2026-12-17",
+        "pickCount": 6,
+        "pickRate": 2,
+        "overallRank": 19,
+        "lineRanks": [
+          {
+            "line": "전열",
+            "rank": 6,
+            "count": 6
+          }
+        ],
+        "totalEntries": 300
+      },
+      {
         "seasonNumber": 49,
         "name": "릴1리",
         "personality": "광기",
@@ -376,24 +394,6 @@
           {
             "line": "전열",
             "rank": 13,
-            "count": 1
-          }
-        ],
-        "totalEntries": 300
-      },
-      {
-        "seasonNumber": 40,
-        "name": "크레용사용",
-        "personality": "광기",
-        "startDate": "2025-10-16",
-        "endDate": "2025-10-23",
-        "pickCount": 1,
-        "pickRate": 0.3,
-        "overallRank": 37,
-        "lineRanks": [
-          {
-            "line": "전열",
-            "rank": 11,
             "count": 1
           }
         ],
@@ -792,41 +792,41 @@
   "recentSkins": [
     {
       "cosName": "칠흑의 다크 스완",
-      "cosUsedCount": 329,
-      "charTotalCount": 640,
-      "rate": 51.4,
+      "cosUsedCount": 307,
+      "charTotalCount": 592,
+      "rate": 51.9,
       "lvl": "pretty",
       "launchDate": "2026-01-22"
     },
     {
       "cosName": "풀하트 매직",
-      "cosUsedCount": 123,
-      "charTotalCount": 640,
-      "rate": 19.2,
+      "cosUsedCount": 106,
+      "charTotalCount": 592,
+      "rate": 17.9,
       "lvl": "pretty",
       "launchDate": "2025-04-03"
     },
     {
       "cosName": "스며드는 잿빛 장막",
-      "cosUsedCount": 106,
-      "charTotalCount": 640,
-      "rate": 16.6,
+      "cosUsedCount": 100,
+      "charTotalCount": 592,
+      "rate": 16.9,
       "lvl": "normal",
       "launchDate": "2025-11-13"
     },
     {
       "cosName": "유혹의 용족",
-      "cosUsedCount": 13,
-      "charTotalCount": 640,
+      "cosUsedCount": 12,
+      "charTotalCount": 592,
       "rate": 2,
       "lvl": "normal",
       "launchDate": "2025-01-09"
     },
     {
       "cosName": "최후의 흑막",
-      "cosUsedCount": 10,
-      "charTotalCount": 640,
-      "rate": 1.6,
+      "cosUsedCount": 11,
+      "charTotalCount": 592,
+      "rate": 1.9,
       "lvl": "normal",
       "launchDate": "2025-01-09"
     }

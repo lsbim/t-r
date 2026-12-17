@@ -129,7 +129,8 @@ export const costumes: Costume[] = [
     { charName: "시저", cosName: "끝내주는 악당!", lvl: "normal", launchDate: "2026-10-15" },
     { charName: "코페", cosName: "열정 가득 매니저", lvl: "normal", launchDate: "2026-10-22" },
     { charName: "디아나(왕년)", cosName: "질풍망아 디왕란", lvl: "normal", launchDate: "2026-11-12" },
-    
+    { charName: "리코타", cosName: "미식주의자 선봉 장교", lvl: "pretty", launchDate: "2026-12-10" },
+
     // 광기
     { charName: "클로에", cosName: "복슬복슬 사자탈", lvl: "normal", launchDate: "2024-10-31" },
     { charName: "클로에", cosName: "럭셔리 테일러", lvl: "normal", launchDate: "2024-10-31" },
@@ -191,6 +192,7 @@ export const costumes: Costume[] = [
     { charName: "리츠", cosName: "망토 속 사냥꾼", lvl: "normal", launchDate: "2026-10-15" },
     { charName: "티그(영웅)", cosName: "화화호검 티백", lvl: "normal", launchDate: "2026-11-12" },
     { charName: "리뉴아", cosName: "영겁을 머금은 수정 꽃", lvl: "pretty", launchDate: "2026-11-26" }, // 꼬까꼬까옷
+    { charName: "크레페(맛들림)", cosName: "무명마객의 새로운 다짐", lvl: "normal", launchDate: "2026-12-17" },
 
     // 활발
     { charName: "벨라", cosName: "존재감 넘치는 바니", lvl: "normal", launchDate: "2025-03-27" },

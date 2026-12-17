@@ -5,6 +5,17 @@
   "topSeasons": {
     "clash": [
       {
+        "seasonNumber": 50,
+        "name": "크르브르스",
+        "personality": "활발",
+        "startDate": "2026-12-10",
+        "endDate": "2026-12-17",
+        "pickCount": 294,
+        "pickRate": 98,
+        "isOverall": false,
+        "line": "중열"
+      },
+      {
         "seasonNumber": 49,
         "name": "릴1리",
         "personality": "광기",
@@ -95,6 +106,24 @@
   },
   "recentStats": {
     "clash": [
+      {
+        "seasonNumber": 50,
+        "name": "크르브르스",
+        "personality": "활발",
+        "startDate": "2026-12-10",
+        "endDate": "2026-12-17",
+        "pickCount": 294,
+        "pickRate": 98,
+        "overallRank": 2,
+        "lineRanks": [
+          {
+            "line": "중열",
+            "rank": 1,
+            "count": 294
+          }
+        ],
+        "totalEntries": 300
+      },
       {
         "seasonNumber": 49,
         "name": "릴1리",
@@ -203,18 +232,6 @@
         "personality": "광기",
         "startDate": "2025-11-27",
         "endDate": "2025-12-04",
-        "pickCount": 0,
-        "pickRate": 0,
-        "overallRank": null,
-        "lineRanks": [],
-        "totalEntries": 0
-      },
-      {
-        "seasonNumber": 40,
-        "name": "크레용사용",
-        "personality": "광기",
-        "startDate": "2025-10-16",
-        "endDate": "2025-10-23",
         "pickCount": 0,
         "pickRate": 0,
         "overallRank": null,
@@ -566,17 +583,17 @@
   "recentSkins": [
     {
       "cosName": "환상통 말기 환자",
-      "cosUsedCount": 1425,
-      "charTotalCount": 3266,
+      "cosUsedCount": 1551,
+      "charTotalCount": 3560,
       "rate": 43.6,
       "lvl": "pretty",
       "launchDate": "2026-09-24"
     },
     {
       "cosName": "하늘빛 마음 한 스푼",
-      "cosUsedCount": 1169,
-      "charTotalCount": 3266,
-      "rate": 35.8,
+      "cosUsedCount": 1281,
+      "charTotalCount": 3560,
+      "rate": 36,
       "lvl": "normal",
       "launchDate": "2026-09-24"
     }

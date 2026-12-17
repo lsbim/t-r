@@ -239,6 +239,24 @@
   "recentStats": {
     "clash": [
       {
+        "seasonNumber": 50,
+        "name": "크르브르스",
+        "personality": "활발",
+        "startDate": "2026-12-10",
+        "endDate": "2026-12-17",
+        "pickCount": 141,
+        "pickRate": 47,
+        "overallRank": 8,
+        "lineRanks": [
+          {
+            "line": "전열",
+            "rank": 3,
+            "count": 141
+          }
+        ],
+        "totalEntries": 300
+      },
+      {
         "seasonNumber": 49,
         "name": "릴1리",
         "personality": "광기",
@@ -396,24 +414,6 @@
             "line": "전열",
             "rank": 3,
             "count": 199
-          }
-        ],
-        "totalEntries": 300
-      },
-      {
-        "seasonNumber": 40,
-        "name": "크레용사용",
-        "personality": "광기",
-        "startDate": "2025-10-16",
-        "endDate": "2025-10-23",
-        "pickCount": 267,
-        "pickRate": 89,
-        "overallRank": 3,
-        "lineRanks": [
-          {
-            "line": "전열",
-            "rank": 2,
-            "count": 267
           }
         ],
         "totalEntries": 300
@@ -826,33 +826,33 @@
   "recentSkins": [
     {
       "cosName": "존재감 넘치는 구미호",
-      "cosUsedCount": 2415,
-      "charTotalCount": 3259,
-      "rate": 74.1,
+      "cosUsedCount": 2230,
+      "charTotalCount": 3101,
+      "rate": 71.9,
       "lvl": "pretty",
       "launchDate": "2026-08-06"
     },
     {
       "cosName": "겁령독희 벨소화",
-      "cosUsedCount": 270,
-      "charTotalCount": 3259,
-      "rate": 8.3,
+      "cosUsedCount": 334,
+      "charTotalCount": 3101,
+      "rate": 10.8,
       "lvl": "normal",
       "launchDate": "2026-11-12"
     },
     {
       "cosName": "존재감 넘치는 바니",
-      "cosUsedCount": 173,
-      "charTotalCount": 3259,
+      "cosUsedCount": 163,
+      "charTotalCount": 3101,
       "rate": 5.3,
       "lvl": "normal",
       "launchDate": "2025-03-27"
     },
     {
       "cosName": "존재감 넘치는 인어",
-      "cosUsedCount": 86,
-      "charTotalCount": 3259,
-      "rate": 2.6,
+      "cosUsedCount": 71,
+      "charTotalCount": 3101,
+      "rate": 2.3,
       "lvl": "pretty",
       "launchDate": "2025-03-27"
     }

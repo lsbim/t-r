@@ -25,6 +25,24 @@
   "recentStats": {
     "clash": [
       {
+        "seasonNumber": 50,
+        "name": "크르브르스",
+        "personality": "활발",
+        "startDate": "2026-12-10",
+        "endDate": "2026-12-17",
+        "pickCount": 267,
+        "pickRate": 89,
+        "overallRank": 7,
+        "lineRanks": [
+          {
+            "line": "중열",
+            "rank": 3,
+            "count": 267
+          }
+        ],
+        "totalEntries": 300
+      },
+      {
         "seasonNumber": 49,
         "name": "릴1리",
         "personality": "광기",
@@ -174,18 +192,6 @@
         "personality": "광기",
         "startDate": "2025-11-27",
         "endDate": "2025-12-04",
-        "pickCount": 0,
-        "pickRate": 0,
-        "overallRank": null,
-        "lineRanks": [],
-        "totalEntries": 0
-      },
-      {
-        "seasonNumber": 40,
-        "name": "크레용사용",
-        "personality": "광기",
-        "startDate": "2025-10-16",
-        "endDate": "2025-10-23",
         "pickCount": 0,
         "pickRate": 0,
         "overallRank": null,
@@ -554,17 +560,17 @@
   "recentSkins": [
     {
       "cosName": "버닝 다운 빌런",
-      "cosUsedCount": 334,
-      "charTotalCount": 744,
-      "rate": 44.9,
+      "cosUsedCount": 406,
+      "charTotalCount": 922,
+      "rate": 44,
       "lvl": "normal",
       "launchDate": "2026-05-28"
     },
     {
       "cosName": "카우치 볼케이노",
-      "cosUsedCount": 116,
-      "charTotalCount": 744,
-      "rate": 15.6,
+      "cosUsedCount": 141,
+      "charTotalCount": 922,
+      "rate": 15.3,
       "lvl": "normal",
       "launchDate": "2025-12-18"
     }

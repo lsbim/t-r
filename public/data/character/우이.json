@@ -138,6 +138,24 @@
   "recentStats": {
     "clash": [
       {
+        "seasonNumber": 50,
+        "name": "크르브르스",
+        "personality": "활발",
+        "startDate": "2026-12-10",
+        "endDate": "2026-12-17",
+        "pickCount": 19,
+        "pickRate": 6.3,
+        "overallRank": 15,
+        "lineRanks": [
+          {
+            "line": "중열",
+            "rank": 4,
+            "count": 19
+          }
+        ],
+        "totalEntries": 300
+      },
+      {
         "seasonNumber": 49,
         "name": "릴1리",
         "personality": "광기",
@@ -295,24 +313,6 @@
             "line": "중열",
             "rank": 6,
             "count": 54
-          }
-        ],
-        "totalEntries": 300
-      },
-      {
-        "seasonNumber": 40,
-        "name": "크레용사용",
-        "personality": "광기",
-        "startDate": "2025-10-16",
-        "endDate": "2025-10-23",
-        "pickCount": 114,
-        "pickRate": 38,
-        "overallRank": 10,
-        "lineRanks": [
-          {
-            "line": "중열",
-            "rank": 4,
-            "count": 114
           }
         ],
         "totalEntries": 300
@@ -698,40 +698,40 @@
   "recentSkins": [
     {
       "cosName": "빛바랜 기억",
-      "cosUsedCount": 740,
-      "charTotalCount": 1210,
-      "rate": 61.2,
+      "cosUsedCount": 598,
+      "charTotalCount": 1015,
+      "rate": 58.9,
       "lvl": "pretty",
       "launchDate": "2026-07-09"
     },
     {
       "cosName": "맑은 기도의 빗방울",
-      "cosUsedCount": 172,
-      "charTotalCount": 1210,
-      "rate": 14.2,
+      "cosUsedCount": 155,
+      "charTotalCount": 1015,
+      "rate": 15.3,
       "lvl": "normal",
       "launchDate": "2025-11-13"
     },
     {
       "cosName": "행복한 어린 왕녀",
-      "cosUsedCount": 139,
-      "charTotalCount": 1210,
-      "rate": 11.5,
+      "cosUsedCount": 114,
+      "charTotalCount": 1015,
+      "rate": 11.2,
       "lvl": "pretty",
       "launchDate": "2025-08-28"
     },
     {
       "cosName": "동심의 햇살",
-      "cosUsedCount": 58,
-      "charTotalCount": 1210,
-      "rate": 4.8,
+      "cosUsedCount": 51,
+      "charTotalCount": 1015,
+      "rate": 5,
       "lvl": "normal",
       "launchDate": "2024-08-22"
     },
     {
       "cosName": "개운한 행복",
-      "cosUsedCount": 5,
-      "charTotalCount": 1210,
+      "cosUsedCount": 4,
+      "charTotalCount": 1015,
       "rate": 0.4,
       "lvl": "normal",
       "launchDate": "2024-08-22"

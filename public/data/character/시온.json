@@ -72,6 +72,24 @@
   "recentStats": {
     "clash": [
       {
+        "seasonNumber": 50,
+        "name": "크르브르스",
+        "personality": "활발",
+        "startDate": "2026-12-10",
+        "endDate": "2026-12-17",
+        "pickCount": 2,
+        "pickRate": 0.7,
+        "overallRank": 23,
+        "lineRanks": [
+          {
+            "line": "후열",
+            "rank": 10,
+            "count": 2
+          }
+        ],
+        "totalEntries": 300
+      },
+      {
         "seasonNumber": 49,
         "name": "릴1리",
         "personality": "광기",
@@ -199,24 +217,6 @@
             "line": "후열",
             "rank": 14,
             "count": 1
-          }
-        ],
-        "totalEntries": 300
-      },
-      {
-        "seasonNumber": 40,
-        "name": "크레용사용",
-        "personality": "광기",
-        "startDate": "2025-10-16",
-        "endDate": "2025-10-23",
-        "pickCount": 2,
-        "pickRate": 0.7,
-        "overallRank": 33,
-        "lineRanks": [
-          {
-            "line": "후열",
-            "rank": 13,
-            "count": 2
           }
         ],
         "totalEntries": 300
@@ -530,40 +530,40 @@
   "recentSkins": [
     {
       "cosName": "어비스 워커 오버로드",
-      "cosUsedCount": 131,
-      "charTotalCount": 214,
-      "rate": 61.2,
+      "cosUsedCount": 132,
+      "charTotalCount": 216,
+      "rate": 61.1,
       "lvl": "pretty",
       "launchDate": "2025-12-25"
     },
     {
       "cosName": "다크스타 ★ 버스트",
       "cosUsedCount": 38,
-      "charTotalCount": 214,
-      "rate": 17.8,
+      "charTotalCount": 216,
+      "rate": 17.6,
       "lvl": "normal",
       "launchDate": "2025-11-13"
     },
     {
       "cosName": "어둠의 알바생",
       "cosUsedCount": 19,
-      "charTotalCount": 214,
-      "rate": 8.9,
+      "charTotalCount": 216,
+      "rate": 8.8,
       "lvl": "normal",
       "launchDate": "2024-07-25"
     },
     {
       "cosName": "다크 넷 거너",
-      "cosUsedCount": 12,
-      "charTotalCount": 214,
-      "rate": 5.6,
+      "cosUsedCount": 13,
+      "charTotalCount": 216,
+      "rate": 6,
       "lvl": "pretty",
       "launchDate": "2025-05-29"
     },
     {
       "cosName": "다크 버니",
       "cosUsedCount": 2,
-      "charTotalCount": 214,
+      "charTotalCount": 216,
       "rate": 0.9,
       "lvl": "normal",
       "launchDate": "2024-07-25"

@@ -152,6 +152,24 @@
   "recentStats": {
     "clash": [
       {
+        "seasonNumber": 50,
+        "name": "크르브르스",
+        "personality": "활발",
+        "startDate": "2026-12-10",
+        "endDate": "2026-12-17",
+        "pickCount": 1,
+        "pickRate": 0.3,
+        "overallRank": 26,
+        "lineRanks": [
+          {
+            "line": "후열",
+            "rank": 13,
+            "count": 1
+          }
+        ],
+        "totalEntries": 300
+      },
+      {
         "seasonNumber": 49,
         "name": "릴1리",
         "personality": "광기",
@@ -309,24 +327,6 @@
             "line": "후열",
             "rank": 7,
             "count": 23
-          }
-        ],
-        "totalEntries": 300
-      },
-      {
-        "seasonNumber": 40,
-        "name": "크레용사용",
-        "personality": "광기",
-        "startDate": "2025-10-16",
-        "endDate": "2025-10-23",
-        "pickCount": 44,
-        "pickRate": 14.7,
-        "overallRank": 15,
-        "lineRanks": [
-          {
-            "line": "후열",
-            "rank": 7,
-            "count": 44
           }
         ],
         "totalEntries": 300
@@ -724,25 +724,25 @@
   "recentSkins": [
     {
       "cosName": "카게닌자 모모",
-      "cosUsedCount": 802,
-      "charTotalCount": 1806,
-      "rate": 44.4,
+      "cosUsedCount": 703,
+      "charTotalCount": 1580,
+      "rate": 44.5,
       "lvl": "pretty",
       "launchDate": "2025-08-07"
     },
     {
       "cosName": "스위트 닌자 스노우",
-      "cosUsedCount": 624,
-      "charTotalCount": 1806,
-      "rate": 34.6,
+      "cosUsedCount": 540,
+      "charTotalCount": 1580,
+      "rate": 34.2,
       "lvl": "normal",
       "launchDate": "2025-12-11"
     },
     {
       "cosName": "닌자의 휴일",
-      "cosUsedCount": 133,
-      "charTotalCount": 1806,
-      "rate": 7.4,
+      "cosUsedCount": 112,
+      "charTotalCount": 1580,
+      "rate": 7.1,
       "lvl": "normal",
       "launchDate": "2025-04-17"
     }

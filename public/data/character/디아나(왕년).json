@@ -183,6 +183,18 @@
   "recentStats": {
     "clash": [
       {
+        "seasonNumber": 50,
+        "name": "크르브르스",
+        "personality": "활발",
+        "startDate": "2026-12-10",
+        "endDate": "2026-12-17",
+        "pickCount": 0,
+        "pickRate": 0,
+        "overallRank": null,
+        "lineRanks": [],
+        "totalEntries": 0
+      },
+      {
         "seasonNumber": 49,
         "name": "릴1리",
         "personality": "광기",
@@ -340,24 +352,6 @@
             "line": "전열",
             "rank": 1,
             "count": 292
-          }
-        ],
-        "totalEntries": 300
-      },
-      {
-        "seasonNumber": 40,
-        "name": "크레용사용",
-        "personality": "광기",
-        "startDate": "2025-10-16",
-        "endDate": "2025-10-23",
-        "pickCount": 298,
-        "pickRate": 99.3,
-        "overallRank": 1,
-        "lineRanks": [
-          {
-            "line": "전열",
-            "rank": 1,
-            "count": 298
           }
         ],
         "totalEntries": 300
@@ -760,23 +754,23 @@
     {
       "cosName": "하늘을 호령하는 포효",
       "cosUsedCount": 604,
-      "charTotalCount": 1132,
-      "rate": 53.4,
+      "charTotalCount": 1125,
+      "rate": 53.7,
       "lvl": "pretty",
       "launchDate": "2026-09-03"
     },
     {
       "cosName": "교단 군기반장",
-      "cosUsedCount": 323,
-      "charTotalCount": 1132,
-      "rate": 28.5,
+      "cosUsedCount": 320,
+      "charTotalCount": 1125,
+      "rate": 28.4,
       "lvl": "pretty",
       "launchDate": "2025-06-05"
     },
     {
       "cosName": "거친 해변의 서퍼",
-      "cosUsedCount": 41,
-      "charTotalCount": 1132,
+      "cosUsedCount": 40,
+      "charTotalCount": 1125,
       "rate": 3.6,
       "lvl": "normal",
       "launchDate": "2025-06-05"
@@ -784,7 +778,7 @@
     {
       "cosName": "질풍망아 디왕란",
       "cosUsedCount": 7,
-      "charTotalCount": 1132,
+      "charTotalCount": 1125,
       "rate": 0.6,
       "lvl": "normal",
       "launchDate": "2026-11-12"

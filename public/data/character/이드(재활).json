@@ -12,6 +12,18 @@
   "recentStats": {
     "clash": [
       {
+        "seasonNumber": 50,
+        "name": "크르브르스",
+        "personality": "활발",
+        "startDate": "2026-12-10",
+        "endDate": "2026-12-17",
+        "pickCount": 0,
+        "pickRate": 0,
+        "overallRank": null,
+        "lineRanks": [],
+        "totalEntries": 0
+      },
+      {
         "seasonNumber": 49,
         "name": "릴1리",
         "personality": "광기",
@@ -125,18 +137,6 @@
         "personality": "광기",
         "startDate": "2025-11-27",
         "endDate": "2025-12-04",
-        "pickCount": 0,
-        "pickRate": 0,
-        "overallRank": null,
-        "lineRanks": [],
-        "totalEntries": 0
-      },
-      {
-        "seasonNumber": 40,
-        "name": "크레용사용",
-        "personality": "광기",
-        "startDate": "2025-10-16",
-        "endDate": "2025-10-23",
         "pickCount": 0,
         "pickRate": 0,
         "overallRank": null,
@@ -430,16 +430,16 @@
     {
       "cosName": "하이스쿨 모닝",
       "cosUsedCount": 28,
-      "charTotalCount": 71,
-      "rate": 39.4,
+      "charTotalCount": 70,
+      "rate": 40,
       "lvl": "normal",
       "launchDate": "2026-05-21"
     },
     {
       "cosName": "성장하는 알바생",
       "cosUsedCount": 21,
-      "charTotalCount": 71,
-      "rate": 29.6,
+      "charTotalCount": 70,
+      "rate": 30,
       "lvl": "normal",
       "launchDate": "2026-09-24"
     }

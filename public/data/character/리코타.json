@@ -12,6 +12,24 @@
   "recentStats": {
     "clash": [
       {
+        "seasonNumber": 50,
+        "name": "크르브르스",
+        "personality": "활발",
+        "startDate": "2026-12-10",
+        "endDate": "2026-12-17",
+        "pickCount": 287,
+        "pickRate": 95.7,
+        "overallRank": 3,
+        "lineRanks": [
+          {
+            "line": "전열",
+            "rank": 2,
+            "count": 287
+          }
+        ],
+        "totalEntries": 300
+      },
+      {
         "seasonNumber": 49,
         "name": "릴1리",
         "personality": "광기",
@@ -169,24 +187,6 @@
             "line": "전열",
             "rank": 2,
             "count": 238
-          }
-        ],
-        "totalEntries": 300
-      },
-      {
-        "seasonNumber": 40,
-        "name": "크레용사용",
-        "personality": "광기",
-        "startDate": "2025-10-16",
-        "endDate": "2025-10-23",
-        "pickCount": 256,
-        "pickRate": 85.3,
-        "overallRank": 4,
-        "lineRanks": [
-          {
-            "line": "전열",
-            "rank": 3,
-            "count": 256
           }
         ],
         "totalEntries": 300
@@ -570,18 +570,26 @@
   ],
   "recentSkins": [
     {
+      "cosName": "미식주의자 선봉 장교",
+      "cosUsedCount": 194,
+      "charTotalCount": 599,
+      "rate": 32.4,
+      "lvl": "pretty",
+      "launchDate": "2026-12-10"
+    },
+    {
       "cosName": "기내식 준비 완료",
-      "cosUsedCount": 155,
-      "charTotalCount": 325,
-      "rate": 47.7,
+      "cosUsedCount": 174,
+      "charTotalCount": 599,
+      "rate": 29,
       "lvl": "normal",
       "launchDate": "2026-04-30"
     },
     {
       "cosName": "사교계의 악역 영애",
-      "cosUsedCount": 52,
-      "charTotalCount": 325,
-      "rate": 16,
+      "cosUsedCount": 74,
+      "charTotalCount": 599,
+      "rate": 12.4,
       "lvl": "normal",
       "launchDate": "2025-04-24"
     }

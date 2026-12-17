@@ -12,6 +12,34 @@
   "recentStats": {
     "clash": [
       {
+        "seasonNumber": 50,
+        "name": "크르브르스",
+        "personality": "활발",
+        "startDate": "2026-12-10",
+        "endDate": "2026-12-17",
+        "pickCount": 83,
+        "pickRate": 27.7,
+        "overallRank": 11,
+        "lineRanks": [
+          {
+            "line": "전열",
+            "rank": 8,
+            "count": 3
+          },
+          {
+            "line": "중열",
+            "rank": 7,
+            "count": 3
+          },
+          {
+            "line": "후열",
+            "rank": 4,
+            "count": 77
+          }
+        ],
+        "totalEntries": 300
+      },
+      {
         "seasonNumber": 49,
         "name": "릴1리",
         "personality": "광기",
@@ -208,29 +236,6 @@
             "line": "후열",
             "rank": 8,
             "count": 12
-          }
-        ],
-        "totalEntries": 300
-      },
-      {
-        "seasonNumber": 40,
-        "name": "크레용사용",
-        "personality": "광기",
-        "startDate": "2025-10-16",
-        "endDate": "2025-10-23",
-        "pickCount": 41,
-        "pickRate": 13.7,
-        "overallRank": 16,
-        "lineRanks": [
-          {
-            "line": "중열",
-            "rank": 10,
-            "count": 21
-          },
-          {
-            "line": "후열",
-            "rank": 9,
-            "count": 20
           }
         ],
         "totalEntries": 300
@@ -719,49 +724,49 @@
   "recentSkins": [
     {
       "cosName": "피어나는 꽃처럼",
-      "cosUsedCount": 847,
-      "charTotalCount": 1529,
-      "rate": 55.4,
+      "cosUsedCount": 873,
+      "charTotalCount": 1609,
+      "rate": 54.3,
       "lvl": "pretty",
       "launchDate": "2026-10-01"
     },
     {
       "cosName": "야식군사 죠갈연",
-      "cosUsedCount": 245,
-      "charTotalCount": 1529,
-      "rate": 16,
+      "cosUsedCount": 291,
+      "charTotalCount": 1609,
+      "rate": 18.1,
       "lvl": "normal",
       "launchDate": "2026-11-12"
     },
     {
       "cosName": "전통의 사도",
-      "cosUsedCount": 133,
-      "charTotalCount": 1529,
-      "rate": 8.7,
+      "cosUsedCount": 137,
+      "charTotalCount": 1609,
+      "rate": 8.5,
       "lvl": "pretty",
       "launchDate": "2024-09-26"
     },
     {
       "cosName": "댄스 크루 달링",
-      "cosUsedCount": 76,
-      "charTotalCount": 1529,
-      "rate": 5,
+      "cosUsedCount": 78,
+      "charTotalCount": 1609,
+      "rate": 4.8,
       "lvl": "normal",
       "launchDate": "2025-07-17"
     },
     {
       "cosName": "개인적 피크닉",
       "cosUsedCount": 70,
-      "charTotalCount": 1529,
-      "rate": 4.6,
+      "charTotalCount": 1609,
+      "rate": 4.4,
       "lvl": "normal",
       "launchDate": "2024-09-26"
     },
     {
       "cosName": "폭신 폭신 슬리퍼",
-      "cosUsedCount": 48,
-      "charTotalCount": 1529,
-      "rate": 3.1,
+      "cosUsedCount": 47,
+      "charTotalCount": 1609,
+      "rate": 2.9,
       "lvl": "normal",
       "launchDate": "2024-09-26"
     }
