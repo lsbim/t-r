@@ -129,6 +129,7 @@ export const costumes: Costume[] = [
     { charName: "시저", cosName: "끝내주는 악당!", lvl: "normal", launchDate: "2026-10-15" },
     { charName: "코페", cosName: "열정 가득 매니저", lvl: "normal", launchDate: "2026-10-22" },
     { charName: "디아나(왕년)", cosName: "질풍망아 디왕란", lvl: "normal", launchDate: "2026-11-12" },
+    { charName: "리코타", cosName: "미식주의자 선봉 장교", lvl: "pretty", launchDate: "2026-12-10" },
 
     // 광기
     { charName: "클로에", cosName: "복슬복슬 사자탈", lvl: "normal", launchDate: "2024-10-31" },
