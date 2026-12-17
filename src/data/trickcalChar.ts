@@ -104,6 +104,7 @@ export const charInfo: CharInfoType = {
     "실비아": { grade: 3, personality: "광기", line: "전열", birthdate: "2026-06-18", role: "탱커", attackType: "마법", race: '용족', eldain: true },
     "스키아": { grade: 3, personality: "광기", line: "후열", birthdate: "2026-07-02", role: "서포터", attackType: "마법", race: '요정' },
     "로니": { grade: 3, personality: "광기", line: "중열", birthdate: "2026-09-10", role: "딜러", attackType: "물리", race: '요정' },
+    "크레페(맛들림)": { grade: 3, personality: "광기", line: "중열", birthdate: "2026-12-17", role: "서포터", attackType: "물리", race: '미스틱' },
     "마에스트로 2호": { grade: 2, personality: "광기", line: "전열", birthdate: "2023-09-27", role: "탱커", attackType: "물리", race: '엘프' },
     "이프리트": { grade: 2, personality: "광기", line: "전열", birthdate: "2023-09-27", role: "딜러", attackType: "마법", race: '정령' },
     "마요": { grade: 2, personality: "광기", line: "후열", birthdate: "2023-09-27", role: "딜러", attackType: "물리", race: '요정' },
