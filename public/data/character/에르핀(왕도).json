@@ -196,6 +196,24 @@
   "recentStats": {
     "clash": [
       {
+        "seasonNumber": 50,
+        "name": "크르브르스",
+        "personality": "활발",
+        "startDate": "2026-12-10",
+        "endDate": "2026-12-17",
+        "pickCount": 284,
+        "pickRate": 94.7,
+        "overallRank": 6,
+        "lineRanks": [
+          {
+            "line": "중열",
+            "rank": 2,
+            "count": 284
+          }
+        ],
+        "totalEntries": 300
+      },
+      {
         "seasonNumber": 49,
         "name": "릴1리",
         "personality": "광기",
@@ -333,18 +351,6 @@
         "personality": "광기",
         "startDate": "2025-11-27",
         "endDate": "2025-12-04",
-        "pickCount": 0,
-        "pickRate": 0,
-        "overallRank": null,
-        "lineRanks": [],
-        "totalEntries": 0
-      },
-      {
-        "seasonNumber": 40,
-        "name": "크레용사용",
-        "personality": "광기",
-        "startDate": "2025-10-16",
-        "endDate": "2025-10-23",
         "pickCount": 0,
         "pickRate": 0,
         "overallRank": null,
@@ -707,17 +713,17 @@
   "recentSkins": [
     {
       "cosName": "왕관의 주인공",
-      "cosUsedCount": 1634,
-      "charTotalCount": 3075,
+      "cosUsedCount": 1625,
+      "charTotalCount": 3060,
       "rate": 53.1,
       "lvl": "pretty",
       "launchDate": "2026-03-28"
     },
     {
       "cosName": "일일 사제장 네르핀",
-      "cosUsedCount": 768,
-      "charTotalCount": 3075,
-      "rate": 25,
+      "cosUsedCount": 759,
+      "charTotalCount": 3060,
+      "rate": 24.8,
       "lvl": "normal",
       "launchDate": "2026-03-28"
     }

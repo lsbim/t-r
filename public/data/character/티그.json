@@ -12,6 +12,18 @@
   "recentStats": {
     "clash": [
       {
+        "seasonNumber": 50,
+        "name": "크르브르스",
+        "personality": "활발",
+        "startDate": "2026-12-10",
+        "endDate": "2026-12-17",
+        "pickCount": 0,
+        "pickRate": 0,
+        "overallRank": null,
+        "lineRanks": [],
+        "totalEntries": 0
+      },
+      {
         "seasonNumber": 49,
         "name": "릴1리",
         "personality": "광기",
@@ -132,24 +144,6 @@
           {
             "line": "전열",
             "rank": 13,
-            "count": 1
-          }
-        ],
-        "totalEntries": 300
-      },
-      {
-        "seasonNumber": 40,
-        "name": "크레용사용",
-        "personality": "광기",
-        "startDate": "2025-10-16",
-        "endDate": "2025-10-23",
-        "pickCount": 1,
-        "pickRate": 0.3,
-        "overallRank": 37,
-        "lineRanks": [
-          {
-            "line": "전열",
-            "rank": 11,
             "count": 1
           }
         ],
@@ -447,8 +441,8 @@
     {
       "cosName": "활발한 체육 특기생",
       "cosUsedCount": 9,
-      "charTotalCount": 14,
-      "rate": 64.3,
+      "charTotalCount": 13,
+      "rate": 69.2,
       "lvl": "normal",
       "launchDate": "2026-01-01"
     }

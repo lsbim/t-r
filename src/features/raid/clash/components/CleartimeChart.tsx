@@ -286,7 +286,7 @@ const CleartimeChart = ({ data, season, select }: { data: ClashSeasonData | Fron
                         // 점수 억 단위
                         if (isScore) {
                             const score = (Number(context.parsed.y) / 100000000).toFixed(0);
-                            return ` ${score}억`;
+                            return `${Number(score).toLocaleString()}억`;
                         } else {
                             // 2트 이상 툴팁 표시
                             let text = ` ${context.parsed.y}초`;

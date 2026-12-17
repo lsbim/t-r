@@ -97,6 +97,24 @@
   "recentStats": {
     "clash": [
       {
+        "seasonNumber": 50,
+        "name": "크르브르스",
+        "personality": "활발",
+        "startDate": "2026-12-10",
+        "endDate": "2026-12-17",
+        "pickCount": 69,
+        "pickRate": 23,
+        "overallRank": 12,
+        "lineRanks": [
+          {
+            "line": "후열",
+            "rank": 5,
+            "count": 69
+          }
+        ],
+        "totalEntries": 300
+      },
+      {
         "seasonNumber": 49,
         "name": "릴1리",
         "personality": "광기",
@@ -281,34 +299,6 @@
             "line": "후열",
             "rank": 6,
             "count": 28
-          }
-        ],
-        "totalEntries": 300
-      },
-      {
-        "seasonNumber": 40,
-        "name": "크레용사용",
-        "personality": "광기",
-        "startDate": "2025-10-16",
-        "endDate": "2025-10-23",
-        "pickCount": 122,
-        "pickRate": 40.7,
-        "overallRank": 9,
-        "lineRanks": [
-          {
-            "line": "전열",
-            "rank": 9,
-            "count": 4
-          },
-          {
-            "line": "중열",
-            "rank": 6,
-            "count": 43
-          },
-          {
-            "line": "후열",
-            "rank": 4,
-            "count": 75
           }
         ],
         "totalEntries": 300
@@ -735,25 +725,25 @@
   "recentSkins": [
     {
       "cosName": "창공의 하얀 날개",
-      "cosUsedCount": 492,
-      "charTotalCount": 1031,
-      "rate": 47.7,
+      "cosUsedCount": 506,
+      "charTotalCount": 1100,
+      "rate": 46,
       "lvl": "pretty",
       "launchDate": "2025-09-27"
     },
     {
       "cosName": "수인마을 북부 대공",
-      "cosUsedCount": 185,
-      "charTotalCount": 1031,
-      "rate": 17.9,
+      "cosUsedCount": 189,
+      "charTotalCount": 1100,
+      "rate": 17.2,
       "lvl": "normal",
       "launchDate": "2025-09-27"
     },
     {
       "cosName": "화화호검 티백",
-      "cosUsedCount": 93,
-      "charTotalCount": 1031,
-      "rate": 9,
+      "cosUsedCount": 123,
+      "charTotalCount": 1100,
+      "rate": 11.2,
       "lvl": "normal",
       "launchDate": "2026-11-12"
     }

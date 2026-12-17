@@ -12,6 +12,24 @@
   "recentStats": {
     "clash": [
       {
+        "seasonNumber": 50,
+        "name": "크르브르스",
+        "personality": "활발",
+        "startDate": "2026-12-10",
+        "endDate": "2026-12-17",
+        "pickCount": 2,
+        "pickRate": 0.7,
+        "overallRank": 23,
+        "lineRanks": [
+          {
+            "line": "후열",
+            "rank": 10,
+            "count": 2
+          }
+        ],
+        "totalEntries": 300
+      },
+      {
         "seasonNumber": 49,
         "name": "릴1리",
         "personality": "광기",
@@ -119,18 +137,6 @@
         "personality": "광기",
         "startDate": "2025-11-27",
         "endDate": "2025-12-04",
-        "pickCount": 0,
-        "pickRate": 0,
-        "overallRank": null,
-        "lineRanks": [],
-        "totalEntries": 0
-      },
-      {
-        "seasonNumber": 40,
-        "name": "크레용사용",
-        "personality": "광기",
-        "startDate": "2025-10-16",
-        "endDate": "2025-10-23",
         "pickCount": 0,
         "pickRate": 0,
         "overallRank": null,
@@ -432,9 +438,9 @@
   "recentSkins": [
     {
       "cosName": "거침없는 앵아치",
-      "cosUsedCount": 152,
-      "charTotalCount": 636,
-      "rate": 23.9,
+      "cosUsedCount": 153,
+      "charTotalCount": 638,
+      "rate": 24,
       "lvl": "normal",
       "launchDate": "2026-08-13"
     }

@@ -12,6 +12,24 @@
   "recentStats": {
     "clash": [
       {
+        "seasonNumber": 50,
+        "name": "크르브르스",
+        "personality": "활발",
+        "startDate": "2026-12-10",
+        "endDate": "2026-12-17",
+        "pickCount": 1,
+        "pickRate": 0.3,
+        "overallRank": 26,
+        "lineRanks": [
+          {
+            "line": "후열",
+            "rank": 13,
+            "count": 1
+          }
+        ],
+        "totalEntries": 300
+      },
+      {
         "seasonNumber": 49,
         "name": "릴1리",
         "personality": "광기",
@@ -113,18 +131,6 @@
         "personality": "광기",
         "startDate": "2025-11-27",
         "endDate": "2025-12-04",
-        "pickCount": 0,
-        "pickRate": 0,
-        "overallRank": null,
-        "lineRanks": [],
-        "totalEntries": 0
-      },
-      {
-        "seasonNumber": 40,
-        "name": "크레용사용",
-        "personality": "광기",
-        "startDate": "2025-10-16",
-        "endDate": "2025-10-23",
         "pickCount": 0,
         "pickRate": 0,
         "overallRank": null,
@@ -432,16 +438,16 @@
     {
       "cosName": "푸른 숲속 엘프",
       "cosUsedCount": 20,
-      "charTotalCount": 59,
-      "rate": 33.9,
+      "charTotalCount": 60,
+      "rate": 33.3,
       "lvl": "normal",
       "launchDate": "2026-02-26"
     },
     {
       "cosName": "정체 분명 엘프",
-      "cosUsedCount": 17,
-      "charTotalCount": 59,
-      "rate": 28.8,
+      "cosUsedCount": 18,
+      "charTotalCount": 60,
+      "rate": 30,
       "lvl": "normal",
       "launchDate": "2026-10-15"
     }

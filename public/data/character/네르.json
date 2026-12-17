@@ -12,6 +12,24 @@
   "recentStats": {
     "clash": [
       {
+        "seasonNumber": 50,
+        "name": "크르브르스",
+        "personality": "활발",
+        "startDate": "2026-12-10",
+        "endDate": "2026-12-17",
+        "pickCount": 1,
+        "pickRate": 0.3,
+        "overallRank": 26,
+        "lineRanks": [
+          {
+            "line": "전열",
+            "rank": 9,
+            "count": 1
+          }
+        ],
+        "totalEntries": 300
+      },
+      {
         "seasonNumber": 49,
         "name": "릴1리",
         "personality": "광기",
@@ -169,24 +187,6 @@
             "line": "전열",
             "rank": 5,
             "count": 27
-          }
-        ],
-        "totalEntries": 300
-      },
-      {
-        "seasonNumber": 40,
-        "name": "크레용사용",
-        "personality": "광기",
-        "startDate": "2025-10-16",
-        "endDate": "2025-10-23",
-        "pickCount": 9,
-        "pickRate": 3,
-        "overallRank": 27,
-        "lineRanks": [
-          {
-            "line": "전열",
-            "rank": 8,
-            "count": 9
           }
         ],
         "totalEntries": 300
@@ -560,25 +560,25 @@
   "recentSkins": [
     {
       "cosName": "교단의 성찬 파티",
-      "cosUsedCount": 228,
-      "charTotalCount": 462,
-      "rate": 49.4,
+      "cosUsedCount": 193,
+      "charTotalCount": 399,
+      "rate": 48.4,
       "lvl": "normal",
       "launchDate": "2026-01-08"
     },
     {
       "cosName": "한 때 한가닥",
-      "cosUsedCount": 97,
-      "charTotalCount": 462,
-      "rate": 21,
+      "cosUsedCount": 86,
+      "charTotalCount": 399,
+      "rate": 21.6,
       "lvl": "normal",
       "launchDate": "2024-06-06"
     },
     {
       "cosName": "개인 교습 나들이",
-      "cosUsedCount": 95,
-      "charTotalCount": 462,
-      "rate": 20.6,
+      "cosUsedCount": 80,
+      "charTotalCount": 399,
+      "rate": 20.1,
       "lvl": "normal",
       "launchDate": "2024-09-05"
     }

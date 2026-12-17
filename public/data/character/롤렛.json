@@ -12,6 +12,24 @@
   "recentStats": {
     "clash": [
       {
+        "seasonNumber": 50,
+        "name": "크르브르스",
+        "personality": "활발",
+        "startDate": "2026-12-10",
+        "endDate": "2026-12-17",
+        "pickCount": 28,
+        "pickRate": 9.3,
+        "overallRank": 14,
+        "lineRanks": [
+          {
+            "line": "후열",
+            "rank": 6,
+            "count": 28
+          }
+        ],
+        "totalEntries": 300
+      },
+      {
         "seasonNumber": 49,
         "name": "릴1리",
         "personality": "광기",
@@ -157,24 +175,6 @@
             "line": "후열",
             "rank": 4,
             "count": 53
-          }
-        ],
-        "totalEntries": 300
-      },
-      {
-        "seasonNumber": 40,
-        "name": "크레용사용",
-        "personality": "광기",
-        "startDate": "2025-10-16",
-        "endDate": "2025-10-23",
-        "pickCount": 52,
-        "pickRate": 17.3,
-        "overallRank": 13,
-        "lineRanks": [
-          {
-            "line": "후열",
-            "rank": 5,
-            "count": 52
           }
         ],
         "totalEntries": 300
@@ -512,17 +512,17 @@
   "recentSkins": [
     {
       "cosName": "롱 레인지 서비스",
-      "cosUsedCount": 139,
-      "charTotalCount": 218,
-      "rate": 63.8,
+      "cosUsedCount": 151,
+      "charTotalCount": 245,
+      "rate": 61.6,
       "lvl": "normal",
       "launchDate": "2026-02-05"
     },
     {
       "cosName": "봉봉한 바캉스",
-      "cosUsedCount": 17,
-      "charTotalCount": 218,
-      "rate": 7.8,
+      "cosUsedCount": 22,
+      "charTotalCount": 245,
+      "rate": 9,
       "lvl": "normal",
       "launchDate": "2025-08-21"
     }
