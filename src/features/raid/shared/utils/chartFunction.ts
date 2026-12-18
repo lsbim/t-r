@@ -546,7 +546,7 @@ export function computeStatsForSelect<T extends RankRecord>(
     filteredData: T[], // displaySlice, 제외까지 적용된 데이터
     getArr: (r: T) => string[],
     _requireFullComp = false,
-    getScore?: (score: T) => number // 최다/최소/최장/최단 실체의코인, 클리어시간 측정용. 일단 score로 통일하여 사용함
+    getScore?: (score: T) => number | null | undefined // 값이 없는 기록은 집계하지 않음
 ) {
 
     // 선택된 캐릭터를 포함한 레코드만 필터
@@ -603,6 +603,7 @@ export function computeStatsForSelect<T extends RankRecord>(
 
         if (getScore) {
             const score = getScore(r);
+            if (score == null || !Number.isFinite(score)) return;
             maxScore = maxScore === null ? score : Math.max(maxScore, score);
             minScore = minScore === null ? score : Math.min(minScore, score);
         }
@@ -610,10 +611,6 @@ export function computeStatsForSelect<T extends RankRecord>(
 
     // 최고 난이도가 바뀐 시즌은 대충돌 시즌46처럼 점수+시간을 쓰는 등
     // max/min 중 하나가 null일 경우가 생기므로 둘 다 통일
-    if (!maxScore || !minScore) {
-        maxScore = null;
-        minScore = null;
-    }
 
     // 선택한 사도의 최초/최후 등장 순위
     const firstRank = combos.length > 0 ? combos[0].rank : null;

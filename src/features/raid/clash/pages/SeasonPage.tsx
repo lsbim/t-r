@@ -98,7 +98,8 @@ const SeasonPage = () => {
             displaySlice.data as ClashPlayerData[],
             r => r?.arr,
             false,
-            r => r?.duration
+            // 최고 지역 클리어 기록만 시간 집계에 포함한다.
+            r => r.grade === Number(seasonSlice.maxLvl) && r.duration != null ? r.duration : null
         );
     }, [select, seasonSlice, displaySlice]);
 

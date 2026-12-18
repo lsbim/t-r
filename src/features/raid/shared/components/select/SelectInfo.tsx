@@ -44,7 +44,7 @@ const SelectInfo: React.FC<SelectInfoProps> = ({
         const value = isCoin ? maxScore : isDuration ? minScore : maxScore;
         if (value === null) return '-';
         if (isCoin) return `${value.toLocaleString()}개`;
-        if (isDuration) return `${value}초`;
+        if (isDuration) return formatDuration(value);
         if (scoreType === 'score') return `${(value / 100_000_000).toLocaleString('ko-KR', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}억`;
         return `${value.toLocaleString()}m`;
     };
@@ -52,7 +52,7 @@ const SelectInfo: React.FC<SelectInfoProps> = ({
         const value = isCoin ? minScore : isDuration ? maxScore : minScore;
         if (value === null) return '-';
         if (isCoin) return `${value.toLocaleString()}개`;
-        if (isDuration) return `${value}초`;
+        if (isDuration) return formatDuration(value);
         if (scoreType === 'score') return `${(value / 100_000_000).toLocaleString('ko-KR', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}억`;
         return `${value.toLocaleString()}m`;
     };
@@ -125,3 +125,12 @@ const SelectInfo: React.FC<SelectInfoProps> = ({
 }
 
 export default SelectInfo
+
+function formatDuration(duration: number) {
+    const MAX_TIME = 180;
+    if (duration <= MAX_TIME) return `${duration}초`;
+
+    const tryNum = Math.floor(duration / MAX_TIME) + 1;
+    const actualDuration = duration % MAX_TIME;
+    return `${actualDuration}초 (${tryNum}트)`;
+}
