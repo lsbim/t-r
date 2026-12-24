@@ -68,6 +68,7 @@ export const costumes: Costume[] = [
     { charName: "뮤트", cosName: "가장 은밀한 고양이", lvl: "normal", launchDate: "2026-10-15" },
     { charName: "란", cosName: "수사소랑 란묵", lvl: "normal", launchDate: "2026-11-12" },
     { charName: "아이리스", cosName: "일상 속 드러나는 마법", lvl: "normal", launchDate: "2026-11-19" },
+    { charName: "스패럿", cosName: "굴뚝 위의 깜짝 손님", lvl: "normal", launchDate: "2026-12-24" },
 
     // 냉정
     { charName: "이드", cosName: "꿈 같은 순간", lvl: "pretty", launchDate: "2025-01-30" },
@@ -130,6 +131,7 @@ export const costumes: Costume[] = [
     { charName: "코페", cosName: "열정 가득 매니저", lvl: "normal", launchDate: "2026-10-22" },
     { charName: "디아나(왕년)", cosName: "질풍망아 디왕란", lvl: "normal", launchDate: "2026-11-12" },
     { charName: "리코타", cosName: "미식주의자 선봉 장교", lvl: "pretty", launchDate: "2026-12-10" },
+    { charName: "바롱", cosName: "겨울의 야옹왕", lvl: "normal", launchDate: "2026-12-24" },
 
     // 광기
     { charName: "클로에", cosName: "복슬복슬 사자탈", lvl: "normal", launchDate: "2024-10-31" },
@@ -193,6 +195,7 @@ export const costumes: Costume[] = [
     { charName: "티그(영웅)", cosName: "화화호검 티백", lvl: "normal", launchDate: "2026-11-12" },
     { charName: "리뉴아", cosName: "영겁을 머금은 수정 꽃", lvl: "pretty", launchDate: "2026-11-26" }, // 꼬까꼬까옷
     { charName: "크레페(맛들림)", cosName: "무명마객의 새로운 다짐", lvl: "normal", launchDate: "2026-12-17" },
+    { charName: "클로에", cosName: "포근포근 크리스마스", lvl: "normal", launchDate: "2026-12-24" },
 
     // 활발
     { charName: "벨라", cosName: "존재감 넘치는 바니", lvl: "normal", launchDate: "2025-03-27" },
@@ -254,6 +257,7 @@ export const costumes: Costume[] = [
     { charName: "두두", cosName: "공룡반 두두", lvl: "normal", launchDate: "2026-11-05" },
     { charName: "벨라", cosName: "겁령독희 벨소화", lvl: "normal", launchDate: "2026-11-12" },
     { charName: "네르(빡침)", cosName: "일도즉빡 네빡쳐", lvl: "normal", launchDate: "2026-11-12" },
+    { charName: "미로", cosName: "뽀드득 첫걸음", lvl: "normal", launchDate: "2026-12-24" },
 
 
     // 우울
@@ -317,6 +321,7 @@ export const costumes: Costume[] = [
     { charName: "아멜리아(R41)", cosName: "정체 분명 엘프", lvl: "normal", launchDate: "2026-10-15" },
     { charName: "죠안", cosName: "야식군사 죠갈연", lvl: "normal", launchDate: "2026-11-12" },
     { charName: "머피", cosName: "안전제일 트레이닝", lvl: "normal", launchDate: "2026-12-03" },
+    { charName: "로네(시장)", cosName: "메리 홀리데이", lvl: "normal", launchDate: "2026-12-24" },
 
     // 공명
     { charName: "우로스", cosName: "호숫가 피싱 마스터", lvl: "normal", launchDate: "2025-09-25" },
