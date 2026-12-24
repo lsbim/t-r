@@ -1,17 +1,16 @@
+import { useTheme } from "@/hooks/useTheme";
 import {
-    Chart as ChartJS,
     CategoryScale,
-    LinearScale,
-    PointElement,
-    LineElement,
-    Tooltip,
+    Chart as ChartJS,
     ChartOptions,
+    LinearScale,
+    LineElement,
+    PointElement,
+    Tooltip,
 } from "chart.js";
 import annotationPlugin from "chartjs-plugin-annotation";
 import type { ReactNode } from "react";
 import { Line } from "react-chartjs-2";
-import { useTheme } from "@/hooks/useTheme";
-import InfoIcon from "@/components/icons/InfoIcon";
 
 ChartJS.register(
     annotationPlugin,
@@ -33,7 +32,6 @@ interface MiniTrendCardProps {
     seasonLabels: string[]; // values와 같은 순서
     format: (value: number) => string;
     yRange?: { min: number; max: number };
-    tooltip?: string;
     difficultyChanges?: DifficultyChange[];
     children?: ReactNode;
     tooltipLabel?: (value: number, index: number) => string;
@@ -46,7 +44,6 @@ const MiniTrendCard = ({
     seasonLabels,
     format,
     yRange,
-    tooltip,
     difficultyChanges,
     children,
     tooltipLabel,
@@ -194,34 +191,38 @@ const MiniTrendCard = ({
 
     return (
         <div className="flex flex-col min-w-0 p-2">
-            {/* 지표 제목 + 설명 */}
-            <div className="flex items-center gap-x-1">
-                <span className="text-[13px] font-bold text-gray-700 dark:text-zinc-400">
-                    {label}
-                </span>
+            <div className="flex items-start justify-between gap-x-3">
+                <div className="flex flex-col min-w-0 gap-x-1">
+                    {/* 지표 제목 + 설명 */}
+                    <div className="flex flex-col justify-center">
+                        <span className="text-[13px] font-bold text-gray-700 dark:text-zinc-400">
+                            {label}
+                        </span>
+                    </div>
 
-                {tooltip && <InfoIcon text={tooltip} size={3} />}
-            </div>
+                    {/* 최신 시즌 + 직전 시즌 */}
+                    <div className="flex lg:flex-row flex-col items-baseline gap-x-2 dark:text-zinc-200">
+                        <span className="text-2xl font-bold">
+                            {current === null ? '-' : format(current)}
+                        </span>
 
-            {/* 최신 시즌 + 직전 시즌 */}
-            <div className="flex lg:flex-row flex-col items-baseline gap-x-2 dark:text-zinc-200">
-                <span className="text-2xl font-bold">
-                    {current === null ? '-' : format(current)}
-                </span>
+                        {prev !== null && (
+                            <span className="text-[12px] text-gray-700 dark:text-zinc-400">
+                                {seasonLabels[lastIndex - 1]} {format(prev)}
+                            </span>
+                        )}
+                    </div>
+                </div>
 
-                {prev !== null && (
-                    <span className="text-[12px] text-gray-700 dark:text-zinc-400">
-                        {seasonLabels[lastIndex - 1]} {format(prev)}
-                    </span>
-                )}
+                <div className="w-[80px] h-[100px] flex justify-items-center">
+                    {children}
+                </div>
             </div>
 
             {/* 추이 차트 */}
             <div className="h-[120px]">
                 <Line data={chartData} options={chartOptions} />
             </div>
-
-            {children}
         </div>
     );
 };

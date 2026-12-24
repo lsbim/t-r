@@ -6,7 +6,7 @@ import { ComboDiversity, CompositionKey, CostumeWear, EssentialChar, MetaChange,
 import { METRIC_META, RANK_CUT_RANKS, STAT_SEASON_WINDOW } from "./raidStatConfig";
 
 // 필수 사도로 보는 사용률 기준 %
-const ESSENTIAL_THRESHOLD = 90;
+export const ESSENTIAL_THRESHOLD = 90;
 // 순위로 보여주는 최대 순위 (사용 횟수, 위업)
 const USAGE_RANK_LIMIT = 5;
 const ACHIEVEMENT_RANK_LIMIT = 3;
