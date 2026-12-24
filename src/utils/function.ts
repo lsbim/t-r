@@ -79,7 +79,7 @@ export function translateRaces(race: Race) {
     }
 }
 
-function translateLine(line: AllLine) {
+export function translateLine(line: AllLine) {
     switch (line) {
         case '전열':
             return 'front';

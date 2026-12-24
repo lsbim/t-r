@@ -7,7 +7,7 @@ const StatSection = ({ title, subtitle, info, children }: { title: string, subti
     return (
         <div className={`dark:brightness-90 w-full mx-auto flex flex-col gap-y-2 p-4 rounded-xl border border-zinc-300 dark:border-zinc-700 ${containerDarkBG}`}>
             <div className="flex flex-col justify-center">
-                <div className={`flex items-center ${subtitle ? "mb-0.5" : ""}`}>
+                <div className={`flex items-center ${subtitle && "mb-0.5"}`}>
                     <span className="text-xl font-bold mr-2 dark:text-zinc-200">{title}</span>
                     {info && <InfoIcon text={info} />}
                 </div>

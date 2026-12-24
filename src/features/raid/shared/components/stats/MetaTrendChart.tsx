@@ -1,10 +1,11 @@
 import CharacterIcon from "@/components/icons/CharacterIcon";
 import { lineList, personalityBaseList } from "@/types/trickcalTypes";
-import { getSeasonName } from "@/utils/function";
+import { getSeasonName, translateLine } from "@/utils/function";
 import { RaidStatsView } from "../../types/statTypes";
 import { getDifficultyChanges } from "../../utils/raidStats";
 import MiniTrendCard from "./MiniTrendCard";
 import StatSection from "./StatSection";
+import { useState } from "react";
 
 // 메타 다양성(고유 조합 수, 1위 조합 점유, 필수 사도)과 메타 변화량(전체/열별)
 const MetaTrendChart = ({ view }: { view: RaidStatsView }) => {
@@ -14,7 +15,9 @@ const MetaTrendChart = ({ view }: { view: RaidStatsView }) => {
 
     const difficultyChanges = getDifficultyChanges(seasons);
 
-    console.log(seasons)
+    // 기본 선택은 최신 시즌
+    const [activeMetaIndex, setActiveMetaIndex] = useState(metaChanges.length - 1);
+    const activeMeta = metaChanges[activeMetaIndex];
 
 
     return (
@@ -99,26 +102,68 @@ const MetaTrendChart = ({ view }: { view: RaidStatsView }) => {
 
             <StatSection
                 title="메타 변화량"
-                subtitle=" 지난 시즌과 비교해 사도 자리 중 몇 %가 다른 사도로 바뀌었는지"
+                subtitle="직전 시즌 대비 사도 사용 비율 분포가 달라진 정도"
             >
-                <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+                <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,2fr)_minmax(280px,1fr)] gap-3">
+                    {/* 전체 변화량 차트 */}
                     <MiniTrendCard
                         label="전체"
+                        displayLabel={`${seasonLabels[activeMetaIndex]} 전체`}
                         values={metaChanges.map(change => change?.total ?? null)}
                         seasonLabels={seasonLabels}
                         format={value => `${Math.round(value)}%`}
                         yRange={{ min: 0, max: 100 }}
-                        difficultyChanges={difficultyChanges} />
-                    {lineList.map(line => (
-                        <MiniTrendCard
-                            key={line}
-                            label={line}
-                            values={metaChanges.map(change => change?.lines[line] ?? null)}
-                            seasonLabels={seasonLabels}
-                            format={value => `${Math.round(value)}%`}
-                            yRange={{ min: 0, max: 100 }}
-                            difficultyChanges={difficultyChanges} />
-                    ))}
+                        difficultyChanges={difficultyChanges}
+                        activeIndex={activeMetaIndex}
+                        onActiveIndexChange={setActiveMetaIndex}
+                    />
+
+                    {/* 선택 시즌의 열별 변화량 */}
+                    <div className="flex min-w-0 flex-col justify-center gap-y-3 p-1 h-full">
+                        <div className="flex items-center justify-between gap-x-2 mb-2">
+                            <span className="text-[13px] font-bold text-gray-700 dark:text-zinc-400">
+                                열별 변화량
+                            </span>
+
+                            <span className="text-[12px] text-gray-700 dark:text-zinc-400">
+                                {seasonLabels[activeMetaIndex]}
+                            </span>
+                        </div>
+
+                        {lineList.map(line => {
+                            const value = activeMeta?.lines[line] ?? null;
+
+                            return (
+                                <div
+                                    key={line}
+                                    className="flex items-center gap-x-3"
+                                >
+                                    <img
+                                        src={`/images/line/${translateLine(line)}.webp`}
+                                        alt=""
+                                        className="w-6 h-6 object-contain"
+                                    />
+                                    <span className="w-10 shrink-0 text-[13px] font-bold dark:text-zinc-200">
+                                        {line}
+                                    </span>
+
+                                    {/* 변화량 비율 막대 */}
+                                    <div className="h-3 min-w-0 flex-1 overflow-hidden rounded-full bg-gray-200 dark:bg-zinc-700">
+                                        <div
+                                            className="h-full rounded-full bg-[#8884d8] transition-[width] duration-200 ease-out motion-reduce:transition-none"
+                                            style={{
+                                                width: `${value === null ? 0 : Math.max(0, Math.min(100, value))}%`
+                                            }}
+                                        />
+                                    </div>
+
+                                    <span className="w-10 shrink-0 text-right text-[13px] font-bold tabular-nums dark:text-zinc-200">
+                                        {value === null ? "-" : `${Math.round(value)}%`}
+                                    </span>
+                                </div>
+                            );
+                        })}
+                    </div>
                 </div>
             </StatSection>
         </>

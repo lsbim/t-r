@@ -28,6 +28,7 @@ interface DifficultyChange {
 
 interface MiniTrendCardProps {
     label: string;
+    displayLabel?: string;
     values: (number | null)[]; // 시즌 순서 (마지막이 최신 시즌)
     seasonLabels: string[]; // values와 같은 순서
     format: (value: number) => string;
@@ -35,11 +36,16 @@ interface MiniTrendCardProps {
     difficultyChanges?: DifficultyChange[];
     children?: ReactNode;
     tooltipLabel?: (value: number, index: number) => string;
+
+    // 외부에서 선택한 시즌 인덱스 및 변경 콜백
+    activeIndex?: number;
+    onActiveIndexChange?: (index: number) => void;
 }
 
 // 최신 시즌 값 + 직전 시즌 값 + 시즌별 추이 선
 const MiniTrendCard = ({
     label,
+    displayLabel,
     values,
     seasonLabels,
     format,
@@ -47,14 +53,22 @@ const MiniTrendCard = ({
     difficultyChanges,
     children,
     tooltipLabel,
+
+    activeIndex,
+    onActiveIndexChange,
 }: MiniTrendCardProps) => {
 
     const { theme } = useTheme();
     const themeColor = theme === 'dark' ? '#AAAAAA' : '#666666'
 
     const lastIndex = values.length - 1;
-    const current = values[lastIndex];
-    const prev = lastIndex > 0 ? values[lastIndex - 1] : null;
+    const displayIndex = activeIndex ?? lastIndex;
+
+    const current = values[displayIndex] ?? null;
+    const prev = displayIndex > 0
+        ? values[displayIndex - 1] ?? null
+        : null;
+
     const highestValue = values.reduce<number>((max, value) => value === null ? max : Math.max(max, value), -Infinity);
     const chartYRange = yRange?.max !== undefined && highestValue >= yRange.max * 0.9
         ? { ...yRange, max: yRange.max * 1.1 }
@@ -96,7 +110,7 @@ const MiniTrendCard = ({
             borderWidth: 2,
             tension: 0.1,
 
-            pointRadius: values.map((_, i) => (i === lastIndex ? 4 : 0)),
+            pointRadius: values.map((_, i) => (i === displayIndex ? 4 : 0)),
             pointBackgroundColor: '#8884d8',  // 점 내부 색상
             pointBorderColor: 'transparent',  // 점 테두리 제거
             pointBorderWidth: 0,              // 기본 테두리 두께 제거
@@ -114,6 +128,21 @@ const MiniTrendCard = ({
         maintainAspectRatio: false,
         resizeDelay: 0,
         interaction: { mode: 'index', intersect: false, axis: 'x' },
+        onHover: (_event, elements) => {
+            const index = elements[0]?.index;
+
+            if (index !== undefined && values[index] != null) {
+                onActiveIndexChange?.(index);
+            }
+        },
+
+        onClick: (_event, elements) => {
+            const index = elements[0]?.index;
+
+            if (index !== undefined && values[index] != null) {
+                onActiveIndexChange?.(index);
+            }
+        },
         plugins: {
             legend: { display: false },
             annotation: {
@@ -196,7 +225,7 @@ const MiniTrendCard = ({
                     {/* 지표 제목 + 설명 */}
                     <div className="flex flex-col justify-center">
                         <span className="text-[13px] font-bold text-gray-700 dark:text-zinc-400">
-                            {label}
+                            {displayLabel ?? label}
                         </span>
                     </div>
 
@@ -208,7 +237,7 @@ const MiniTrendCard = ({
 
                         {prev !== null && (
                             <span className="text-[12px] text-gray-700 dark:text-zinc-400">
-                                {seasonLabels[lastIndex - 1]} {format(prev)}
+                                {seasonLabels[displayIndex - 1]} {format(prev)}
                             </span>
                         )}
                     </div>
