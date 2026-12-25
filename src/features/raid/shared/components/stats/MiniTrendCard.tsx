@@ -237,13 +237,13 @@ const MiniTrendCard = ({
 
                         {prev !== null && (
                             <span className="text-[12px] text-gray-700 dark:text-zinc-400">
-                                {seasonLabels[displayIndex - 1]} {format(prev)}
+                                직전 시즌 {format(prev)}
                             </span>
                         )}
                     </div>
                 </div>
 
-                <div className="w-[80px] h-[100px] flex justify-items-center">
+                <div className="min-w-[80px] h-[100px] flex justify-items-center relative">
                     {children}
                 </div>
             </div>

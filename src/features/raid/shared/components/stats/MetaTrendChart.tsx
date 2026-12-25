@@ -1,17 +1,17 @@
-import CharacterIcon from "@/components/icons/CharacterIcon";
 import { lineList, personalityBaseList } from "@/types/trickcalTypes";
-import { getSeasonName, translateLine } from "@/utils/function";
+import { findPersonalityByName, getSeasonName, translateLine } from "@/utils/function";
+import { useState } from "react";
 import { RaidStatsView } from "../../types/statTypes";
 import { getDifficultyChanges } from "../../utils/raidStats";
 import MiniTrendCard from "./MiniTrendCard";
 import StatSection from "./StatSection";
-import { useState } from "react";
+import CharacterIcon from "@/components/icons/CharacterIcon";
 
 // 메타 다양성(고유 조합 수, 1위 조합 점유, 필수 사도)과 메타 변화량(전체/열별)
 const MetaTrendChart = ({ view }: { view: RaidStatsView }) => {
     const { seasons, diversities, essentials, metaChanges, unusedChars } = view;
     const seasonLabels = seasons.map(season => getSeasonName(season.season));
-    const essentialNames = essentials[essentials.length - 1].map(char => char.name);
+    const latestEssentials = essentials[essentials.length - 1];
 
     const difficultyChanges = getDifficultyChanges(seasons);
 
@@ -25,7 +25,7 @@ const MetaTrendChart = ({ view }: { view: RaidStatsView }) => {
             <StatSection
                 title="메타 다양성">
                 <div className="flex flex-col gap-y-3">
-                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                         <MiniTrendCard
                             label="고유 조합 수"
                             values={diversities.map(d => d.uniqueCount)}
@@ -78,24 +78,21 @@ const MetaTrendChart = ({ view }: { view: RaidStatsView }) => {
                                 className="shrink-0 w-[88px] h-[88px] sm:w-[104px] sm:h-[104px] lg:w-24 lg:h-24 object-contain"
                             />
                         </MiniTrendCard>
-                    </div>
 
-                    <div className="grid grid-cols-1 lg:grid-cols-[300px_1fr] gap-3 lg:gap-x-7">
                         <MiniTrendCard
                             label="픽률 90% 이상 필수 사도"
                             values={essentials.map(list => list.length)}
                             seasonLabels={seasonLabels}
                             format={value => `${value}명`}
+                            yRange={{ min: 0, max: 10 }}
                             difficultyChanges={difficultyChanges}
-                        />
-                        <div className="flex flex-col gap-y-2 p-2">
-                            <span className="text-[14px] font-bold">필수 사도 목록</span>
-                            <div className="flex flex-wrap gap-3">
-                                {essentialNames.map(name => (
-                                    <CharacterIcon key={name} name={name} type="mini" />
+                        >
+                            <div className="absolute right-2 top-2 h-[100px] w-[132px] lg:w-[268px] flex flex-wrap content-center justify-end gap-1">
+                                {latestEssentials.map(({ name }) => (
+                                    <CharacterIcon key={name} name={name} type="micro" />
                                 ))}
                             </div>
-                        </div>
+                        </MiniTrendCard>
                     </div>
                 </div>
             </StatSection >
