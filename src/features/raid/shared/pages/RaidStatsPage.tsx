@@ -10,7 +10,7 @@ const RaidStatsPage = ({ type }: { type: StatsRaidType }) => {
         <div className={`${raidRootContainer} min-h-screen`}>
             <HeaderNav />
             <StatSubNav type={type} />
-            <RaidStatsComponent type={type} />
+            <RaidStatsComponent key={type} type={type} />
             <Footer />
         </div>
     );

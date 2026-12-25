@@ -129,6 +129,7 @@ const MiniTrendCard = ({
         resizeDelay: 0,
         interaction: { mode: 'index', intersect: false, axis: 'x' },
         onHover: (_event, elements) => {
+            if (_event.native?.type.startsWith('touch')) return;
             const index = elements[0]?.index;
 
             if (index !== undefined && values[index] != null) {

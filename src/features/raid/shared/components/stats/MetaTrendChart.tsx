@@ -11,9 +11,12 @@ import CharacterIcon from "@/components/icons/CharacterIcon";
 const MetaTrendChart = ({ view }: { view: RaidStatsView }) => {
     const { seasons, diversities, essentials, metaChanges, unusedChars } = view;
     const seasonLabels = seasons.map(season => getSeasonName(season.season));
-    const latestEssentials = essentials[essentials.length - 1];
 
     const difficultyChanges = getDifficultyChanges(seasons);
+
+    // 메타 다양성 네 차트가 공유하는 선택 시즌
+    const [activeSeasonIndex, setActiveSeasonIndex] = useState(seasons.length - 1);
+    const activeSeasonLabel = seasonLabels[activeSeasonIndex];
 
     // 기본 선택은 최신 시즌
     const [activeMetaIndex, setActiveMetaIndex] = useState(metaChanges.length - 1);
@@ -28,6 +31,9 @@ const MetaTrendChart = ({ view }: { view: RaidStatsView }) => {
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                         <MiniTrendCard
                             label="고유 조합 수"
+                            displayLabel={`${activeSeasonLabel} 고유 조합 수`}
+                            activeIndex={activeSeasonIndex}
+                            onActiveIndexChange={setActiveSeasonIndex}
                             values={diversities.map(d => d.uniqueCount)}
                             seasonLabels={seasonLabels}
                             format={value => `${value}개`}
@@ -50,6 +56,9 @@ const MetaTrendChart = ({ view }: { view: RaidStatsView }) => {
                         </MiniTrendCard>
                         <MiniTrendCard
                             label="최다 사용 조합 점유"
+                            displayLabel={`${activeSeasonLabel} 최다 사용 조합 점유`}
+                            activeIndex={activeSeasonIndex}
+                            onActiveIndexChange={setActiveSeasonIndex}
                             values={diversities.map(d => d.top1Share)}
                             seasonLabels={seasonLabels}
                             format={value => `${Math.round(value)}%`}
@@ -64,6 +73,9 @@ const MetaTrendChart = ({ view }: { view: RaidStatsView }) => {
                         </MiniTrendCard>
                         <MiniTrendCard
                             label="사용되지 않은 사도"
+                            displayLabel={`${activeSeasonLabel} 사용되지 않은 사도`}
+                            activeIndex={activeSeasonIndex}
+                            onActiveIndexChange={setActiveSeasonIndex}
                             values={unusedChars.map(unused => unused.rate)}
                             seasonLabels={seasonLabels}
                             format={value => `${Math.round(value)}%`}
@@ -81,6 +93,9 @@ const MetaTrendChart = ({ view }: { view: RaidStatsView }) => {
 
                         <MiniTrendCard
                             label="픽률 90% 이상 필수 사도"
+                            displayLabel={`${activeSeasonLabel} 픽률 90% 이상`}
+                            activeIndex={activeSeasonIndex}
+                            onActiveIndexChange={setActiveSeasonIndex}
                             values={essentials.map(list => list.length)}
                             seasonLabels={seasonLabels}
                             format={value => `${value}명`}
@@ -88,7 +103,7 @@ const MetaTrendChart = ({ view }: { view: RaidStatsView }) => {
                             difficultyChanges={difficultyChanges}
                         >
                             <div className="absolute right-2 top-2 h-[100px] w-[132px] lg:w-[268px] flex flex-wrap content-center justify-end gap-1">
-                                {latestEssentials.map(({ name }) => (
+                                {essentials[activeSeasonIndex].map(({ name }) => (
                                     <CharacterIcon key={name} name={name} type="micro" />
                                 ))}
                             </div>
