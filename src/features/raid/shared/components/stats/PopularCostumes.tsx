@@ -49,6 +49,16 @@ const PopularCostumes = ({ view }: { view: RaidStatsView }) => {
             title="인기 사복"
             subtitle="사복 집계 기간 내 사용 횟수/사도 출전 수"
         >
+            <div className="flex flex-wrap gap-x-3 gap-y-1 text-[12px] text-gray-700 dark:text-zinc-400 mt-[-8px]">
+                <span className="flex items-center gap-x-1">
+                    <span className="block h-2.5 w-2.5 rounded-[2px] bg-[#4338ca] dark:bg-[#cfccfa]" />
+                    사용 횟수(1위 대비)
+                </span>
+                <span className="flex items-center gap-x-1">
+                    <span className="block h-2.5 w-2.5 rounded-[2px] bg-[#8884d8]" />
+                    사용률
+                </span>
+            </div>
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-3">
                 <CostumeList label="꼬까옷" costumes={pretty} />
                 <CostumeList label="일반" costumes={normal} />
