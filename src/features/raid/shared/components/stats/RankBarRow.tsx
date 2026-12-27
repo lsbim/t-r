@@ -28,36 +28,37 @@ const RankBarRow = ({ rank, iconName, label, subText, count, total, countWidth, 
 
         <CharacterIcon name={iconName} type="micro" />
 
-        <span className={`flex flex-col leading-tight ${wideName ? "w-[140px] min-w-0 shrink" : "w-[72px] shrink-0"}`}>
-            <span className="truncate text-[13px]" title={label}>{label}</span>
-            {subText && <span className="truncate text-[12px] text-gray-500 dark:text-zinc-400">{subText}</span>}
-        </span>
+        <div className={wideName ? "flex min-w-0 flex-1 flex-col gap-y-1 sm:flex-row sm:items-center sm:gap-x-2" : "contents"}>
+            <span className={`flex flex-col leading-tight ${wideName ? "min-w-0 sm:w-[140px] sm:shrink" : "w-[72px] shrink-0"}`}>                <span className="truncate text-[13px]" title={label}>{label}</span>
+                {subText && <span className="truncate text-[12px] text-gray-500 dark:text-zinc-400">{subText}</span>}
+            </span>
 
-        {topCount === undefined ? (
-            <div className="h-2 min-w-[24px] flex-1 overflow-hidden rounded-full bg-gray-200 dark:bg-zinc-700">
-                <div
-                    className="h-full rounded-full bg-[#8884d8]"
-                    style={{ width: `${toPercent(count, total)}%` }} />
-            </div>
-        ) : (
-            <div
-                className="flex min-w-[24px] flex-1 flex-col gap-y-[2px]"
-                data-tooltip-id="my-tooltip"
-                data-tooltip-content={`사용 횟수 ${count}/${total}\n사용률 ${round1(toPercent(count, total))}%`}
-            >
-                <div className="h-[5px] overflow-hidden rounded-full bg-gray-200 dark:bg-zinc-700">
-                    <div
-                        className="h-full rounded-full bg-[#4338ca] dark:bg-[#cfccfa]"
-                        style={{ width: `${toPercent(count, topCount)}%` }} />
-                </div>
-                {/* 사용률: 연한 막대 */}
-                <div className="h-[5px] overflow-hidden rounded-full bg-gray-200 dark:bg-zinc-700">
+            {topCount === undefined ? (
+                <div className="h-2 min-w-[24px] flex-1 overflow-hidden rounded-full bg-gray-200 dark:bg-zinc-700">
                     <div
                         className="h-full rounded-full bg-[#8884d8]"
                         style={{ width: `${toPercent(count, total)}%` }} />
                 </div>
-            </div>
-        )}
+            ) : (
+                <div
+                    className="flex min-w-[24px] flex-1 flex-col gap-y-[2px]"
+                    data-tooltip-id="my-tooltip"
+                    data-tooltip-content={`사용 횟수 ${count}/${total}\n사용률 ${round1(toPercent(count, total))}%`}
+                >
+                    <div className="h-[5px] overflow-hidden rounded-full bg-gray-200 dark:bg-zinc-700">
+                        <div
+                            className="h-full rounded-full bg-[#4338ca] dark:bg-[#cfccfa]"
+                            style={{ width: `${toPercent(count, topCount)}%` }} />
+                    </div>
+                    {/* 사용률: 연한 막대 */}
+                    <div className="h-[5px] overflow-hidden rounded-full bg-gray-200 dark:bg-zinc-700">
+                        <div
+                            className="h-full rounded-full bg-[#8884d8]"
+                            style={{ width: `${toPercent(count, total)}%` }} />
+                    </div>
+                </div>
+            )}
+        </div>
 
         <span className="shrink-0 text-right text-[12px]" style={{ width: countWidth }}>
             <span>{count}</span>
