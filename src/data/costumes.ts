@@ -258,8 +258,9 @@ export const costumes: Costume[] = [
     { charName: "벨라", cosName: "겁령독희 벨소화", lvl: "normal", launchDate: "2026-11-12" },
     { charName: "네르(빡침)", cosName: "일도즉빡 네빡쳐", lvl: "normal", launchDate: "2026-11-12" },
     { charName: "미로", cosName: "뽀드득 첫걸음", lvl: "normal", launchDate: "2026-12-24" },
-
-
+    { charName: "칸나", cosName: "우리 동네 음악반장", lvl: "normal", launchDate: "2026-12-17" },
+    
+    
     // 우울
     { charName: "시온", cosName: "다크 버니", lvl: "normal", launchDate: "2024-07-25" },
     { charName: "시온", cosName: "어둠의 알바생", lvl: "normal", launchDate: "2024-07-25" },
