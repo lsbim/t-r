@@ -6,6 +6,7 @@ import { LatestData } from "../types/latestTypes";
 import { TrickcalRaidEn } from "../types/trickcalTypes";
 import { RaidStatsFile } from "@/features/raid/shared/types/statTypes";
 import { DeepClashSeasonData, DeepClashSummary } from "@/types/deepClashTypes";
+import { decodeRaidJson } from "@/utils/loadRaidJson";
 
 
 const fetchSeasonData = async (season: string, type: TrickcalRaidEn) => {
@@ -21,7 +22,7 @@ const fetchSeasonData = async (season: string, type: TrickcalRaidEn) => {
         throw new Error(`시즌 ${numSeason} 데이터를 찾을 수 없습니다.`);
     }
 
-    return response.json();
+    return decodeRaidJson<any>(await response.json());
 };
 
 export const fetchSummaryData = async (type: TrickcalRaidEn | 'latest', category: 'summary' | 'stats') => {
@@ -43,7 +44,7 @@ export const fetchSummaryData = async (type: TrickcalRaidEn | 'latest', category
         console.log(`시즌 데이터를 찾을 수 없습니다.`);
     }
 
-    return response.json();
+    return decodeRaidJson<any>(await response.json());
 };
 
 export const useRaidData =

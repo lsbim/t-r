@@ -1,3 +1,5 @@
+import { normalizeCharName } from './raid-build-utils.js';
+import { readRaidJson, writeCompactRaidJson } from './raid-data-io.js';
 import fs from 'fs/promises'
 import path from 'path'
 import { fileURLToPath } from 'url';
@@ -22,10 +24,7 @@ const RAIDS = [
     { name: 'frontier', dir: path.resolve(__dirname, '../public/data/frontier'), metrics: ['score', 'coin'] },
 ];
 
-// 공명 사도 본체명 통합 (scripts/build-character-info.js의 normalizeCharName과 같은 규칙)
-const RESONANCE_BASE_NAMES = ['우로스', '비비(신성)'];
-const normalizeCharName = name =>
-    RESONANCE_BASE_NAMES.find(base => name !== base && name.startsWith(base)) ?? name;
+
 
 const isBeta = seasonNumber => seasonNumber > 10000;
 
@@ -157,12 +156,12 @@ function buildSeasonStats(season, raw, summary, raid, eldainNames) {
 
 // 콘텐츠 하나 처리
 async function buildRaidStats(raid, eldainNames) {
-    const summaries = JSON.parse(await fs.readFile(path.join(raid.dir, 'summaries.json'), 'utf-8'));
+    const summaries = readRaidJson(path.join(raid.dir, 'summaries.json'));
     const seasonNumbers = (await listSeasonNumbers(raid.dir)).slice(-(SEASON_WINDOW + 1));
 
     const seasons = [];
     for (const season of seasonNumbers) {
-        const raw = JSON.parse(await fs.readFile(path.join(raid.dir, `${season}.json`), 'utf-8'));
+        const raw = readRaidJson(path.join(raid.dir, `${season}.json`));
 
         if (raw.type !== 'season') {
             throw new Error(`${raid.name} ${season}.json: type이 'season'이 아닙니다 (type: ${raw.type})`);
@@ -176,10 +175,9 @@ async function buildRaidStats(raid, eldainNames) {
         seasons.push(buildSeasonStats(season, raw, summary, raid, eldainNames));
     }
 
-    const jsonText = JSON.stringify({ seasons });
-    await fs.writeFile(path.join(raid.dir, 'stats.json'), jsonText, 'utf-8');
+    const bytes = writeCompactRaidJson(path.join(raid.dir, 'stats.json'), { seasons });
 
-    const sizeKb = (Buffer.byteLength(jsonText) / 1024).toFixed(1);
+    const sizeKb = (bytes / 1024).toFixed(1);
     console.log(`✔️  ${raid.name}/stats.json (${seasons.length} seasons, ${sizeKb}KB)`);
 }
 

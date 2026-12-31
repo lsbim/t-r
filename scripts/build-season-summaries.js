@@ -1,3 +1,4 @@
+import { readRaidJson, writeCompactRaidJson } from './raid-data-io.js';
 // scripts/build-character-summaries.js
 import fs from 'fs/promises'
 import path from 'path'
@@ -47,7 +48,7 @@ async function buildSummaries() {
             const seasonName = path.basename(filePath, '.json') // ex: '1', '2', '10'
             if (['summary', 'summaries', 'non_data', 'latest', 'stats'].includes(seasonName)) continue;
 
-            const raw = JSON.parse(await fs.readFile(filePath, 'utf-8'));
+            const raw = readRaidJson(filePath);
             const records = raw.data // FrontierSeasonData.data 배열
             const seasonType = raw.type;
 
@@ -136,11 +137,7 @@ async function buildSummaries() {
             // const jsonText = JSON.stringify(output, null, 2);
 
             const targetPath = path.join(outDir, 'summaries.json');
-            await fs.writeFile(
-                targetPath,
-                jsonText,
-                'utf-8'
-            );
+            writeCompactRaidJson(targetPath, JSON.parse(jsonText));
             console.log(`✔️  ${raid}/summaries.json (${sortedSeasons.length} seasons)`);
         })
     );
