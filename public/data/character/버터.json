@@ -194,6 +194,24 @@
     ],
     "frontier": [
       {
+        "seasonNumber": 23,
+        "name": "R41-리뉴아",
+        "personality": null,
+        "startDate": "2026-12-24",
+        "endDate": "2026-12-31",
+        "pickCount": 1,
+        "pickRate": 0.3,
+        "overallRank": 13,
+        "lineRanks": [
+          {
+            "line": "후열",
+            "rank": 6,
+            "count": 1
+          }
+        ],
+        "totalEntries": 300
+      },
+      {
         "seasonNumber": 22,
         "name": "죽음",
         "personality": null,
@@ -346,24 +364,6 @@
         "pickCount": 1,
         "pickRate": 0.3,
         "overallRank": 20,
-        "lineRanks": [
-          {
-            "line": "후열",
-            "rank": 8,
-            "count": 1
-          }
-        ],
-        "totalEntries": 300
-      },
-      {
-        "seasonNumber": 13,
-        "name": "크레용사용",
-        "personality": null,
-        "startDate": "2025-10-30",
-        "endDate": "2025-11-06",
-        "pickCount": 1,
-        "pickRate": 0.3,
-        "overallRank": 19,
         "lineRanks": [
           {
             "line": "후열",
@@ -558,9 +558,9 @@
     },
     {
       "cosName": "세이프티 가드",
-      "cosUsedCount": 5,
+      "cosUsedCount": 4,
       "charTotalCount": 30,
-      "rate": 16.7,
+      "rate": 13.3,
       "lvl": "normal",
       "launchDate": "2024-06-06"
     },

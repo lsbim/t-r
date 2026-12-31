@@ -249,6 +249,24 @@
     ],
     "frontier": [
       {
+        "seasonNumber": 23,
+        "name": "R41-리뉴아",
+        "personality": null,
+        "startDate": "2026-12-24",
+        "endDate": "2026-12-31",
+        "pickCount": 92,
+        "pickRate": 30.7,
+        "overallRank": 10,
+        "lineRanks": [
+          {
+            "line": "중열",
+            "rank": 4,
+            "count": 92
+          }
+        ],
+        "totalEntries": 300
+      },
+      {
         "seasonNumber": 22,
         "name": "죽음",
         "personality": null,
@@ -392,18 +410,6 @@
         "personality": null,
         "startDate": "2025-12-11",
         "endDate": "2025-12-18",
-        "pickCount": 0,
-        "pickRate": 0,
-        "overallRank": null,
-        "lineRanks": [],
-        "totalEntries": 0
-      },
-      {
-        "seasonNumber": 13,
-        "name": "크레용사용",
-        "personality": null,
-        "startDate": "2025-10-30",
-        "endDate": "2025-11-06",
         "pickCount": 0,
         "pickRate": 0,
         "overallRank": null,
@@ -613,17 +619,17 @@
   "recentSkins": [
     {
       "cosName": "마법의 달빛",
-      "cosUsedCount": 410,
-      "charTotalCount": 909,
-      "rate": 45.1,
+      "cosUsedCount": 392,
+      "charTotalCount": 863,
+      "rate": 45.4,
       "lvl": "pretty",
       "launchDate": "2026-01-01"
     },
     {
       "cosName": "밤바다 선원",
-      "cosUsedCount": 144,
-      "charTotalCount": 909,
-      "rate": 15.8,
+      "cosUsedCount": 131,
+      "charTotalCount": 863,
+      "rate": 15.2,
       "lvl": "normal",
       "launchDate": "2026-01-01"
     }

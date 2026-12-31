@@ -194,6 +194,24 @@
     ],
     "frontier": [
       {
+        "seasonNumber": 23,
+        "name": "R41-리뉴아",
+        "personality": null,
+        "startDate": "2026-12-24",
+        "endDate": "2026-12-31",
+        "pickCount": 1,
+        "pickRate": 0.3,
+        "overallRank": 13,
+        "lineRanks": [
+          {
+            "line": "전열",
+            "rank": 4,
+            "count": 1
+          }
+        ],
+        "totalEntries": 300
+      },
+      {
         "seasonNumber": 22,
         "name": "죽음",
         "personality": null,
@@ -339,24 +357,6 @@
             "line": "전열",
             "rank": 3,
             "count": 287
-          }
-        ],
-        "totalEntries": 300
-      },
-      {
-        "seasonNumber": 13,
-        "name": "크레용사용",
-        "personality": null,
-        "startDate": "2025-10-30",
-        "endDate": "2025-11-06",
-        "pickCount": 275,
-        "pickRate": 91.7,
-        "overallRank": 9,
-        "lineRanks": [
-          {
-            "line": "전열",
-            "rank": 3,
-            "count": 275
           }
         ],
         "totalEntries": 300
@@ -571,17 +571,17 @@
   "recentSkins": [
     {
       "cosName": "미식주의자 선봉 장교",
-      "cosUsedCount": 194,
+      "cosUsedCount": 195,
       "charTotalCount": 599,
-      "rate": 32.4,
+      "rate": 32.6,
       "lvl": "pretty",
       "launchDate": "2026-12-10"
     },
     {
       "cosName": "기내식 준비 완료",
-      "cosUsedCount": 174,
+      "cosUsedCount": 173,
       "charTotalCount": 599,
-      "rate": 29,
+      "rate": 28.9,
       "lvl": "normal",
       "launchDate": "2026-04-30"
     },

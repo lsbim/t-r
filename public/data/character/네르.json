@@ -194,6 +194,18 @@
     ],
     "frontier": [
       {
+        "seasonNumber": 23,
+        "name": "R41-리뉴아",
+        "personality": null,
+        "startDate": "2026-12-24",
+        "endDate": "2026-12-31",
+        "pickCount": 0,
+        "pickRate": 0,
+        "overallRank": null,
+        "lineRanks": [],
+        "totalEntries": 0
+      },
+      {
         "seasonNumber": 22,
         "name": "죽음",
         "personality": null,
@@ -342,24 +354,6 @@
         "overallRank": null,
         "lineRanks": [],
         "totalEntries": 0
-      },
-      {
-        "seasonNumber": 13,
-        "name": "크레용사용",
-        "personality": null,
-        "startDate": "2025-10-30",
-        "endDate": "2025-11-06",
-        "pickCount": 2,
-        "pickRate": 0.7,
-        "overallRank": 16,
-        "lineRanks": [
-          {
-            "line": "전열",
-            "rank": 5,
-            "count": 2
-          }
-        ],
-        "totalEntries": 300
       }
     ],
     "clashV2": [
@@ -560,25 +554,25 @@
   "recentSkins": [
     {
       "cosName": "교단의 성찬 파티",
-      "cosUsedCount": 193,
-      "charTotalCount": 399,
-      "rate": 48.4,
+      "cosUsedCount": 182,
+      "charTotalCount": 374,
+      "rate": 48.7,
       "lvl": "normal",
       "launchDate": "2026-01-08"
     },
     {
       "cosName": "한 때 한가닥",
-      "cosUsedCount": 86,
-      "charTotalCount": 399,
-      "rate": 21.6,
+      "cosUsedCount": 76,
+      "charTotalCount": 374,
+      "rate": 20.3,
       "lvl": "normal",
       "launchDate": "2024-06-06"
     },
     {
       "cosName": "개인 교습 나들이",
-      "cosUsedCount": 80,
-      "charTotalCount": 399,
-      "rate": 20.1,
+      "cosUsedCount": 76,
+      "charTotalCount": 374,
+      "rate": 20.3,
       "lvl": "normal",
       "launchDate": "2024-09-05"
     }

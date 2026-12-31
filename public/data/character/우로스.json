@@ -139,6 +139,17 @@
     ],
     "frontier": [
       {
+        "seasonNumber": 23,
+        "name": "R41-리뉴아",
+        "personality": null,
+        "startDate": "2026-12-24",
+        "endDate": "2026-12-31",
+        "pickCount": 300,
+        "pickRate": 100,
+        "isOverall": false,
+        "line": "후열"
+      },
+      {
         "seasonNumber": 22,
         "name": "죽음",
         "personality": null,
@@ -594,6 +605,24 @@
     ],
     "frontier": [
       {
+        "seasonNumber": 23,
+        "name": "R41-리뉴아",
+        "personality": null,
+        "startDate": "2026-12-24",
+        "endDate": "2026-12-31",
+        "pickCount": 300,
+        "pickRate": 100,
+        "overallRank": 1,
+        "lineRanks": [
+          {
+            "line": "후열",
+            "rank": 1,
+            "count": 300
+          }
+        ],
+        "totalEntries": 300
+      },
+      {
         "seasonNumber": 22,
         "name": "죽음",
         "personality": null,
@@ -751,24 +780,6 @@
             "line": "후열",
             "rank": 1,
             "count": 300
-          }
-        ],
-        "totalEntries": 300
-      },
-      {
-        "seasonNumber": 13,
-        "name": "크레용사용",
-        "personality": null,
-        "startDate": "2025-10-30",
-        "endDate": "2025-11-06",
-        "pickCount": 299,
-        "pickRate": 99.7,
-        "overallRank": 3,
-        "lineRanks": [
-          {
-            "line": "후열",
-            "rank": 1,
-            "count": 299
           }
         ],
         "totalEntries": 300
@@ -1033,33 +1044,33 @@
   "recentSkins": [
     {
       "cosName": "폭풍 속 검은 날개",
-      "cosUsedCount": 1520,
+      "cosUsedCount": 1430,
       "charTotalCount": 4405,
-      "rate": 34.5,
+      "rate": 32.5,
       "lvl": "pretty",
       "launchDate": "2025-09-25"
     },
     {
       "cosName": "선도부장 선배님",
-      "cosUsedCount": 1241,
+      "cosUsedCount": 1194,
       "charTotalCount": 4405,
-      "rate": 28.2,
+      "rate": 27.1,
       "lvl": "normal",
       "launchDate": "2025-09-25"
     },
     {
       "cosName": "암야마존 우롱수",
-      "cosUsedCount": 463,
+      "cosUsedCount": 629,
       "charTotalCount": 4405,
-      "rate": 10.5,
+      "rate": 14.3,
       "lvl": "normal",
       "launchDate": "2026-11-12"
     },
     {
       "cosName": "호숫가 피싱 마스터",
-      "cosUsedCount": 380,
+      "cosUsedCount": 384,
       "charTotalCount": 4405,
-      "rate": 8.6,
+      "rate": 8.7,
       "lvl": "normal",
       "launchDate": "2025-09-25"
     }

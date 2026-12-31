@@ -27,9 +27,7 @@ const HomeRaidCard = ({ data, raidType }: {
         : '#29356b';
     const backgroundImage = data.personality
         ? `/images/boss/${data.name}(${data.personality}).webp`
-        : data.name === '죽음' || data.name === '오리카'
-            ? `/images/boss/${data.name}.webp`
-            : `/images/boss/bg_${data.name}.webp`;
+        : `/images/boss/${data.name}.webp`;
 
     const typeLink =
         raidType === 'deepClash'

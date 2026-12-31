@@ -283,6 +283,18 @@
     ],
     "frontier": [
       {
+        "seasonNumber": 23,
+        "name": "R41-리뉴아",
+        "personality": null,
+        "startDate": "2026-12-24",
+        "endDate": "2026-12-31",
+        "pickCount": 0,
+        "pickRate": 0,
+        "overallRank": null,
+        "lineRanks": [],
+        "totalEntries": 0
+      },
+      {
         "seasonNumber": 22,
         "name": "죽음",
         "personality": null,
@@ -398,24 +410,6 @@
             "line": "중열",
             "rank": 7,
             "count": 6
-          }
-        ],
-        "totalEntries": 300
-      },
-      {
-        "seasonNumber": 13,
-        "name": "크레용사용",
-        "personality": null,
-        "startDate": "2025-10-30",
-        "endDate": "2025-11-06",
-        "pickCount": 2,
-        "pickRate": 0.7,
-        "overallRank": 16,
-        "lineRanks": [
-          {
-            "line": "중열",
-            "rank": 6,
-            "count": 2
           }
         ],
         "totalEntries": 300

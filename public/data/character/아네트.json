@@ -188,6 +188,18 @@
     ],
     "frontier": [
       {
+        "seasonNumber": 23,
+        "name": "R41-리뉴아",
+        "personality": null,
+        "startDate": "2026-12-24",
+        "endDate": "2026-12-31",
+        "pickCount": 0,
+        "pickRate": 0,
+        "overallRank": null,
+        "lineRanks": [],
+        "totalEntries": 0
+      },
+      {
         "seasonNumber": 22,
         "name": "죽음",
         "personality": null,
@@ -333,24 +345,6 @@
             "line": "중열",
             "rank": 2,
             "count": 295
-          }
-        ],
-        "totalEntries": 300
-      },
-      {
-        "seasonNumber": 13,
-        "name": "크레용사용",
-        "personality": null,
-        "startDate": "2025-10-30",
-        "endDate": "2025-11-06",
-        "pickCount": 297,
-        "pickRate": 99,
-        "overallRank": 4,
-        "lineRanks": [
-          {
-            "line": "중열",
-            "rank": 2,
-            "count": 297
           }
         ],
         "totalEntries": 300
@@ -555,16 +549,16 @@
     {
       "cosName": "화끈한 바니의 매직",
       "cosUsedCount": 275,
-      "charTotalCount": 529,
-      "rate": 52,
+      "charTotalCount": 508,
+      "rate": 54.1,
       "lvl": "normal",
       "launchDate": "2026-09-17"
     },
     {
       "cosName": "하루의 마무리",
-      "cosUsedCount": 66,
-      "charTotalCount": 529,
-      "rate": 12.5,
+      "cosUsedCount": 52,
+      "charTotalCount": 508,
+      "rate": 10.2,
       "lvl": "normal",
       "launchDate": "2025-07-17"
     }

@@ -188,6 +188,18 @@
     ],
     "frontier": [
       {
+        "seasonNumber": 23,
+        "name": "R41-리뉴아",
+        "personality": null,
+        "startDate": "2026-12-24",
+        "endDate": "2026-12-31",
+        "pickCount": 0,
+        "pickRate": 0,
+        "overallRank": null,
+        "lineRanks": [],
+        "totalEntries": 0
+      },
+      {
         "seasonNumber": 22,
         "name": "죽음",
         "personality": null,
@@ -301,18 +313,6 @@
         "personality": null,
         "startDate": "2025-12-11",
         "endDate": "2025-12-18",
-        "pickCount": 0,
-        "pickRate": 0,
-        "overallRank": null,
-        "lineRanks": [],
-        "totalEntries": 0
-      },
-      {
-        "seasonNumber": 13,
-        "name": "크레용사용",
-        "personality": null,
-        "startDate": "2025-10-30",
-        "endDate": "2025-11-06",
         "pickCount": 0,
         "pickRate": 0,
         "overallRank": null,
@@ -514,16 +514,16 @@
   "recentSkins": [
     {
       "cosName": "왕관의 수여자",
-      "cosUsedCount": 421,
-      "charTotalCount": 928,
+      "cosUsedCount": 419,
+      "charTotalCount": 923,
       "rate": 45.4,
       "lvl": "pretty",
       "launchDate": "2026-03-26"
     },
     {
       "cosName": "일일 요정 여왕",
-      "cosUsedCount": 309,
-      "charTotalCount": 928,
+      "cosUsedCount": 307,
+      "charTotalCount": 923,
       "rate": 33.3,
       "lvl": "normal",
       "launchDate": "2026-03-26"
@@ -531,7 +531,7 @@
     {
       "cosName": "일도즉빡 네빡쳐",
       "cosUsedCount": 28,
-      "charTotalCount": 928,
+      "charTotalCount": 923,
       "rate": 3,
       "lvl": "normal",
       "launchDate": "2026-11-12"

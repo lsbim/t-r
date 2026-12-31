@@ -206,6 +206,24 @@
     ],
     "frontier": [
       {
+        "seasonNumber": 23,
+        "name": "R41-리뉴아",
+        "personality": null,
+        "startDate": "2026-12-24",
+        "endDate": "2026-12-31",
+        "pickCount": 257,
+        "pickRate": 85.7,
+        "overallRank": 8,
+        "lineRanks": [
+          {
+            "line": "후열",
+            "rank": 3,
+            "count": 257
+          }
+        ],
+        "totalEntries": 300
+      },
+      {
         "seasonNumber": 22,
         "name": "죽음",
         "personality": null,
@@ -363,24 +381,6 @@
             "line": "후열",
             "rank": 2,
             "count": 295
-          }
-        ],
-        "totalEntries": 300
-      },
-      {
-        "seasonNumber": 13,
-        "name": "크레용사용",
-        "personality": null,
-        "startDate": "2025-10-30",
-        "endDate": "2025-11-06",
-        "pickCount": 278,
-        "pickRate": 92.7,
-        "overallRank": 8,
-        "lineRanks": [
-          {
-            "line": "후열",
-            "rank": 3,
-            "count": 278
           }
         ],
         "totalEntries": 300
@@ -611,26 +611,26 @@
   ],
   "recentSkins": [
     {
-      "cosName": "수온 측정의 여운",
-      "cosUsedCount": 614,
-      "charTotalCount": 1557,
-      "rate": 39.4,
-      "lvl": "normal",
-      "launchDate": "2025-10-16"
-    },
-    {
       "cosName": "가장 은밀한 고양이",
-      "cosUsedCount": 410,
-      "charTotalCount": 1557,
-      "rate": 26.3,
+      "cosUsedCount": 530,
+      "charTotalCount": 1515,
+      "rate": 35,
       "lvl": "normal",
       "launchDate": "2026-10-15"
     },
     {
+      "cosName": "수온 측정의 여운",
+      "cosUsedCount": 502,
+      "charTotalCount": 1515,
+      "rate": 33.1,
+      "lvl": "normal",
+      "launchDate": "2025-10-16"
+    },
+    {
       "cosName": "위험한 옆집 스파이",
-      "cosUsedCount": 93,
-      "charTotalCount": 1557,
-      "rate": 6,
+      "cosUsedCount": 82,
+      "charTotalCount": 1515,
+      "rate": 5.4,
       "lvl": "normal",
       "launchDate": "2025-09-11"
     }

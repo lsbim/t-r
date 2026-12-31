@@ -152,6 +152,18 @@
     ],
     "frontier": [
       {
+        "seasonNumber": 23,
+        "name": "R41-리뉴아",
+        "personality": null,
+        "startDate": "2026-12-24",
+        "endDate": "2026-12-31",
+        "pickCount": 0,
+        "pickRate": 0,
+        "overallRank": null,
+        "lineRanks": [],
+        "totalEntries": 0
+      },
+      {
         "seasonNumber": 22,
         "name": "죽음",
         "personality": null,
@@ -265,18 +277,6 @@
         "personality": null,
         "startDate": "2025-12-11",
         "endDate": "2025-12-18",
-        "pickCount": 0,
-        "pickRate": 0,
-        "overallRank": null,
-        "lineRanks": [],
-        "totalEntries": 0
-      },
-      {
-        "seasonNumber": 13,
-        "name": "크레용사용",
-        "personality": null,
-        "startDate": "2025-10-30",
-        "endDate": "2025-11-06",
         "pickCount": 0,
         "pickRate": 0,
         "overallRank": null,
@@ -464,25 +464,25 @@
   "recentSkins": [
     {
       "cosName": "지니어스 라이트닝",
-      "cosUsedCount": 32,
-      "charTotalCount": 59,
-      "rate": 54.2,
+      "cosUsedCount": 17,
+      "charTotalCount": 35,
+      "rate": 48.6,
       "lvl": "normal",
       "launchDate": "2026-08-20"
     },
     {
       "cosName": "코스탈 라이트닝",
-      "cosUsedCount": 11,
-      "charTotalCount": 59,
-      "rate": 18.6,
+      "cosUsedCount": 7,
+      "charTotalCount": 35,
+      "rate": 20,
       "lvl": "normal",
       "launchDate": "2025-08-21"
     },
     {
       "cosName": "라이트닝 강속구",
       "cosUsedCount": 5,
-      "charTotalCount": 59,
-      "rate": 8.5,
+      "charTotalCount": 35,
+      "rate": 14.3,
       "lvl": "normal",
       "launchDate": "2025-03-13"
     }

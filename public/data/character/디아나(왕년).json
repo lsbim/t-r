@@ -359,6 +359,24 @@
     ],
     "frontier": [
       {
+        "seasonNumber": 23,
+        "name": "R41-리뉴아",
+        "personality": null,
+        "startDate": "2026-12-24",
+        "endDate": "2026-12-31",
+        "pickCount": 1,
+        "pickRate": 0.3,
+        "overallRank": 13,
+        "lineRanks": [
+          {
+            "line": "전열",
+            "rank": 4,
+            "count": 1
+          }
+        ],
+        "totalEntries": 300
+      },
+      {
         "seasonNumber": 22,
         "name": "죽음",
         "personality": null,
@@ -496,24 +514,6 @@
         "personality": null,
         "startDate": "2025-12-11",
         "endDate": "2025-12-18",
-        "pickCount": 300,
-        "pickRate": 100,
-        "overallRank": 1,
-        "lineRanks": [
-          {
-            "line": "전열",
-            "rank": 1,
-            "count": 300
-          }
-        ],
-        "totalEntries": 300
-      },
-      {
-        "seasonNumber": 13,
-        "name": "크레용사용",
-        "personality": null,
-        "startDate": "2025-10-30",
-        "endDate": "2025-11-06",
         "pickCount": 300,
         "pickRate": 100,
         "overallRank": 1,
@@ -753,33 +753,33 @@
   "recentSkins": [
     {
       "cosName": "하늘을 호령하는 포효",
-      "cosUsedCount": 604,
-      "charTotalCount": 1125,
-      "rate": 53.7,
+      "cosUsedCount": 605,
+      "charTotalCount": 881,
+      "rate": 68.7,
       "lvl": "pretty",
       "launchDate": "2026-09-03"
     },
     {
       "cosName": "교단 군기반장",
-      "cosUsedCount": 320,
-      "charTotalCount": 1125,
-      "rate": 28.4,
+      "cosUsedCount": 150,
+      "charTotalCount": 881,
+      "rate": 17,
       "lvl": "pretty",
       "launchDate": "2025-06-05"
     },
     {
       "cosName": "거친 해변의 서퍼",
-      "cosUsedCount": 40,
-      "charTotalCount": 1125,
-      "rate": 3.6,
+      "cosUsedCount": 19,
+      "charTotalCount": 881,
+      "rate": 2.2,
       "lvl": "normal",
       "launchDate": "2025-06-05"
     },
     {
       "cosName": "질풍망아 디왕란",
       "cosUsedCount": 7,
-      "charTotalCount": 1125,
-      "rate": 0.6,
+      "charTotalCount": 881,
+      "rate": 0.8,
       "lvl": "normal",
       "launchDate": "2026-11-12"
     }

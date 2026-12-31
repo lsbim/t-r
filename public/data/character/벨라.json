@@ -95,6 +95,17 @@
     ],
     "frontier": [
       {
+        "seasonNumber": 23,
+        "name": "R41-리뉴아",
+        "personality": null,
+        "startDate": "2026-12-24",
+        "endDate": "2026-12-31",
+        "pickCount": 300,
+        "pickRate": 100,
+        "isOverall": false,
+        "line": "전열"
+      },
+      {
         "seasonNumber": 22,
         "name": "죽음",
         "personality": null,
@@ -421,6 +432,24 @@
     ],
     "frontier": [
       {
+        "seasonNumber": 23,
+        "name": "R41-리뉴아",
+        "personality": null,
+        "startDate": "2026-12-24",
+        "endDate": "2026-12-31",
+        "pickCount": 300,
+        "pickRate": 100,
+        "overallRank": 1,
+        "lineRanks": [
+          {
+            "line": "전열",
+            "rank": 1,
+            "count": 300
+          }
+        ],
+        "totalEntries": 300
+      },
+      {
         "seasonNumber": 22,
         "name": "죽음",
         "personality": null,
@@ -578,24 +607,6 @@
             "line": "전열",
             "rank": 2,
             "count": 294
-          }
-        ],
-        "totalEntries": 300
-      },
-      {
-        "seasonNumber": 13,
-        "name": "크레용사용",
-        "personality": null,
-        "startDate": "2025-10-30",
-        "endDate": "2025-11-06",
-        "pickCount": 293,
-        "pickRate": 97.7,
-        "overallRank": 6,
-        "lineRanks": [
-          {
-            "line": "전열",
-            "rank": 2,
-            "count": 293
           }
         ],
         "totalEntries": 300
@@ -826,31 +837,31 @@
   "recentSkins": [
     {
       "cosName": "존재감 넘치는 구미호",
-      "cosUsedCount": 2230,
+      "cosUsedCount": 2089,
       "charTotalCount": 3101,
-      "rate": 71.9,
+      "rate": 67.4,
       "lvl": "pretty",
       "launchDate": "2026-08-06"
     },
     {
       "cosName": "겁령독희 벨소화",
-      "cosUsedCount": 334,
+      "cosUsedCount": 470,
       "charTotalCount": 3101,
-      "rate": 10.8,
+      "rate": 15.2,
       "lvl": "normal",
       "launchDate": "2026-11-12"
     },
     {
       "cosName": "존재감 넘치는 바니",
-      "cosUsedCount": 163,
+      "cosUsedCount": 171,
       "charTotalCount": 3101,
-      "rate": 5.3,
+      "rate": 5.5,
       "lvl": "normal",
       "launchDate": "2025-03-27"
     },
     {
       "cosName": "존재감 넘치는 인어",
-      "cosUsedCount": 71,
+      "cosUsedCount": 72,
       "charTotalCount": 3101,
       "rate": 2.3,
       "lvl": "pretty",

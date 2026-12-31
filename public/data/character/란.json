@@ -262,6 +262,24 @@
     ],
     "frontier": [
       {
+        "seasonNumber": 23,
+        "name": "R41-리뉴아",
+        "personality": null,
+        "startDate": "2026-12-24",
+        "endDate": "2026-12-31",
+        "pickCount": 1,
+        "pickRate": 0.3,
+        "overallRank": 13,
+        "lineRanks": [
+          {
+            "line": "후열",
+            "rank": 6,
+            "count": 1
+          }
+        ],
+        "totalEntries": 300
+      },
+      {
         "seasonNumber": 22,
         "name": "죽음",
         "personality": null,
@@ -363,18 +381,6 @@
         "personality": null,
         "startDate": "2025-12-11",
         "endDate": "2025-12-18",
-        "pickCount": 0,
-        "pickRate": 0,
-        "overallRank": null,
-        "lineRanks": [],
-        "totalEntries": 0
-      },
-      {
-        "seasonNumber": 13,
-        "name": "크레용사용",
-        "personality": null,
-        "startDate": "2025-10-30",
-        "endDate": "2025-11-06",
         "pickCount": 0,
         "pickRate": 0,
         "overallRank": null,
@@ -599,32 +605,32 @@
     {
       "cosName": "백사당의 무녀",
       "cosUsedCount": 214,
-      "charTotalCount": 313,
-      "rate": 68.4,
+      "charTotalCount": 314,
+      "rate": 68.2,
       "lvl": "pretty",
       "launchDate": "2026-05-14"
     },
     {
       "cosName": "수사소랑 란묵",
-      "cosUsedCount": 54,
-      "charTotalCount": 313,
-      "rate": 17.3,
+      "cosUsedCount": 55,
+      "charTotalCount": 314,
+      "rate": 17.5,
       "lvl": "normal",
       "launchDate": "2026-11-12"
     },
     {
       "cosName": "교단 행동대장",
       "cosUsedCount": 29,
-      "charTotalCount": 313,
-      "rate": 9.3,
+      "charTotalCount": 314,
+      "rate": 9.2,
       "lvl": "pretty",
       "launchDate": "2025-01-02"
     },
     {
       "cosName": "메이드 바이 메이드",
       "cosUsedCount": 8,
-      "charTotalCount": 313,
-      "rate": 2.6,
+      "charTotalCount": 314,
+      "rate": 2.5,
       "lvl": "normal",
       "launchDate": "2025-01-02"
     }

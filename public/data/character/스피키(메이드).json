@@ -152,6 +152,18 @@
     ],
     "frontier": [
       {
+        "seasonNumber": 23,
+        "name": "R41-리뉴아",
+        "personality": null,
+        "startDate": "2026-12-24",
+        "endDate": "2026-12-31",
+        "pickCount": 0,
+        "pickRate": 0,
+        "overallRank": null,
+        "lineRanks": [],
+        "totalEntries": 0
+      },
+      {
         "seasonNumber": 22,
         "name": "죽음",
         "personality": null,
@@ -265,18 +277,6 @@
         "personality": null,
         "startDate": "2025-12-11",
         "endDate": "2025-12-18",
-        "pickCount": 0,
-        "pickRate": 0,
-        "overallRank": null,
-        "lineRanks": [],
-        "totalEntries": 0
-      },
-      {
-        "seasonNumber": 13,
-        "name": "크레용사용",
-        "personality": null,
-        "startDate": "2025-10-30",
-        "endDate": "2025-11-06",
         "pickCount": 0,
         "pickRate": 0,
         "overallRank": null,
@@ -459,24 +459,24 @@
     {
       "cosName": "꼬끼옷 메이드",
       "cosUsedCount": 13,
-      "charTotalCount": 33,
-      "rate": 39.4,
+      "charTotalCount": 32,
+      "rate": 40.6,
       "lvl": "normal",
       "launchDate": "2025-09-18"
     },
     {
       "cosName": "캐럿 청소 바니",
       "cosUsedCount": 10,
-      "charTotalCount": 33,
-      "rate": 30.3,
+      "charTotalCount": 32,
+      "rate": 31.3,
       "lvl": "normal",
       "launchDate": "2026-09-17"
     },
     {
       "cosName": "부스스한 아침",
-      "cosUsedCount": 3,
-      "charTotalCount": 33,
-      "rate": 9.1,
+      "cosUsedCount": 2,
+      "charTotalCount": 32,
+      "rate": 6.3,
       "lvl": "normal",
       "launchDate": "2025-03-06"
     }
