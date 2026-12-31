@@ -1,3 +1,5 @@
+import { normalizeCharName, isResonanceVariant } from './raid-build-utils.js';
+import { readRaidJson } from './raid-data-io.js';
 import fs from 'fs/promises';
 import path from 'path';
 import { fileURLToPath } from 'url';
@@ -24,7 +26,7 @@ const DEEP_CLASH_PERSONALITY_KEY = {
 const CHAR_INFO_PATH = path.resolve(__dirname, '../src/data/trickcalChar.ts');
 const COSTUME_DATA_PATH = path.resolve(__dirname, '../src/data/costumes.ts');
 
-const SKIP_NAMES = new Set(['summary', 'summaries', 'non_data', 'latest']);
+const SKIP_NAMES = new Set(['summary', 'summaries', 'non_data', 'latest', 'stats']);
 
 // 유틸
 const calcRate = (count, total) =>
@@ -44,16 +46,7 @@ function sortSeasonDesc(a, b) {
     return b - a;
 }
 
-// 공명 사도 목록
-const RESONANCE_BASE_NAMES = ['우로스', '비비(신성)'];
 
-// 우로스 -> false, 우로스(순수) -> true
-const isResonanceVariant = name =>
-    RESONANCE_BASE_NAMES.some(base => name !== base && name.startsWith(base));
-
-// 우로스(냉정) -> 우로스, 비비(신성)(냉정) -> 비비(신성)
-const normalizeCharName = name =>
-    RESONANCE_BASE_NAMES.find(base => name !== base && name.startsWith(base)) ?? name;
 
 
 // 동점 처리 예) [100, 100, 80] -> 1, 1, 2위(공동 1위 처리)
@@ -132,9 +125,7 @@ async function loadSeasons(dirPath) {
 
     const seasons = await Promise.all(
         validBases.map(async base => {
-            const raw = JSON.parse(
-                await fs.readFile(path.join(dirPath, `${base}.json`), 'utf-8')
-            );
+            const raw = readRaidJson(path.join(dirPath, `${base}.json`));
             return { seasonNumber: Number(base), raw };
         })
     );

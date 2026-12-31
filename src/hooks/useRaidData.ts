@@ -4,7 +4,9 @@ import { ClashV2SeasonData, ClashV2Summary } from "../types/clashV2Types";
 import { FrontierExternalData, FrontierPlayerData, FrontierSeasonData, FrontierSummary } from "../types/frontierTypes";
 import { LatestData } from "../types/latestTypes";
 import { TrickcalRaidEn } from "../types/trickcalTypes";
+import { RaidStatsFile } from "@/features/raid/shared/types/statTypes";
 import { DeepClashSeasonData, DeepClashSummary } from "@/types/deepClashTypes";
+import { decodeRaidJson } from "@/utils/loadRaidJson";
 
 
 const fetchSeasonData = async (season: string, type: TrickcalRaidEn) => {
@@ -20,7 +22,7 @@ const fetchSeasonData = async (season: string, type: TrickcalRaidEn) => {
         throw new Error(`시즌 ${numSeason} 데이터를 찾을 수 없습니다.`);
     }
 
-    return response.json();
+    return decodeRaidJson<any>(await response.json());
 };
 
 export const fetchSummaryData = async (type: TrickcalRaidEn | 'latest', category: 'summary' | 'stats') => {
@@ -28,7 +30,7 @@ export const fetchSummaryData = async (type: TrickcalRaidEn | 'latest', category
     const typeDir = type === 'clashV2' ? 'clash_v2' : type
 
     let response = category === 'summary' ? await fetch(`/data/${typeDir}/summaries.json`)
-        : category === 'stats' ? await fetch(`/data/${typeDir}/personality.json`)
+        : category === 'stats' ? await fetch(`/data/${typeDir}/stats.json`)
             : undefined;
 
     if (!response) return null;
@@ -42,7 +44,7 @@ export const fetchSummaryData = async (type: TrickcalRaidEn | 'latest', category
         console.log(`시즌 데이터를 찾을 수 없습니다.`);
     }
 
-    return response.json();
+    return decodeRaidJson<any>(await response.json());
 };
 
 export const useRaidData =
@@ -56,7 +58,8 @@ export const useRaidData =
         | ClashSummary
         | FrontierSummary
         | ClashV2Summary
-        | LatestData>
+        | LatestData
+        | RaidStatsFile>
         (
             type: TrickcalRaidEn | 'latest',
             category: 'season' | 'summary' | 'stats',

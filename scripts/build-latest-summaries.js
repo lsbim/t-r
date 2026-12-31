@@ -1,3 +1,4 @@
+import { readRaidJson, writeCompactRaidJson } from './raid-data-io.js';
 import fs from 'fs/promises';
 import path from 'path';
 import { fileURLToPath } from 'url';
@@ -33,7 +34,7 @@ async function getLatestSeasonInfo(dirPath) {
             const fileName = path.basename(file, '.json');
 
             // 요약 파일 제외
-            if (['summary', 'summaries', 'non_data', 'latest'].includes(fileName)) continue;
+            if (['summary', 'summaries', 'non_data', 'latest', 'stats'].includes(fileName)) continue;
 
             const seasonNum = Number(fileName);
 
@@ -51,7 +52,7 @@ async function getLatestSeasonInfo(dirPath) {
 
         // 최신 파일 읽어서 필요한 정보만 추출
         const filePath = path.join(dirPath, latestFile);
-        const rawData = JSON.parse(await fs.readFile(filePath, 'utf-8'));
+        const rawData = readRaidJson(filePath);
         const seasonData = processSummary(rawData.data, rawData.type);
 
         return {
@@ -85,7 +86,7 @@ async function buildLatestSummary() {
         deepClash,
     };
 
-    await fs.writeFile(OUTPUT_FILE, JSON.stringify(result, null, 2), 'utf-8');
+    writeCompactRaidJson(OUTPUT_FILE, result);
 
     console.log('✔️ public/data/latest.json');
 }
