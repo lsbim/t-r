@@ -36,5 +36,11 @@ export const bosses: Bosses = {
             hp: 223762093242,
             lastBarHp: 44877976332
         }
+    },
+    'R41-리뉴아': {
+        '마그맛2': {
+            hp: 99447779898,
+            lastBarHp: 19945358233
+        }
     }
 }
