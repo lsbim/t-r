@@ -163,6 +163,7 @@ export const charInfo: CharInfoType = {
     "키샤": { grade: 3, personality: "우울", line: "중열", birthdate: "2026-06-04", role: "서포터", attackType: "마법", race: '유령' },
     "오로라": { grade: 3, personality: "우울", line: "전열", birthdate: "2026-08-27", role: "탱커", attackType: "마법", race: '정령' },
     "머피": { grade: 3, personality: "우울", line: "후열", birthdate: "2026-12-03", role: "딜러", attackType: "물리", race: '마녀' },
+    "아르엘": { grade: 3, personality: "우울", line: "전열", birthdate: "2026-12-31", role: "탱커", attackType: "물리", race: '미스틱' },
     "레비": { grade: 2, personality: "우울", line: "중열", birthdate: "2023-09-27", role: "딜러", attackType: "물리", race: '마녀' },
     "실피르": { grade: 2, personality: "우울", line: "중열", birthdate: "2023-11-09", role: "딜러", attackType: "물리", race: '용족' },
     "페스타": { grade: 2, personality: "우울", line: "전열", birthdate: "2023-09-27", role: "서포터", attackType: "물리", race: '엘프' },
