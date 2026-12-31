@@ -325,6 +325,7 @@ export const costumes: Costume[] = [
     { charName: "로네(시장)", cosName: "메리 홀리데이", lvl: "normal", launchDate: "2026-12-24" },
     { charName: "아르엘", cosName: "새침데기 미술부장", lvl: "normal", launchDate: "2026-12-31" },
     { charName: "아르엘", cosName: "소원을 싣는 별빛", lvl: "pretty", launchDate: "2026-12-31" },
+    { charName: "키디언", cosName: "준비 완료! 별빛 탐사대", lvl: "normal", launchDate: "2026-12-31" },
 
     // 공명
     { charName: "우로스", cosName: "호숫가 피싱 마스터", lvl: "normal", launchDate: "2025-09-25" },
