@@ -51,6 +51,27 @@ export const MATERIAL_YIELD_TYPES: MaterialYieldTypesData = {
         4: { min: 12, max: 19 },
         5: { min: 14, max: 22 }
     },
+    8: {
+        1: { min: 3, max: 5 },
+        2: { min: 4, max: 8 },
+        3: { min: 5, max: 9 },
+        4: { min: 7, max: 10 },
+        5: { min: 8, max: 12 }
+    },
+    9: {
+        1: { min: 7, max: 11 },
+        2: { min: 9, max: 15 },
+        3: { min: 11, max: 19 },
+        4: { min: 14, max: 22 },
+        5: { min: 16, max: 26 }
+    },
+    10: {
+        1: { min: 7, max: 9 },
+        2: { min: 9, max: 11 },
+        3: { min: 11, max: 14 },
+        4: { min: 12, max: 16 },
+        5: { min: 14, max: 18 }
+    },
 }
 
 interface YieldMaterial {
@@ -631,5 +652,29 @@ export const adventure: Adventure = {
         ],
         advId: 65,
         frontWidth: 100
-    }
+    },
+    '둥가둥가 시뮬레이션': {
+        mainAdvSkill: '상상력',
+        advLvl: 1,
+        yieldMaterials: [
+            { name: '재활용 플라스틱', yieldType: 8 },
+        ],
+        advId: 66
+    },
+    '은하수 폭포 아래 정신 수련': {
+        mainAdvSkill: '멘탈',
+        advLvl: 1,
+        yieldMaterials: [
+            { name: '반짝 유리', yieldType: 9 },
+        ],
+        advId: 67
+    },
+    '별조각 갈고 닦기': {
+        mainAdvSkill: '멘탈',
+        advLvl: 1,
+        yieldMaterials: [
+            { name: '조각조각 기판', yieldType: 10 },
+        ],
+        advId: 68
+    },
 }
