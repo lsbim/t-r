@@ -4,13 +4,21 @@ import { lineListEn } from "../../../../types/trickcalTypes";
 import { CompStat } from "../utils/chartFunction";
 import { containerDarkBG } from "../../../../styles/container";
 
-const BestComp = ({ data }: { data: CompStat[] }) => {
+const BestComp = ({ data, renderArtifacts, getArtifactKey, artifactSourceSeason }: {
+    data: CompStat[];
+    renderArtifacts?: (name: string, groupIndex: number) => React.ReactNode;
+    getArtifactKey?: (name: string, groupIndex: number) => string | undefined;
+    artifactSourceSeason?: number | null;
+}) => {
 
     // console.log(data)
 
     return (
         <div className={`w-full mx-auto flex flex-col ${containerDarkBG} py-4 rounded-xl border border-zinc-300 dark:border-zinc-700 overflow-x-auto gap-y-3`}>
             <span className="font-bold text-xl ml-4 dark:text-zinc-200">인기 조합</span>
+            {artifactSourceSeason != null && <span className="ml-4 text-xs text-amber-700 dark:text-amber-400">
+                아티팩트는 원본 시즌 {artifactSourceSeason}의 동일 사도·순위 구간 기준
+            </span>}
             <div className="mx-auto flex md:justify-center justify-start w-full gap-x-5">
                 {data.map((comp, ci) => {
 
@@ -20,6 +28,12 @@ const BestComp = ({ data }: { data: CompStat[] }) => {
                         JSON.stringify(data[ci - 1]?.back) === JSON.stringify(data[ci]?.back) &&
                         JSON.stringify(data[ci - 1]?.mid) === JSON.stringify(data[ci]?.mid) &&
                         JSON.stringify(data[ci - 1]?.front) === JSON.stringify(data[ci]?.front);
+                    const artifactChanged = ci > 0 && !!getArtifactKey &&
+                        [...comp.back, ...comp.mid, ...comp.front].some(name => {
+                            const previous = getArtifactKey(name, ci - 1);
+                            const current = getArtifactKey(name, ci);
+                            return previous !== undefined && current !== undefined && previous !== current;
+                        });
 
                     return (
                         <div key={"best_comp_" + ci}
@@ -27,15 +41,16 @@ const BestComp = ({ data }: { data: CompStat[] }) => {
                             <span className="text-[13px] text-gray-700 dark:text-zinc-400 font-normal">
                                 {rankMsg && rankMsg[ci]}
                             </span>
-                            <div className={`flex gap-x-2 ${ci > 0 && isEquals ? 'opacity-60' : ''}`}>
+                            <div className={`flex gap-x-2 ${ci > 0 && isEquals && !artifactChanged ? 'opacity-60' : ''}`}>
                                 <div className="flex flex-col gap-y-2">
                                     {comp?.back.map(b => (
                                         <div key={"best_back_" + ci + b}
-                                            className="w-[60px] h-[80px] relative"
+                                            className="w-[60px] min-h-[80px] relative"
                                         >
                                             <CharacterIcon
                                                 name={b}
                                                 type="small" />
+                                            {renderArtifacts?.(b, ci)}
 
                                             {changes && changes?.filter(cng => cng?.position === 'back').find(cng => cng?.added === b) && (
                                                 <div className="absolute top-[-5px] right-[-5px]">
@@ -50,11 +65,12 @@ const BestComp = ({ data }: { data: CompStat[] }) => {
                                 <div className="flex flex-col gap-y-2">
                                     {comp?.mid.map(m => (
                                         <div key={"best_mid_" + ci + m}
-                                            className="w-[60px] h-[80px] relative"
+                                            className="w-[60px] min-h-[80px] relative"
                                         >
                                             <CharacterIcon
                                                 name={m}
                                                 type="small" />
+                                            {renderArtifacts?.(m, ci)}
                                             {changes && changes?.filter(cng => cng?.position === 'mid').find(cng => cng?.added === m) && (
                                                 <div className="absolute top-[-5px] right-[-5px]">
                                                     <CharacterIcon
@@ -68,11 +84,12 @@ const BestComp = ({ data }: { data: CompStat[] }) => {
                                 <div className="flex flex-col gap-y-2">
                                     {comp?.front.map(f => (
                                         <div key={"best_front_" + ci + f}
-                                            className="w-[60px] h-[80px] relative"
+                                            className="w-[60px] min-h-[80px] relative"
                                         >
                                             <CharacterIcon
                                                 name={f}
                                                 type="small" />
+                                            {renderArtifacts?.(f, ci)}
                                             {changes && changes?.filter(cng => cng?.position === 'front').find(cng => cng?.added === f) && (
                                                 <div className="absolute top-[-5px] right-[-5px]">
                                                     <CharacterIcon

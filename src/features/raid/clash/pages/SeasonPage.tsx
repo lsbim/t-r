@@ -20,7 +20,11 @@ import { useCharExclude } from "../../shared/hooks/useCharExclude";
 import { SelectChara } from "../../shared/types/statTypes";
 import { computeBestComp, computeStatsForSelect, processCompStat } from "../../shared/utils/chartFunction";
 import CleartimeChart from "../components/CleartimeChart";
+import { presetHeroComboKey } from '@/utils/presetStats';
+import { useRaidPresets, usePresetPopularGroups } from '@/hooks/useRaidPresets';
+import RaidPresetSection, { PresetHeroArtifacts, PresetLoadNotice } from '@/features/raid/shared/components/preset/RaidPresetSection';
 
+const EMPTY_RANKS: readonly { rank: number }[] = [];
 const initRange = { start: 0, end: 0 };
 
 const SeasonPage = () => {
@@ -104,6 +108,10 @@ const SeasonPage = () => {
     }, [select, seasonSlice, displaySlice]);
 
     // 1~100/101~200/201~300 or 지정 구간 BEST COMP
+    const presetRecords = useMemo(() => displaySlice?.type === 'season' ? displaySlice.data : undefined, [displaySlice]);
+    const preset = useRaidPresets('clash', season, appliedRange, presetRecords);
+    const presetGroups = usePresetPopularGroups(preset.data, appliedRange, presetRecords ?? EMPTY_RANKS, preset.sourceMismatch);
+
     const bestComp = useMemo(() => {
         if (!displaySlice || displaySlice.type === 'external') return;
 
@@ -182,6 +190,15 @@ const SeasonPage = () => {
                             />
                             {select && (
                                 <SelectCharComponent
+                                    presetArtifacts={preset.stats && preset.catalog && select ? (
+                                        <PresetHeroArtifacts
+                                            name={select.name}
+                                            catalog={preset.catalog}
+                                            stats={preset.stats}
+                                            sourceSeason={preset.sourceMismatch ? preset.source?.season : undefined}
+                                            detail
+                                        />
+                                    ) : null}
                                     statsForSelect={statsForSelect}
                                     toggleExclude={toggleExclude}
                                     scoreType="duration"
@@ -189,8 +206,21 @@ const SeasonPage = () => {
                             )}
                             {bestComp && bestComp?.length > 0 && (
                                 <BestComp
+                                    renderArtifacts={(name, index) => preset.catalog && presetGroups[index] ? (
+                                        <PresetHeroArtifacts
+                                            name={name}
+                                            catalog={preset.catalog}
+                                            stats={presetGroups[index]}
+                                        />
+                                    ) : null}
                                     data={bestComp}
                                 />
+                            )}
+                            {preset.error && <PresetLoadNotice />}
+                            {preset.data && preset.catalog && preset.stats && season && (
+                                <RaidPresetSection data={preset.data} catalog={preset.catalog} stats={preset.stats}
+                                    sourceSeason={preset.source?.season} season={season} frontier={false} groups={preset.groups} group={preset.group} setGroup={preset.setGroup}
+                                    records={preset.sourceMismatch ? [] : (data?.type === 'season' ? data.data : [])} metric="duration" />
                             )}
                             {hasSkinArr && (
                                 <CostumeRank

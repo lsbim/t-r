@@ -47,6 +47,7 @@ export interface PresetCatalog {
     spell: Record<string, string>;
     authority: Record<string, string>;
     cheer: Record<string, string>;
+    cardRarity: Record<string, number>;
     soloEndAuthority: Record<string, number[]>;
     cardLimit: Record<string, Record<string, number>>;
 }

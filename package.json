@@ -30,6 +30,9 @@
     "data:compact": "node scripts/compact-raid-data.js --write",
     "data:compact:check": "node scripts/compact-raid-data.js",
     "data:import-preset": "node scripts/import-preset-data.js",
+    "data:register-preset": "node scripts/register-raid-preset.js",
+    "data:preset-index": "node scripts/register-raid-preset.js --index",
+    "test:preset": "node --test tests/presetDocument.test.js tests/presetStats.test.js",
     "start": "vite",
     "build": "node scripts/build-season-summaries.js && node scripts/build-raid-stats.js && node scripts/build-latest-summaries.js && node scripts/build-character-info.js && vite build",
     "serve": "vite preview"

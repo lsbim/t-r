@@ -22,7 +22,11 @@ import { computeBestComp, computeStatsForSelect } from "../../shared/utils/chart
 import DeepClashChart from "../components/DeepClashChart";
 import { deepPowerList } from "../deepPower";
 import { getPartySize, processDeepClashData, processFullCompStat } from "../utils/deepClashFunction";
+import { presetHeroComboKey } from '@/utils/presetStats';
+import { useRaidPresets, usePresetPopularGroups } from '@/hooks/useRaidPresets';
+import RaidPresetSection, { PresetHeroArtifacts, PresetLoadNotice } from '@/features/raid/shared/components/preset/RaidPresetSection';
 
+const EMPTY_RANKS: readonly { rank: number }[] = [];
 const initRange = { start: 0, end: 0 };
 
 const getArr = (r: DeepClashPlayerData) => r.arr;
@@ -88,6 +92,10 @@ const DeepClashSeasonPage = () => {
     }, [select, rankedSlice, displaySlice, deepType]);
 
     // 1~100/101~200/201~300 BEST COMP. 보스 9인 / 성격해역 6인 편성만 집계
+    const presetRecords = useMemo(() => displaySlice?.data, [displaySlice]);
+    const preset = useRaidPresets('deepClash', deepType === 'boss' ? season : undefined, appliedRange, presetRecords);
+    const presetGroups = usePresetPopularGroups(preset.data, appliedRange, presetRecords ?? EMPTY_RANKS, preset.sourceMismatch);
+
     const bestComp = useMemo(() => {
         if (!displaySlice) return;
 
@@ -196,6 +204,15 @@ const DeepClashSeasonPage = () => {
                     />
                     {select && (
                         <SelectCharComponent
+                            presetArtifacts={preset.stats && preset.catalog && select ? (
+                                <PresetHeroArtifacts
+                                    name={select.name}
+                                    catalog={preset.catalog}
+                                    stats={preset.stats}
+                                    sourceSeason={preset.sourceMismatch ? preset.source?.season : undefined}
+                                    detail
+                                />
+                            ) : null}
                             statsForSelect={statsForSelect}
                             toggleExclude={toggleExclude}
                             scoreType={deepType === 'boss' ? 'score' : 'depth'}
@@ -203,8 +220,21 @@ const DeepClashSeasonPage = () => {
                     )}
                     {bestComp && bestComp.length > 0 && (
                         <BestComp
+                            renderArtifacts={(name, index) => preset.catalog && presetGroups[index] ? (
+                                <PresetHeroArtifacts
+                                    name={name}
+                                    catalog={preset.catalog}
+                                    stats={presetGroups[index]}
+                                />
+                            ) : null}
                             data={bestComp}
                         />
+                    )}
+                    {preset.error && <PresetLoadNotice />}
+                    {preset.data && preset.catalog && preset.stats && season && (
+                        <RaidPresetSection data={preset.data} catalog={preset.catalog} stats={preset.stats}
+                            sourceSeason={preset.source?.season} season={season} frontier={false} groups={preset.groups} group={preset.group} setGroup={preset.setGroup}
+                            records={preset.sourceMismatch ? [] : (data?.data ?? [])} metric="score" />
                     )}
                     <CostumeRank
                         data={seasonSlice}

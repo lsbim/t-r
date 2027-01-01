@@ -9,10 +9,12 @@ const SelectCharComponent = ({
     statsForSelect,
     toggleExclude,
     scoreType,
+    presetArtifacts,
 }: {
     statsForSelect: any,
     toggleExclude: (name: string) => void,
     scoreType: 'coin' | 'duration' | 'score' | 'depth'
+    presetArtifacts?: React.ReactNode;
 }) => {
 
     // console.log(statsForSelect)
@@ -48,6 +50,7 @@ const SelectCharComponent = ({
                                 rankDistribution={statsForSelect.rankDistribution}
                                 totalUses={statsForSelect.totalUses}
                             />
+                            {presetArtifacts}
                             {/* 함께한 사도 */}
                             <CoOccurrenceChar
                                 statsForSelect={statsForSelect}

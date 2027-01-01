@@ -31,7 +31,7 @@ fs.mkdirSync(new URL('catalogs/', root), { recursive: true });
 const targetCatalog = new URL('catalogs/preset.json', root);
 const previous = fs.existsSync(targetCatalog) ? JSON.parse(fs.readFileSync(targetCatalog, 'utf8')) : {};
 const merged = { ...previous, ...catalog };
-for (const key of ['heroes', 'artifact', 'spell', 'authority', 'cheer', 'soloEndAuthority', 'cardLimit']) {
+for (const key of ['heroes', 'artifact', 'spell', 'authority', 'cheer', 'cardRarity', 'soloEndAuthority', 'cardLimit']) {
     merged[key] = { ...previous[key], ...catalog[key] };
 }
 // Older exports store hero names alongside their base personality.
